@@ -91,6 +91,10 @@ export const ERP_GCC_HIGHLIGHTS = [
 
 export const ERP_RELATED_BLOG_LINKS = [
   {
+    href: "/erp-software-pakistan",
+    label: "ERP software in Pakistan — comparison hub",
+  },
+  {
     href: "/blog/erpnext-implementation-guide-pakistan",
     label: "ERPNext implementation guide for Pakistan",
   },

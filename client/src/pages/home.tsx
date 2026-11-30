@@ -69,9 +69,9 @@ export default function Home() {
   return (
     <>
       <SEOHead
-        title="CodeVente — ERPNext Implementation, AI & Software Development | Pakistan"
-        description="ERPNext implementation partner in Pakistan. CodeVente deploys, customizes, and manages ERPNext plus AI-powered web and mobile apps for startups and businesses."
-        keywords="ERPNext service, ERPNext services, ErpNext service, ERPNext implementation Pakistan, ERPNext consultant Karachi, ERP customization, AI development, software agency Pakistan"
+        title="ERP Software & ERPNext Implementation Pakistan (2026) | CodeVente"
+        description="ERP software in Pakistan — ERPNext implementation, customization & hosting from Karachi. AI, web & mobile apps for startups. Free ERP requirements audit."
+        keywords="erp software in pakistan, erp software pakistan, ERPNext implementation Pakistan, ERPNext consultant Karachi, software development Pakistan, AI development agency"
         canonicalPath="/"
         jsonLd={[organizationJsonLd(), webSiteJsonLd(), localBusinessJsonLd()]}
       />
@@ -199,14 +199,25 @@ export default function Home() {
                   <p className="text-slate-600 max-w-xl mb-6">
                     Consulting, customization, migration, and hosting for ERPNext — accounting,
                     inventory, HR, and manufacturing. Karachi HQ; remote delivery in UAE, Saudi
-                    Arabia, and across the Gulf.
+                    Arabia, and across the Gulf. Compare{" "}
+                    <Link href="/erp-software-pakistan" className="text-electric font-medium hover:underline">
+                      ERP software in Pakistan
+                    </Link>{" "}
+                    before you scope implementation.
                   </p>
-                  <Link href="/erpnext-implementation">
-                    <Button className="btn-primary-gradient rounded-xl px-8 py-6 gap-2 w-fit">
-                      ERPNext implementation services
-                      <ArrowRight className="w-4 h-4" />
-                    </Button>
-                  </Link>
+                  <div className="flex flex-wrap gap-3">
+                    <Link href="/erpnext-implementation">
+                      <Button className="btn-primary-gradient rounded-xl px-8 py-6 gap-2 w-fit">
+                        ERPNext implementation services
+                        <ArrowRight className="w-4 h-4" />
+                      </Button>
+                    </Link>
+                    <Link href="/erp-software-pakistan">
+                      <Button variant="outline" className="rounded-xl px-8 py-6 border-slate-200 w-fit">
+                        ERP software guide
+                      </Button>
+                    </Link>
+                  </div>
                 </div>
               </div>
             </div>

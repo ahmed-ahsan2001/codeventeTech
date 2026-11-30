@@ -48,10 +48,10 @@ export const ERP_KEYWORDS = [
 ].join(", ");
 
 export const ERP_PAGE_TITLE =
-  "ERPNext Implementation Services in Pakistan & GCC | CodeVente";
+  "ERPNext Implementation Pakistan & GCC (2026) — Free Audit | CodeVente";
 
 export const ERP_PAGE_DESCRIPTION =
-  "ERPNext implementation services in Pakistan and the GCC — UAE, Saudi Arabia, Qatar, Kuwait, Bahrain, and Oman. Consulting, customization, migration, cloud hosting, VAT-ready finance, and training. Based in Karachi; remote delivery across MENA. Free audit.";
+  "ERPNext implementation in Pakistan & GCC — consulting, customization, Frappe development, migration, VAT-ready finance & training. Karachi-based team, remote go-lives. Free requirements audit.";
 
 export const ERP_OG_TITLE =
   "ERPNext Implementation — Pakistan & GCC | CodeVente";

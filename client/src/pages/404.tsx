@@ -7,6 +7,7 @@ import { getServicePath, SERVICE_META } from "@/lib/service-seo";
 const helpfulLinks = [
   { href: "/", label: "Homepage" },
   { href: "/services", label: "All Services" },
+  { href: "/erp-software-pakistan", label: "ERP Software in Pakistan" },
   { href: "/erpnext-implementation", label: "ERPNext Implementation" },
   { href: "/hr-software", label: "HR Software" },
   { href: getServicePath("mobile-app-development"), label: SERVICE_META["mobile-app-development"].title },

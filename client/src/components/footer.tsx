@@ -118,6 +118,8 @@ export default function Footer() {
             <ul className="space-y-2.5">
               {[
                 { href: "/about", label: "About" },
+                { href: "/erp-software-pakistan", label: "ERP Software in Pakistan" },
+                { href: "/erpnext-implementation", label: "ERPNext Implementation" },
                 { href: "/portfolio", label: "Portfolio" },
                 { href: "/blog", label: "Blog" },
                 { href: "/careers", label: "Careers" },

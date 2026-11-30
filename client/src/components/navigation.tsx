@@ -141,6 +141,16 @@ export default function Navigation() {
                           transition={{ duration: 0.2 }}
                           className="absolute top-full left-0 mt-2 w-72 p-2 rounded-2xl bg-white backdrop-blur-xl border border-slate-200 shadow-xl"
                         >
+                          <Link href="/erp-software-pakistan">
+                            <div className="px-4 py-3 mb-1 rounded-xl bg-electric/5 border border-electric/15 hover:bg-electric/10 transition-colors cursor-pointer group">
+                              <p className="text-sm font-semibold text-slate-900 group-hover:text-electric transition-colors">
+                                ERP software in Pakistan
+                              </p>
+                              <p className="text-xs text-slate-500 mt-0.5 line-clamp-2">
+                                Compare ERP options &amp; ERPNext for Pakistani SMEs
+                              </p>
+                            </div>
+                          </Link>
                           {SERVICES.map((service) => (
                             <Link key={service.id} href={getServicePath(service.id)}>
                               <div className="px-4 py-3 rounded-xl hover:bg-slate-50 transition-colors cursor-pointer group">

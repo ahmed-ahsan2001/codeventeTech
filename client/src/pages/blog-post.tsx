@@ -40,8 +40,8 @@ export default function BlogPost() {
   return (
     <>
       <SEOHead
-        title={`${post.title} | CodeVente Blog`}
-        description={post.excerpt}
+        title={post.seoTitle ?? `${post.title} | CodeVente`}
+        description={post.seoDescription ?? post.excerpt}
         canonicalPath={postPath}
         ogImage={post.image}
         jsonLd={[

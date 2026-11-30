@@ -24,6 +24,9 @@ const ALL_BLOG_POSTS: BlogPost[] = [
   {
     slug: "erpnext-implementation-cost-pakistan",
     title: "ERPNext Implementation Scope & Quoting in Pakistan (2026 Guide)",
+    seoTitle: "ERPNext Implementation Cost in Pakistan — What Affects Your Quote (2026)",
+    seoDescription:
+      "What drives ERPNext implementation cost in Pakistan — modules, customization, migration, hosting & training. How quoting works without fake price lists.",
     excerpt:
       "What drives your ERPNext quote — modules, customization, migration, and support — without published price lists.",
     category: "ERP",
@@ -107,6 +110,9 @@ const ALL_BLOG_POSTS: BlogPost[] = [
   {
     slug: "best-erp-software-small-business-pakistan",
     title: "Best ERP Software for Small Businesses in Pakistan (2026)",
+    seoTitle: "Best ERP Software in Pakistan for Small Business (2026) | CodeVente",
+    seoDescription:
+      "ERPNext, Tally, Odoo & SAP compared for Pakistani SMEs — which ERP software in Pakistan fits trading, manufacturing, and services.",
     excerpt:
       "ERPNext, Tally, Odoo, and more — compared for Pakistani SMEs with honest pros, cons, and fit.",
     category: "ERP",
@@ -137,6 +143,9 @@ const ALL_BLOG_POSTS: BlogPost[] = [
   {
     slug: "erpnext-implementation-guide-pakistan",
     title: "ERPNext Implementation Guide for Pakistani Businesses (2026)",
+    seoTitle: "ERPNext Implementation Guide for Pakistan (2026) | CodeVente",
+    seoDescription:
+      "Plan ERPNext rollout in Pakistan — modules, timelines, migration, training, and go-live support from a Karachi implementation partner.",
     excerpt:
       "Everything you need to know before implementing ERPNext — modules, timeline, quoting, and how to choose the right partner in Pakistan.",
     category: "ERP",

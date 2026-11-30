@@ -5,6 +5,12 @@
   publish = "dist/public"
 
 [[redirects]]
+  from = "/services/erp-implementation"
+  to = "/erpnext-implementation"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
