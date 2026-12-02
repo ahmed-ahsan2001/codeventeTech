@@ -70,14 +70,10 @@ const technologies = SERVICE_DETAILS["erp-implementation"].technologies;
 const IMAGES = {
   dashboard:
     "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=80",
-  meeting:
-    "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1200&q=80",
   manufacturing:
     "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80",
   warehouse:
     "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80",
-  training:
-    "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
   office:
     "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1400&q=80",
   retail:
@@ -91,7 +87,8 @@ const services = [
     icon: ClipboardList,
     title: "ERPNext Consulting Services",
     desc: "We map how you actually buy, sell, stock, and close books — then design an implementation roadmap around those processes, not a generic template.",
-    image: IMAGES.meeting,
+    image: erpAccountsDashboard,
+    imageAlt: "ERPNext accounts and reporting dashboards used during discovery and consulting",
   },
   {
     icon: Settings,
@@ -121,13 +118,15 @@ const services = [
     icon: GraduationCap,
     title: "ERPNext Training Services",
     desc: "Role-based sessions for admins, accountants, warehouse teams, and managers — plus recordings and written guides.",
-    image: IMAGES.training,
+    image: erpTrainingSupport,
+    imageAlt: "ERPNext training workspace with payslips, calendars, and support ticket summaries",
   },
   {
     icon: Headset,
     title: "Support & Maintenance",
     desc: "Go-live hypercare, then ongoing updates, issue resolution, and performance monitoring so the system stays stable.",
-    image: IMAGES.meeting,
+    image: erpIntegrations,
+    imageAlt: "ERPNext integrations and system monitoring for ongoing support",
   },
 ];
 
@@ -512,7 +511,11 @@ export default function ERPNextImplementation() {
                 <FadeInSection key={service.title} delay={i * 0.05}>
                   <article className="card-light overflow-hidden h-full flex flex-col">
                     <div className="h-40 overflow-hidden">
-                      <img src={service.image} alt={service.title} className="w-full h-full object-cover" />
+                      <img
+                        src={service.image}
+                        alt={"imageAlt" in service && service.imageAlt ? service.imageAlt : service.title}
+                        className="w-full h-full object-cover object-top"
+                      />
                     </div>
                     <div className="p-6 flex-1">
                       <div className="w-10 h-10 rounded-xl bg-electric/5 border border-electric/10 flex items-center justify-center mb-4">
