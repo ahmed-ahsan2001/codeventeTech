@@ -19,6 +19,10 @@ const THEMES = {
 };
 
 const POSTS = [
+  { slug: "tally-vs-erpnext-pakistan", title: "Tally vs ERPNext in Pakistan: When to Switch", category: "ERP" },
+  { slug: "erpnext-hosting-pakistan", title: "ERPNext Hosting in Pakistan: Cloud, VPS or On-Premise?", category: "ERP" },
+  { slug: "erpnext-manufacturing-pakistan", title: "ERPNext for Manufacturing Companies in Pakistan", category: "ERP" },
+  { slug: "erp-implementation-checklist", title: "ERP Implementation Checklist for Small Businesses", category: "ERP" },
   { slug: "erpnext-implementation-cost-pakistan", title: "How Much Does ERPNext Implementation Cost in Pakistan? (2026 Guide)", category: "ERP" },
   { slug: "erpnext-vs-odoo-small-business-pakistan", title: "ERPNext vs Odoo for Small Businesses in Pakistan", category: "ERP" },
   { slug: "shopify-development-cost-pakistan", title: "How Much Does Shopify Development Cost in Pakistan? (2026)", category: "E-Commerce" },

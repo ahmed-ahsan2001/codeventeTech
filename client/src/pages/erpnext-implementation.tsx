@@ -718,6 +718,26 @@ export default function ERPNextImplementation() {
         </div>
       </section>
 
+      <section className="section-padding-sm bg-white border-y border-slate-100">
+        <div className="section-container max-w-3xl text-center">
+          <p className="eyebrow-light mb-2">Pricing</p>
+          <h2 className="text-2xl font-bold text-slate-900 mb-3">ERPNext implementation cost</h2>
+          <p className="text-sm text-slate-600 leading-relaxed mb-6">
+            Implementation cost depends on modules, customization, migration, and training — not a generic price list.
+            Read our guide on{" "}
+            <Link href="/blog/erpnext-implementation-cost-pakistan" className="text-electric font-medium hover:underline">
+              ERPNext implementation cost
+            </Link>{" "}
+            or request a scoped quote after a free audit.
+          </p>
+          <Link href="/erp-system-small-business">
+            <span className="text-sm font-medium text-electric hover:underline cursor-pointer">
+              ERP system for small business →
+            </span>
+          </Link>
+        </div>
+      </section>
+
       <section className="section-padding section-light">
         <div className="section-container max-w-3xl">
           <SectionHeader

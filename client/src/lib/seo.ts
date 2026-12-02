@@ -13,6 +13,8 @@ export const STATIC_PAGES = [
   { path: "/about", priority: "0.8", changefreq: "monthly" },
   { path: "/services", priority: "0.9", changefreq: "monthly" },
   { path: "/erp-software-pakistan", priority: "1.0", changefreq: "weekly" },
+  { path: "/erp-system-small-business", priority: "1.0", changefreq: "weekly" },
+  { path: "/shopify-development-company", priority: "1.0", changefreq: "weekly" },
   { path: "/erpnext-implementation", priority: "1.0", changefreq: "weekly" },
   { path: "/hr-software", priority: "1.0", changefreq: "weekly" },
   { path: "/portfolio", priority: "0.9", changefreq: "weekly" },

@@ -87,15 +87,39 @@ if (!fs.existsSync(templatePath)) {
 
 const template = fs.readFileSync(templatePath, "utf-8");
 
+const NAV_LINKS = [
+  ["/", "Home"],
+  ["/erp-software-pakistan", "ERP Software in Pakistan"],
+  ["/erpnext-implementation", "ERPNext Implementation"],
+  ["/erp-system-small-business", "ERP System for Small Business"],
+  ["/hr-software", "HR & Payroll Software"],
+  ["/shopify-development-company", "Shopify Development Company"],
+  ["/services", "Services"],
+  ["/portfolio", "Portfolio"],
+  ["/blog", "Blog"],
+  ["/contact", "Contact"],
+];
+
+/** Crawler-visible fallback content; React replaces it when the app mounts. */
+function staticBody(route) {
+  const h1 = route.ogTitle || route.title;
+  const links = NAV_LINKS.filter(([p]) => p !== route.path)
+    .map(([p, label]) => `<li><a href="${p}">${escapeHtml(label)}</a></li>`)
+    .join("");
+  return `<div id="root"><main><h1>${escapeHtml(h1)}</h1><p>${escapeHtml(route.description)}</p><nav aria-label="Main"><ul>${links}</ul></nav></main></div>`;
+}
+
 for (const route of PRERENDER_ROUTES) {
-  const html = patchHead(template, route);
+  const html = patchHead(template, route).replace('<div id="root"></div>', staticBody(route));
   if (route.path === "/") {
     fs.writeFileSync(templatePath, html, "utf-8");
     continue;
   }
-  const dir = path.join(outDir, route.path.replace(/^\//, ""));
-  fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, "index.html"), html, "utf-8");
+  // Write <route>.html (not <route>/index.html) so Netlify serves /route with 200
+  // instead of 301-redirecting to /route/, which conflicts with the canonical URL.
+  const file = path.join(outDir, `${route.path.replace(/^\//, "")}.html`);
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, html, "utf-8");
 }
 
-console.log(`Prerendered HTML head for ${PRERENDER_ROUTES.length} routes in ${outDir}`);
+console.log(`Prerendered HTML for ${PRERENDER_ROUTES.length} routes in ${outDir}`);

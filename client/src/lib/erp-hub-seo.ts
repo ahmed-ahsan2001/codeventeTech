@@ -18,6 +18,9 @@ export const ERP_HUB_KEYWORDS = [
   "erp software karachi",
   "erp software lahore",
   "erp software islamabad",
+  "erp system for small business",
+  "erp for small business",
+  "erpnext implementation cost",
 ].join(", ");
 
 export const ERP_HUB_PAGE_TITLE =
@@ -118,9 +121,14 @@ export const ERP_HUB_GUIDES = [
     desc: "ERPNext, Tally, Odoo compared for Pakistani SMEs.",
   },
   {
-    title: "ERPNext implementation cost & quoting",
+    title: "ERPNext implementation cost",
     href: "/blog/erpnext-implementation-cost-pakistan",
     desc: "What drives your implementation quote — modules, migration, support.",
+  },
+  {
+    title: "ERP system for small business",
+    href: "/erp-system-small-business",
+    desc: "Phased modules and when SMEs should adopt ERP.",
   },
   {
     title: "Migrate from Excel to ERP",

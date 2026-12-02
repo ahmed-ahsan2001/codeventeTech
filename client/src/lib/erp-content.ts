@@ -100,7 +100,11 @@ export const ERP_RELATED_BLOG_LINKS = [
   },
   {
     href: "/blog/erpnext-implementation-cost-pakistan",
-    label: "ERPNext implementation scope & quoting (Pakistan)",
+    label: "ERPNext implementation cost",
+  },
+  {
+    href: "/erp-system-small-business",
+    label: "ERP system for small business",
   },
   {
     href: "/blog/best-erp-software-small-business-pakistan",

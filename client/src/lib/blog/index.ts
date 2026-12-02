@@ -20,13 +20,80 @@ import {
   MvpProductionChecklist,
 } from "./articles/legacy-articles";
 
+import {
+  ErpImplementationChecklist,
+  ErpnextHostingPakistan,
+  ErpnextManufacturingPakistan,
+  TallyVsErpnextPakistan,
+} from "./articles/seo-articles";
+
 const ALL_BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "tally-vs-erpnext-pakistan",
+    title: "Tally vs ERPNext in Pakistan: When to Switch",
+    seoTitle: "Tally vs ERPNext in Pakistan — When to Switch (2026) | CodeVente",
+    seoDescription:
+      "Tally vs ERPNext for Pakistani businesses: accounting, inventory, HR and customization compared, plus when moving from Tally to ERPNext makes sense.",
+    excerpt:
+      "When Tally is enough, when it is not, and how to move to ERPNext without losing your accounting history.",
+    category: "ERP",
+    readTime: "6 min read",
+    date: "Dec 2, 2026",
+    image: getBlogCoverImagePath("tally-vs-erpnext-pakistan"),
+    relatedSlugs: ["best-erp-software-small-business-pakistan", "migrate-excel-to-erp-software", "erpnext-vs-odoo-small-business-pakistan"],
+    Content: TallyVsErpnextPakistan,
+  },
+  {
+    slug: "erpnext-hosting-pakistan",
+    title: "ERPNext Hosting in Pakistan: Cloud, VPS or On-Premise?",
+    seoTitle: "ERPNext Hosting in Pakistan — Cloud vs VPS vs On-Premise | CodeVente",
+    seoDescription:
+      "Where to host ERPNext in Pakistan: managed cloud, self-managed VPS or on-premise. Backups, security, latency and upgrade checklist.",
+    excerpt:
+      "How to choose between managed cloud, VPS, and on-premise hosting for ERPNext, and what to check first.",
+    category: "ERP",
+    readTime: "5 min read",
+    date: "Dec 2, 2026",
+    image: getBlogCoverImagePath("erpnext-hosting-pakistan"),
+    relatedSlugs: ["erpnext-implementation-cost-pakistan", "erpnext-implementation-guide-pakistan"],
+    Content: ErpnextHostingPakistan,
+  },
+  {
+    slug: "erpnext-manufacturing-pakistan",
+    title: "ERPNext for Manufacturing Companies in Pakistan",
+    seoTitle: "ERPNext Manufacturing Module for Pakistani Factories | CodeVente",
+    seoDescription:
+      "ERPNext for manufacturers in Pakistan: BOMs, work orders, production planning, stock and costing, and a sensible rollout order.",
+    excerpt:
+      "BOMs, work orders, stock and costing: what ERPNext covers for small and mid-size manufacturers and how to roll it out.",
+    category: "ERP",
+    readTime: "5 min read",
+    date: "Dec 2, 2026",
+    image: getBlogCoverImagePath("erpnext-manufacturing-pakistan"),
+    relatedSlugs: ["erpnext-implementation-guide-pakistan", "best-erp-software-small-business-pakistan"],
+    Content: ErpnextManufacturingPakistan,
+  },
+  {
+    slug: "erp-implementation-checklist",
+    title: "ERP Implementation Checklist for Small Businesses",
+    seoTitle: "ERP Implementation Checklist for Small Business (2026) | CodeVente",
+    seoDescription:
+      "A practical ERP implementation checklist: what to prepare before choosing software, before implementation and before go-live.",
+    excerpt:
+      "A practical before-you-start, before-implementation, and before-go-live checklist to avoid the usual ERP failures.",
+    category: "ERP",
+    readTime: "5 min read",
+    date: "Dec 2, 2026",
+    image: getBlogCoverImagePath("erp-implementation-checklist"),
+    relatedSlugs: ["migrate-excel-to-erp-software", "erpnext-implementation-guide-pakistan"],
+    Content: ErpImplementationChecklist,
+  },
   {
     slug: "erpnext-implementation-cost-pakistan",
     title: "ERPNext Implementation Scope & Quoting in Pakistan (2026 Guide)",
-    seoTitle: "ERPNext Implementation Cost in Pakistan — What Affects Your Quote (2026)",
+    seoTitle: "ERPNext Implementation Cost — What Affects Your Quote (2026) | CodeVente",
     seoDescription:
-      "What drives ERPNext implementation cost in Pakistan — modules, customization, migration, hosting & training. How quoting works without fake price lists.",
+      "ERPNext implementation cost explained — modules, customization, migration, hosting & training for Pakistan and global SMEs. How quoting works without fake price lists.",
     excerpt:
       "What drives your ERPNext quote — modules, customization, migration, and support — without published price lists.",
     category: "ERP",
@@ -59,6 +126,9 @@ const ALL_BLOG_POSTS: BlogPost[] = [
   {
     slug: "shopify-development-cost-pakistan",
     title: "How Much Does Shopify Development Cost in Pakistan? (2026)",
+    seoTitle: "Shopify Development Cost in Pakistan | Shopify Development Company",
+    seoDescription:
+      "What a Shopify development company charges in Pakistan — theme, catalog, checkout, and integrations. Pricing factors without generic rate cards.",
     excerpt:
       "PKR pricing for Shopify store setup, custom themes, integrations, and what a professional e-commerce build includes.",
     category: "E-Commerce",
@@ -110,9 +180,9 @@ const ALL_BLOG_POSTS: BlogPost[] = [
   {
     slug: "best-erp-software-small-business-pakistan",
     title: "Best ERP Software for Small Businesses in Pakistan (2026)",
-    seoTitle: "Best ERP Software in Pakistan for Small Business (2026) | CodeVente",
+    seoTitle: "ERP System for Small Business — Best Options in Pakistan (2026) | CodeVente",
     seoDescription:
-      "ERPNext, Tally, Odoo & SAP compared for Pakistani SMEs — which ERP software in Pakistan fits trading, manufacturing, and services.",
+      "ERP system for small business — ERPNext, Tally, Odoo & SAP compared for Pakistani SMEs. Which platform fits trading, manufacturing, and services.",
     excerpt:
       "ERPNext, Tally, Odoo, and more — compared for Pakistani SMEs with honest pros, cons, and fit.",
     category: "ERP",

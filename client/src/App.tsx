@@ -23,6 +23,8 @@ import TermsOfService from "@/pages/terms-of-service";
 import CaseStudy from "@/pages/case-study";
 import ERPNextImplementation from "@/pages/erpnext-implementation";
 import ErpSoftwarePakistan from "@/pages/erp-software-pakistan";
+import ErpSystemSmallBusiness from "@/pages/erp-system-small-business";
+import ShopifyDevelopmentCompany from "@/pages/shopify-development-company";
 import HRSoftware from "@/pages/hr-software";
 import NotFound from "@/pages/404";
 
@@ -33,6 +35,8 @@ function Router() {
       <Route path="/about" component={About} />
       <Route path="/erpnext-implementation" component={ERPNextImplementation} />
       <Route path="/erp-software-pakistan" component={ErpSoftwarePakistan} />
+      <Route path="/erp-system-small-business" component={ErpSystemSmallBusiness} />
+      <Route path="/shopify-development-company" component={ShopifyDevelopmentCompany} />
       <Route path="/hr-software" component={HRSoftware} />
       <Route path="/services/:slug" component={ServiceDetail} />
       <Route path="/services" component={Services} />

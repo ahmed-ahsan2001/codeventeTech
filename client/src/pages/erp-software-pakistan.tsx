@@ -125,6 +125,11 @@ export default function ErpSoftwarePakistan() {
                     ERPNext services
                   </Button>
                 </Link>
+                <Link href="/erp-system-small-business">
+                  <Button size="lg" variant="ghost" className="rounded-xl px-8 py-6 w-full sm:w-auto text-electric">
+                    ERP system for small business
+                  </Button>
+                </Link>
               </div>
             </motion.div>
             <motion.div

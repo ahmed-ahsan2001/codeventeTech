@@ -16,6 +16,8 @@ const staticPages = [
   { path: "/about", priority: "0.8", changefreq: "monthly" },
   { path: "/services", priority: "0.9", changefreq: "monthly" },
   { path: "/erp-software-pakistan", priority: "1.0", changefreq: "weekly" },
+  { path: "/erp-system-small-business", priority: "1.0", changefreq: "weekly" },
+  { path: "/shopify-development-company", priority: "1.0", changefreq: "weekly" },
   { path: "/erpnext-implementation", priority: "1.0", changefreq: "weekly" },
   { path: "/hr-software", priority: "1.0", changefreq: "weekly" },
   { path: "/portfolio", priority: "0.9", changefreq: "weekly" },
@@ -49,6 +51,10 @@ const portfolioSlugs = [
 ];
 
 const blogSlugs = [
+  "tally-vs-erpnext-pakistan",
+  "erpnext-hosting-pakistan",
+  "erpnext-manufacturing-pakistan",
+  "erp-implementation-checklist",
   "erpnext-implementation-cost-pakistan",
   "erpnext-vs-odoo-small-business-pakistan",
   "shopify-development-cost-pakistan",
@@ -65,6 +71,8 @@ const blogSlugs = [
 ];
 
 const highPriorityBlog = new Set([
+  "tally-vs-erpnext-pakistan",
+  "erpnext-hosting-pakistan",
   "erpnext-implementation-cost-pakistan",
   "erpnext-vs-odoo-small-business-pakistan",
   "best-erp-software-small-business-pakistan",
@@ -75,7 +83,7 @@ const highPriorityBlog = new Set([
 ]);
 
 function urlEntry(path, priority, changefreq) {
-  return `  <url><loc>${siteUrl}${path}</loc><changefreq>${changefreq}</changefreq><priority>${priority}</priority></url>`;
+  return `  <url><loc>${siteUrl}${path}</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod><changefreq>${changefreq}</changefreq><priority>${priority}</priority></url>`;
 }
 
 const entries = [

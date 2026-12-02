@@ -3,6 +3,9 @@ import { absoluteUrl, SITE_URL } from "./seo";
 
 /** Primary keyword clusters for ERPNext SEO */
 export const ERP_KEYWORDS = [
+  "erpnext implementation cost",
+  "ERPNext implementation cost",
+  "erpnext implementation cost pakistan",
   "ERPNext service",
   "ERPNext services",
   "ErpNext service",

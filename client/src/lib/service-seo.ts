@@ -55,11 +55,11 @@ export const SERVICE_META: Record<string, ServiceMeta> = {
   "shopify-development": {
     id: "shopify-development",
     title: "Shopify Development",
-    seoTitle: "Shopify Development in Pakistan | E-Commerce Stores | CodeVente",
+    seoTitle: "Shopify Development Company in Pakistan | Custom Stores | CodeVente",
     seoDescription:
-      "Shopify store development in Pakistan — custom themes, Online Store 2.0, collections, checkout, and conversion-focused e-commerce for Pakistani brands.",
+      "Shopify development company in Pakistan — Online Store 2.0 themes, catalogs, PKR checkout, and integrations for e-commerce brands.",
     keywords:
-      "Shopify development Pakistan, Shopify developer Karachi, Shopify store setup, e-commerce development Pakistan, Shopify customization",
+      "shopify development company, Shopify development Pakistan, Shopify developer Karachi, Shopify store setup, e-commerce development Pakistan",
     canonicalPath: "/services/shopify-development",
     relatedServices: ["web-development", "ui-ux", "digital-marketing", "seo"],
     relatedCaseStudies: ["fiabila-shopify-store"],

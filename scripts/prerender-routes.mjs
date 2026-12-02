@@ -13,6 +13,22 @@ export const PRERENDER_ROUTES = [
     ogTitle: "ERP Software in Pakistan | ERPNext Implementation | CodeVente",
   },
   {
+    path: "/erp-system-small-business",
+    title: "ERP System for Small Business — ERPNext Guide (2026) | CodeVente",
+    description:
+      "Choosing an ERP system for small business? Modules, cost, and why ERPNext fits SMEs — inventory and accounting without per-seat license fees. Free audit.",
+    keywords: "erp system for small business, erp for small business, erpnext for small business",
+    ogTitle: "ERP System for Small Business | CodeVente",
+  },
+  {
+    path: "/shopify-development-company",
+    title: "Shopify Development Company in Pakistan | Custom Stores | CodeVente",
+    description:
+      "Shopify development company in Pakistan — custom Online Store 2.0 themes, catalogs, checkout, and integrations. Fiabila case study. Free store audit.",
+    keywords: "shopify development company, shopify development company pakistan, shopify agency pakistan",
+    ogTitle: "Shopify Development Company | CodeVente",
+  },
+  {
     path: "/erp-software-pakistan",
     title: "ERP Software in Pakistan (2026) — Best Options & ERPNext | CodeVente",
     description:
@@ -27,7 +43,7 @@ export const PRERENDER_ROUTES = [
     description:
       "ERPNext implementation in Pakistan & GCC — consulting, customization, Frappe development, migration, VAT-ready finance & training. Karachi-based team, remote go-lives. Free requirements audit.",
     keywords:
-      "ERPNext implementation, erpnext implementation, ERPNext implementation Pakistan, ERPNext consultant Karachi, Frappe ERPNext partner",
+      "ERPNext implementation, erpnext implementation, erpnext implementation cost, ERPNext implementation Pakistan, ERPNext consultant Karachi",
     ogTitle: "ERPNext Implementation — Pakistan & GCC | CodeVente",
     ogImage: "https://codevente.com/erpnext-implementation-og.png",
   },
@@ -65,11 +81,11 @@ export const PRERENDER_ROUTES = [
   },
   {
     path: "/blog/best-erp-software-small-business-pakistan",
-    title: "Best ERP Software in Pakistan for Small Business (2026) | CodeVente",
+    title: "ERP System for Small Business — Best Options in Pakistan (2026) | CodeVente",
     description:
-      "ERPNext, Tally, Odoo, and SAP compared for Pakistani SMEs — honest pros, cons, and which ERP system fits trading, manufacturing, and services.",
-    keywords: "best erp software in pakistan, erp software in pakistan, erp for small business pakistan",
-    ogTitle: "Best ERP Software in Pakistan (2026)",
+      "ERP system for small business — ERPNext, Tally, Odoo compared for Pakistani SMEs. Which platform fits trading, manufacturing, and services.",
+    keywords: "erp system for small business, best erp software in pakistan, erp for small business",
+    ogTitle: "ERP System for Small Business",
   },
   {
     path: "/blog/erpnext-implementation-guide-pakistan",
@@ -81,11 +97,19 @@ export const PRERENDER_ROUTES = [
   },
   {
     path: "/blog/erpnext-implementation-cost-pakistan",
-    title: "ERPNext Implementation Cost in Pakistan — What Affects Your Quote (2026)",
+    title: "ERPNext Implementation Cost — What Affects Your Quote (2026) | CodeVente",
     description:
-      "What drives ERPNext implementation cost in Pakistan — modules, customization, migration, hosting & training. No fake price lists; how quoting works.",
-    keywords: "erpnext implementation cost pakistan, erp software cost pakistan",
-    ogTitle: "ERPNext Implementation Cost Pakistan",
+      "ERPNext implementation cost — modules, customization, migration, hosting & training. How quoting works for Pakistan and SMEs worldwide.",
+    keywords: "erpnext implementation cost, erpnext implementation cost pakistan, erp software cost",
+    ogTitle: "ERPNext Implementation Cost",
+  },
+  {
+    path: "/blog/shopify-development-cost-pakistan",
+    title: "Shopify Development Cost in Pakistan | Shopify Development Company",
+    description:
+      "What a Shopify development company charges in Pakistan — theme, catalog, checkout, integrations. Pricing factors explained.",
+    keywords: "shopify development cost pakistan, shopify development company",
+    ogTitle: "Shopify Development Cost Pakistan",
   },
   {
     path: "/blog/erpnext-vs-odoo-small-business-pakistan",
@@ -102,5 +126,53 @@ export const PRERENDER_ROUTES = [
       "Practical playbook for Pakistani businesses moving off spreadsheets — data cleanup, module scope, validation, and go-live.",
     keywords: "excel to erp migration, erp system in pakistan",
     ogTitle: "Excel to ERP Migration Guide",
+  },
+  {
+    path: "/blog/tally-vs-erpnext-pakistan",
+    title: "Tally vs ERPNext in Pakistan — When to Switch (2026) | CodeVente",
+    description:
+      "Tally vs ERPNext for Pakistani businesses: accounting, inventory, HR and customization compared, plus when moving from Tally to ERPNext makes sense.",
+    keywords: "tally vs erpnext, tally alternative pakistan, erp software in pakistan",
+    ogTitle: "Tally vs ERPNext in Pakistan",
+  },
+  {
+    path: "/blog/erpnext-hosting-pakistan",
+    title: "ERPNext Hosting in Pakistan — Cloud vs VPS vs On-Premise | CodeVente",
+    description:
+      "Where to host ERPNext in Pakistan: managed cloud, self-managed VPS or on-premise. Backups, security, latency and upgrade checklist.",
+    keywords: "erpnext hosting pakistan, erpnext cloud hosting, erp hosting",
+    ogTitle: "ERPNext Hosting in Pakistan",
+  },
+  {
+    path: "/blog/erpnext-manufacturing-pakistan",
+    title: "ERPNext Manufacturing Module for Pakistani Factories | CodeVente",
+    description:
+      "ERPNext for manufacturers in Pakistan: BOMs, work orders, production planning, stock and costing, and a sensible rollout order.",
+    keywords: "erpnext manufacturing pakistan, erp for manufacturing company pakistan",
+    ogTitle: "ERPNext for Manufacturing in Pakistan",
+  },
+  {
+    path: "/blog/erp-implementation-checklist",
+    title: "ERP Implementation Checklist for Small Business (2026) | CodeVente",
+    description:
+      "A practical ERP implementation checklist: what to prepare before choosing software, before implementation and before go-live.",
+    keywords: "erp implementation checklist, erp implementation steps small business",
+    ogTitle: "ERP Implementation Checklist",
+  },
+  {
+    path: "/blog",
+    title: "ERP, ERPNext & Software Development Blog | CodeVente",
+    description:
+      "Practical guides on ERPNext implementation, ERP software for Pakistani SMEs, Shopify, mobile apps and software development from the CodeVente team in Karachi.",
+    keywords: "erpnext blog, erp software pakistan guides, erp implementation guides",
+    ogTitle: "CodeVente Blog — ERP & Software Guides",
+  },
+  {
+    path: "/portfolio",
+    title: "Portfolio — Shopify, ERP, Mobile & Web Projects | CodeVente",
+    description:
+      "Selected CodeVente projects: Shopify stores, mobile apps, web platforms and ERP work for clients in Pakistan and abroad.",
+    keywords: "software development portfolio pakistan, shopify store case study",
+    ogTitle: "CodeVente Portfolio",
   },
 ];
