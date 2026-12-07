@@ -105,11 +105,11 @@ export const PRERENDER_ROUTES = [
   },
   {
     path: "/blog/shopify-development-cost-pakistan",
-    title: "Shopify Development Cost in Pakistan | Shopify Development Company",
+    title: "Shopify Store Design Price in Pakistan (2026) & Development Cost | CodeVente",
     description:
-      "What a Shopify development company charges in Pakistan — theme, catalog, checkout, integrations. Pricing factors explained.",
-    keywords: "shopify development cost pakistan, shopify development company",
-    ogTitle: "Shopify Development Cost Pakistan",
+      "Shopify store design price in Pakistan — PKR ranges for theme, custom sections, and full Online Store 2.0 builds plus development cost factors.",
+    keywords: "shopify store design price in pakistan, shopify development cost pakistan, shopify development company",
+    ogTitle: "Shopify Store Design Price in Pakistan",
   },
   {
     path: "/blog/erpnext-vs-odoo-small-business-pakistan",

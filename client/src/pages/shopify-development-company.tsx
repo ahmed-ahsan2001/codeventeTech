@@ -60,10 +60,17 @@ export default function ShopifyDevelopmentCompany() {
                 <span className="gradient-text">Shopify development company</span> for Pakistani brands
               </h1>
               <p className="text-lead mb-6">{shopify.hero}</p>
-              <p className="text-sm text-slate-600 leading-relaxed mb-8">
+              <p className="text-sm text-slate-600 leading-relaxed mb-4">
                 CodeVente is a Shopify development company — not just theme tweaks. We plan catalogs, build
                 Online Store 2.0 experiences, configure PKR checkout and shipping, and launch stores your team can run
                 day to day.
+              </p>
+              <p className="text-sm text-slate-600 mb-8">
+                Researching{" "}
+                <Link href="/blog/shopify-development-cost-pakistan" className="text-electric font-medium hover:underline">
+                  Shopify store design price in Pakistan
+                </Link>
+                ? See our 2026 PKR breakdown for design scope vs full development.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/contact">

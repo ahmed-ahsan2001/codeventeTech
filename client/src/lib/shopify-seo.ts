@@ -5,6 +5,8 @@ export const SHOPIFY_CANONICAL_PATH = "/shopify-development-company";
 
 export const SHOPIFY_KEYWORDS = [
   "shopify development company",
+  "shopify store design price in pakistan",
+  "shopify store design price pakistan",
   "shopify development company pakistan",
   "shopify developer karachi",
   "shopify store development",

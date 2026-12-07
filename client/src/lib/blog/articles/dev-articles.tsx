@@ -47,6 +47,28 @@ export function ShopifyCostPakistan() {
         </Li>
       </Ul>
 
+      <H2>Shopify store design price in Pakistan</H2>
+      <P>
+        Searchers often ask for <strong>shopify store design price in pakistan</strong> separately from
+        development — design covers homepage layout, collection pages, product cards, typography, and mobile
+        merchandising. At CodeVente we quote design as part of the full build, not a standalone Fiverr-style
+        template swap.
+      </P>
+      <Table
+        headers={["Design scope", "Typical PKR range", "What you get"]}
+        rows={[
+          ["Light — premium theme + brand colors/fonts", "PKR 40,000 – 80,000", "Logo placement, sections, basic homepage"],
+          ["Branded — custom sections & collection layouts", "PKR 80,000 – 200,000", "Merchandising, filters UI, mobile-first PDP"],
+          ["Full redesign + dev — Online Store 2.0", "PKR 150,000 – 400,000+", "Fiabila-style storefront, checkout, launch"],
+        ]}
+      />
+      <P>
+        Design-only quotes without catalog setup, checkout rules, or training rarely survive first launch — we
+        recommend scoping design together with{" "}
+        <InternalLink href="/shopify-development-company">Shopify development</InternalLink> so the store you
+        approve is the store you can operate.
+      </P>
+
       <H2>Typical Shopify development cost in Pakistan (2026)</H2>
       <Table
         headers={["Project type", "Typical PKR range", "Timeline"]}
@@ -103,8 +125,10 @@ export function ShopifyCostPakistan() {
 
       <Callout>
         Need a Shopify store built for the Pakistani market?{" "}
-        <InternalLink href="/services/shopify-development">View our Shopify development service</InternalLink>{" "}
-        or <InternalLink href="/contact">request a quote</InternalLink>.
+        <InternalLink href="/shopify-development-company">Shopify development company</InternalLink>
+        ,{" "}
+        <InternalLink href="/services/shopify-development">service details</InternalLink>, or{" "}
+        <InternalLink href="/contact">request a quote</InternalLink>.
       </Callout>
     </>
   );
