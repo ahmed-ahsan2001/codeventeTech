@@ -100,17 +100,26 @@ const NAV_LINKS = [
   ["/contact", "Contact"],
 ];
 
-/** Crawler-visible fallback content; React replaces it when the app mounts. */
-function staticBody(route) {
+/** Crawler-visible fallback — sibling of #root so React mount does not flash raw text. */
+function seoFallbackBlock(route) {
   const h1 = route.ogTitle || route.title;
   const links = NAV_LINKS.filter(([p]) => p !== route.path)
     .map(([p, label]) => `<li><a href="${p}">${escapeHtml(label)}</a></li>`)
     .join("");
-  return `<div id="root"><main><h1>${escapeHtml(h1)}</h1><p>${escapeHtml(route.description)}</p><nav aria-label="Main"><ul>${links}</ul></nav></main></div>`;
+  return `<div id="cv-seo-fallback" class="cv-seo-fallback" aria-hidden="true"><main><h1>${escapeHtml(h1)}</h1><p>${escapeHtml(route.description)}</p><nav aria-label="Main"><ul>${links}</ul></nav></main></div>\n    <div id="root"></div>`;
 }
 
+const ROOT_PLACEHOLDER = '<div id="root"></div>';
+
 for (const route of PRERENDER_ROUTES) {
-  const html = patchHead(template, route).replace('<div id="root"></div>', staticBody(route));
+  let html = patchHead(template, route);
+  if (html.includes('id="cv-seo-fallback"')) {
+    html = html.replace(/<div id="cv-seo-fallback"[\s\S]*?<\/div>\s*<div id="root"><\/div>/, seoFallbackBlock(route));
+  } else if (html.includes('<div id="root"><main>')) {
+    html = html.replace(/<div id="root">[\s\S]*?<\/div>\s*(?=<script|<\/body>)/, seoFallbackBlock(route));
+  } else {
+    html = html.replace(ROOT_PLACEHOLDER, seoFallbackBlock(route));
+  }
   if (route.path === "/") {
     fs.writeFileSync(templatePath, html, "utf-8");
     continue;
