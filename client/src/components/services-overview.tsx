@@ -37,13 +37,33 @@ export default function ServicesOverview() {
           <SectionHeader
             eyebrow="Services"
             title="End-to-End Product & Operations Engineering"
-            description="From AI integration and full-stack development to ERPNext deployment — one team, one vision, zero friction."
-            dark
             align="center"
+            compact
           />
+          <div className="max-w-2xl mx-auto text-center -mt-2 md:-mt-3 mb-10 md:mb-12">
+            <p className="text-base md:text-lg text-slate-600 leading-relaxed">
+              One team for{" "}
+              <span className="text-slate-900 font-medium">AI and custom software</span>,{" "}
+              <span className="text-slate-900 font-medium">web and mobile products</span>, and{" "}
+              <span className="text-slate-900 font-medium">ERP and CRM deployment</span> — from first workshop
+              to go-live support.
+            </p>
+            <ul className="flex flex-wrap items-center justify-center gap-2 mt-6">
+              {["Discovery → build → launch", "Karachi HQ · remote delivery", "No vendor handoffs"].map(
+                (line) => (
+                  <li
+                    key={line}
+                    className="text-xs font-medium text-slate-600 bg-white border border-slate-200 rounded-full px-3.5 py-1.5 shadow-sm"
+                  >
+                    {line}
+                  </li>
+                ),
+              )}
+            </ul>
+          </div>
         </FadeInSection>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mt-16">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
           {SERVICES.map((service, index) => {
             const Icon = iconMap[service.icon as keyof typeof iconMap];
             const colorClass = colorMap[service.color] ?? colorMap.blue;
