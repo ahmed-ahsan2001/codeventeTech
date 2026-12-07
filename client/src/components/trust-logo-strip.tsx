@@ -9,17 +9,17 @@ function LogoMark({ name, logo, darkBg, appIcon, embedded }: TrustLogo) {
         src={logo}
         alt=""
         aria-hidden
-        className="h-14 w-14 rounded-2xl object-cover shadow-sm ring-1 ring-slate-200/80"
+        className="h-[4.5rem] w-[4.5rem] rounded-2xl object-cover shadow-sm ring-1 ring-slate-200/80 sm:h-20 sm:w-20"
         loading="lazy"
-        width={56}
-        height={56}
+        width={80}
+        height={80}
       />
     );
   }
 
   if (embedded) {
     return (
-      <div className="h-14 w-full rounded-lg overflow-hidden ring-1 ring-slate-200">
+      <div className="h-[4.5rem] w-full rounded-xl overflow-hidden ring-1 ring-slate-200 sm:h-20">
         <img
           src={logo}
           alt=""
@@ -34,7 +34,7 @@ function LogoMark({ name, logo, darkBg, appIcon, embedded }: TrustLogo) {
   return (
     <div
       className={cn(
-        "flex h-14 w-full items-center justify-center rounded-lg px-3",
+        "flex h-[4.5rem] w-full items-center justify-center rounded-xl px-4 sm:h-20",
         darkBg ? "bg-slate-900" : "bg-white",
       )}
     >
@@ -42,7 +42,7 @@ function LogoMark({ name, logo, darkBg, appIcon, embedded }: TrustLogo) {
         src={logo}
         alt=""
         aria-hidden
-        className="max-h-10 max-w-[120px] w-auto object-contain"
+        className="max-h-12 max-w-[150px] w-auto object-contain sm:max-h-14 sm:max-w-[180px]"
         loading="lazy"
       />
     </div>
@@ -51,12 +51,12 @@ function LogoMark({ name, logo, darkBg, appIcon, embedded }: TrustLogo) {
 
 export function TrustLogoItem({ name, logo, darkBg, appIcon, embedded, href }: TrustLogo) {
   const card = (
-    <div className="mx-3 flex min-w-[148px] max-w-[168px] flex-col items-center gap-2.5 py-1">
+    <div className="mx-4 flex min-w-[200px] max-w-[220px] flex-col items-center gap-3 py-2 sm:min-w-[220px] sm:max-w-[240px]">
       <div
         className={cn(
-          "flex w-full items-center justify-center",
-          !appIcon && !embedded && "rounded-xl border border-slate-200 bg-slate-50/80 p-2 shadow-sm",
-          (appIcon || embedded) && "px-0.5",
+          "flex w-full items-center justify-center min-h-[4.5rem] sm:min-h-20",
+          !appIcon && !embedded && "rounded-2xl border border-slate-200 bg-slate-50/80 p-3 shadow-sm",
+          (appIcon || embedded) && "px-1",
         )}
       >
         <LogoMark
@@ -67,7 +67,7 @@ export function TrustLogoItem({ name, logo, darkBg, appIcon, embedded, href }: T
           embedded={embedded}
         />
       </div>
-      <p className="text-center text-[11px] font-medium leading-snug text-slate-600 line-clamp-2 sm:text-xs">
+      <p className="text-center text-xs font-medium leading-snug text-slate-600 line-clamp-2 sm:text-sm">
         {name}
       </p>
     </div>

@@ -55,7 +55,7 @@ export function MarqueeLight({ children, reverse, speed, className }: MarqueePro
       />
       <div className="overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
         <div
-          className={`flex gap-4 w-max ${reverse ? "marquee-track-reverse" : "marquee-track"}`}
+          className={`flex gap-6 sm:gap-8 w-max items-stretch ${reverse ? "marquee-track-reverse" : "marquee-track"}`}
           style={{ animationDuration: speedMap[speed ?? "normal"] }}
         >
           {children}

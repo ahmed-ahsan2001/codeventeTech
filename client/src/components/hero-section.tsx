@@ -52,7 +52,7 @@ export default function HeroSection() {
       </div>
 
       {/* Content */}
-      <div className="section-container relative z-20 w-full pt-32 pb-20 lg:pt-40 lg:pb-32">
+      <div className="section-container relative z-20 w-full pt-32 pb-12 lg:pt-40 lg:pb-14">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
           <div className="lg:col-span-7">
             <FadeInSection delay={0} direction="up">
@@ -166,7 +166,7 @@ export default function HeroSection() {
 
         {/* Scroll indicator */}
         <motion.div
-          className="hidden lg:flex flex-col items-center gap-2 mt-20 lg:mt-24 text-slate-600"
+          className="hidden lg:flex flex-col items-center gap-2 mt-10 lg:mt-12 text-slate-600"
           animate={{ y: [0, 6, 0] }}
           transition={{ duration: 2.5, repeat: Infinity }}
         >

@@ -79,98 +79,100 @@ export default function Home() {
       <HeroSection />
 
       {/* Trust bar */}
-      <section className="section-padding-sm bg-white border-y border-slate-100">
+      <section className="pt-6 pb-12 md:pt-8 md:pb-14 bg-white border-y border-slate-100">
         <div className="section-container">
           <SectionHeader
             eyebrow="Trusted By"
             title="Growing Brands Across Pakistan & Beyond"
             align="center"
+            compact
           />
-          <div className="mt-10">
-            <MarqueeLight speed="slow">
-              <TrustLogoItems />
-            </MarqueeLight>
-          </div>
+          <MarqueeLight speed="slow" className="py-2">
+            <TrustLogoItems />
+          </MarqueeLight>
         </div>
       </section>
 
-      {/* Impact metrics */}
+      {/* Impact + work showcase */}
       <section className="relative section-padding section-dark overflow-hidden border-y border-slate-200">
         <div className="section-container relative z-10">
-          <FadeInSection direction="up">
-            <SectionHeader
-              eyebrow="Impact"
-              title="Numbers That Speak"
-              description="Real results from startups and businesses who trusted us with their vision."
-              dark
-              align="center"
-            />
-          </FadeInSection>
-
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-5 max-w-5xl mx-auto mt-14">
-            {[
-              { icon: Target, label: "Projects Delivered", value: 50, suffix: "+", color: "text-cyan-400" },
-              { icon: Sparkles, label: "Client Satisfaction", value: 95, suffix: "%", color: "text-neon-purple" },
-              { icon: TrendingUp, label: "Industries Served", value: 12, suffix: "+", color: "text-electric" },
-              { icon: Zap, label: "Avg. Speed Increase", value: 2.4, suffix: "x", color: "text-cyan-400", decimals: 1 },
-            ].map((stat, index) => {
-              const Icon = stat.icon;
-              return (
-                <FadeInSection key={stat.label} delay={index * 0.08} direction="up">
-                  <motion.div
-                    className="card-holographic p-6 text-center group"
-                    whileHover={{ y: -4 }}
-                    transition={{ duration: 0.3 }}
-                  >
-                    <Icon className={`w-6 h-6 ${stat.color} mx-auto mb-4 group-hover:scale-110 transition-transform`} />
-                    <div className="text-4xl font-bold text-slate-900 mb-1">
-                      <CountUp end={stat.value} suffix={stat.suffix} decimals={stat.decimals ?? 0} duration={2.5} />
-                    </div>
-                    <div className="text-xs text-slate-500 uppercase tracking-wider">{stat.label}</div>
-                  </motion.div>
-                </FadeInSection>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      {/* Work showcase strip */}
-      <section className="section-padding-sm bg-white border-b border-slate-100">
-        <div className="section-container">
-          <FadeInSection direction="up">
-            <SectionHeader
-              eyebrow="Our Work"
-              title="Real Products, Real Screenshots"
-              description="From ERPNext deployments to mobile apps and e-commerce — a glimpse of what we ship."
-              align="center"
-            />
-          </FadeInSection>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-10">
-            {[
-              { src: erpAccountsDashboard, alt: "ERPNext accounts dashboard", label: "ERPNext Finance" },
-              { src: erpIntegrations, alt: "ERPNext integrations", label: "Integrations" },
-              { src: erpMigrationCloud, alt: "Cloud migration", label: "Cloud & Migration" },
-              { src: erpTrainingSupport, alt: "ERP training and support", label: "Training & Support" },
-            ].map((item, index) => (
-              <FadeInSection key={item.label} delay={index * 0.08} direction="up">
-                <motion.div
-                  className="group relative rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-sm aspect-[4/3]"
-                  whileHover={{ y: -4 }}
-                  transition={{ duration: 0.3 }}
-                >
-                  <img
-                    src={item.src}
-                    alt={item.alt}
-                    className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
-                    loading="lazy"
-                  />
-                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/70 to-transparent p-3 pt-8">
-                    <p className="text-xs font-semibold text-white">{item.label}</p>
-                  </div>
-                </motion.div>
+          <div className="grid lg:grid-cols-2 gap-12 lg:gap-14 xl:gap-16 items-start">
+            <div>
+              <FadeInSection direction="up">
+                <SectionHeader
+                  eyebrow="Impact"
+                  title="Numbers That Speak"
+                  description="Real results from startups and businesses who trusted us with their vision."
+                  align="left"
+                  compact
+                />
               </FadeInSection>
-            ))}
+              <div className="grid grid-cols-2 gap-4">
+                {[
+                  { icon: Target, label: "Projects Delivered", value: 50, suffix: "+", color: "text-cyan-400" },
+                  { icon: Sparkles, label: "Client Satisfaction", value: 95, suffix: "%", color: "text-neon-purple" },
+                  { icon: TrendingUp, label: "Industries Served", value: 12, suffix: "+", color: "text-electric" },
+                  { icon: Zap, label: "Avg. Speed Increase", value: 2.4, suffix: "x", color: "text-cyan-400", decimals: 1 },
+                ].map((stat, index) => {
+                  const Icon = stat.icon;
+                  return (
+                    <FadeInSection key={stat.label} delay={index * 0.08} direction="up">
+                      <motion.div
+                        className="card-holographic p-5 sm:p-6 text-center group h-full"
+                        whileHover={{ y: -4 }}
+                        transition={{ duration: 0.3 }}
+                      >
+                        <Icon className={`w-6 h-6 ${stat.color} mx-auto mb-3 group-hover:scale-110 transition-transform`} />
+                        <div className="text-3xl sm:text-4xl font-bold text-slate-900 mb-1">
+                          <CountUp end={stat.value} suffix={stat.suffix} decimals={stat.decimals ?? 0} duration={2.5} />
+                        </div>
+                        <div className="text-[10px] sm:text-xs text-slate-500 uppercase tracking-wider leading-snug">
+                          {stat.label}
+                        </div>
+                      </motion.div>
+                    </FadeInSection>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div>
+              <FadeInSection direction="up">
+                <SectionHeader
+                  eyebrow="Our Work"
+                  title="Real Products, Real Screenshots"
+                  description="From ERPNext deployments to mobile apps and e-commerce — a glimpse of what we ship."
+                  align="left"
+                  compact
+                />
+              </FadeInSection>
+              <div className="grid grid-cols-2 gap-4">
+                {[
+                  { src: erpAccountsDashboard, alt: "ERPNext accounts dashboard", label: "ERPNext Finance" },
+                  { src: erpIntegrations, alt: "ERPNext integrations", label: "Integrations" },
+                  { src: erpMigrationCloud, alt: "Cloud migration", label: "Cloud & Migration" },
+                  { src: erpTrainingSupport, alt: "ERP training and support", label: "Training & Support" },
+                ].map((item, index) => (
+                  <FadeInSection key={item.label} delay={index * 0.08} direction="up">
+                    <motion.div
+                      className="group relative rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-sm aspect-[4/3]"
+                      whileHover={{ y: -4 }}
+                      transition={{ duration: 0.3 }}
+                    >
+                      <img
+                        src={item.src}
+                        alt={item.alt}
+                        className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                        loading="lazy"
+                      />
+                      <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/70 to-transparent p-3 pt-8">
+                        <p className="text-xs font-semibold text-white">{item.label}</p>
+                      </div>
+                    </motion.div>
+                  </FadeInSection>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>

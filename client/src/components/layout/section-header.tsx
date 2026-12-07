@@ -7,6 +7,8 @@ interface SectionHeaderProps {
   description?: string;
   align?: "left" | "center";
   dark?: boolean;
+  /** Tighter bottom margin for logo bars and compact bands */
+  compact?: boolean;
 }
 
 export default function SectionHeader({
@@ -14,13 +16,15 @@ export default function SectionHeader({
   title,
   description,
   align = "center",
+  compact = false,
 }: SectionHeaderProps) {
   const alignClass = align === "center" ? "text-center mx-auto" : "text-left";
   const maxWidth = align === "center" ? "max-w-3xl" : "max-w-2xl";
+  const spacing = compact ? "mb-5 md:mb-6" : "mb-14 md:mb-16";
 
   return (
     <motion.div
-      className={`mb-14 md:mb-16 ${alignClass} ${maxWidth}`}
+      className={`${spacing} ${alignClass} ${maxWidth}`}
       initial={{ opacity: 0, y: 24 }}
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.55 }}
