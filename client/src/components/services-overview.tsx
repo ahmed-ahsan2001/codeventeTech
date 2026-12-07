@@ -7,6 +7,7 @@ import { getServicePath } from "@/lib/service-seo";
 import SectionHeader from "@/components/layout/section-header";
 import FadeInSection from "@/components/animations/FadeInSection";
 import NoiseOverlay from "@/components/effects/NoiseOverlay";
+import ServiceIcon3D from "@/components/services/service-icon-3d";
 
 const iconMap = {
   code: Code,
@@ -16,15 +17,6 @@ const iconMap = {
   palette: Palette,
   "layout-grid": LayoutGrid,
   users: Users,
-};
-
-const colorMap: Record<string, string> = {
-  blue: "from-electric/20 to-electric/5 border-electric/20 group-hover:border-electric/40",
-  violet: "from-neon-purple/20 to-neon-purple/5 border-neon-purple/20 group-hover:border-neon-purple/40",
-  emerald: "from-emerald-500/20 to-emerald-500/5 border-emerald-500/20 group-hover:border-emerald-500/40",
-  cyan: "from-cyan-500/20 to-cyan-500/5 border-cyan-500/20 group-hover:border-cyan-500/40",
-  amber: "from-amber-500/20 to-amber-500/5 border-amber-500/20 group-hover:border-amber-500/40",
-  rose: "from-rose-500/20 to-rose-500/5 border-rose-500/20 group-hover:border-rose-500/40",
 };
 
 export default function ServicesOverview() {
@@ -66,7 +58,6 @@ export default function ServicesOverview() {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
           {SERVICES.map((service, index) => {
             const Icon = iconMap[service.icon as keyof typeof iconMap];
-            const colorClass = colorMap[service.color] ?? colorMap.blue;
             return (
               <FadeInSection key={service.id} delay={index * 0.07} direction="up">
                 <Link href={getServicePath(service.id)}>
@@ -76,9 +67,7 @@ export default function ServicesOverview() {
                     transition={{ duration: 0.3 }}
                   >
                     <div className="flex items-start justify-between mb-5">
-                      <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${colorClass} border flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}>
-                        <Icon className="w-5 h-5 text-cyan-400" />
-                      </div>
+                      <ServiceIcon3D icon={Icon} color={service.color} />
                       <span className="text-[10px] font-mono text-slate-600 tracking-wider">
                         {String(index + 1).padStart(2, "0")}
                       </span>
