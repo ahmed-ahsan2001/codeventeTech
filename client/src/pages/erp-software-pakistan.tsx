@@ -158,52 +158,10 @@ export default function ErpSoftwarePakistan() {
         </div>
       </section>
 
-      {/* Services grid — provider core */}
-      <section id="solutions" className="section-padding section-light scroll-mt-24">
-        <div className="section-container">
-          <FadeInSection direction="up">
-            <SectionHeader
-              eyebrow="Our ERP services"
-              title="End-to-end ERP solutions for Pakistani businesses"
-              description="Consulting through support — the same delivery model established ERP providers offer, built on open-source ERPNext."
-              align="center"
-            />
-          </FadeInSection>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-10">
-            {ERP_PROVIDER_SERVICES.map((service, i) => {
-              const Icon = SERVICE_ICONS[i] ?? ClipboardList;
-              return (
-                <FadeInSection key={service.title} delay={i * 0.05}>
-                  <motion.article
-                    className="card-light p-6 h-full border border-slate-200"
-                    whileHover={{ y: -4 }}
-                    transition={{ duration: 0.25 }}
-                  >
-                    <div className="w-11 h-11 rounded-xl bg-electric/10 flex items-center justify-center mb-4">
-                      <Icon className="w-5 h-5 text-electric" />
-                    </div>
-                    <h3 className="font-semibold text-slate-900 mb-2">{service.title}</h3>
-                    <p className="text-sm text-slate-600 leading-relaxed">{service.description}</p>
-                  </motion.article>
-                </FadeInSection>
-              );
-            })}
-          </div>
-          <div className="text-center mt-10">
-            <Link href="/erpnext-implementation">
-              <Button variant="outline" className="rounded-xl gap-2 border-slate-200">
-                View full implementation services
-                <ArrowRight className="w-4 h-4" />
-              </Button>
-            </Link>
-          </div>
-        </div>
-      </section>
-
       {/* Modules */}
       <section
         id="modules"
-        className="section-padding relative overflow-hidden border-y border-slate-200/80 bg-gradient-to-br from-white via-cyan-50/40 to-emerald-50/30 scroll-mt-24"
+        className="section-padding relative overflow-hidden border-b border-slate-200/80 bg-gradient-to-br from-white via-cyan-50/40 to-emerald-50/30 scroll-mt-24"
       >
         <div
           className="pointer-events-none absolute inset-0 opacity-40"
@@ -247,6 +205,48 @@ export default function ErpSoftwarePakistan() {
                 </FadeInSection>
               );
             })}
+          </div>
+        </div>
+      </section>
+
+      {/* Services grid — provider core */}
+      <section id="solutions" className="section-padding section-light scroll-mt-24">
+        <div className="section-container">
+          <FadeInSection direction="up">
+            <SectionHeader
+              eyebrow="Our ERP services"
+              title="End-to-end ERP solutions for Pakistani businesses"
+              description="Consulting through support — the same delivery model established ERP providers offer, built on open-source ERPNext."
+              align="center"
+            />
+          </FadeInSection>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-10">
+            {ERP_PROVIDER_SERVICES.map((service, i) => {
+              const Icon = SERVICE_ICONS[i] ?? ClipboardList;
+              return (
+                <FadeInSection key={service.title} delay={i * 0.05}>
+                  <motion.article
+                    className="card-light p-6 h-full border border-slate-200"
+                    whileHover={{ y: -4 }}
+                    transition={{ duration: 0.25 }}
+                  >
+                    <div className="w-11 h-11 rounded-xl bg-electric/10 flex items-center justify-center mb-4">
+                      <Icon className="w-5 h-5 text-electric" />
+                    </div>
+                    <h3 className="font-semibold text-slate-900 mb-2">{service.title}</h3>
+                    <p className="text-sm text-slate-600 leading-relaxed">{service.description}</p>
+                  </motion.article>
+                </FadeInSection>
+              );
+            })}
+          </div>
+          <div className="text-center mt-10">
+            <Link href="/erpnext-implementation">
+              <Button variant="outline" className="rounded-xl gap-2 border-slate-200">
+                View full implementation services
+                <ArrowRight className="w-4 h-4" />
+              </Button>
+            </Link>
           </div>
         </div>
       </section>
