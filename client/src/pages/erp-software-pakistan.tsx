@@ -9,16 +9,18 @@ import {
   Factory,
   GraduationCap,
   Headset,
+  Landmark,
   MapPin,
+  Package,
   Settings,
-  ShoppingBag,
-  Star,
-  Store,
+  ShoppingCart,
+  TrendingUp,
   Truck,
+  Users,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import SEOHead from "@/components/seo-head";
-import PageBreadcrumbs from "@/components/layout/page-breadcrumbs";
+import ErpHubLanding from "@/components/sections/erp-hub-landing";
 import SectionHeader from "@/components/layout/section-header";
 import CTABanner from "@/components/layout/cta-banner";
 import FadeInSection from "@/components/animations/FadeInSection";
@@ -32,7 +34,6 @@ import {
 } from "@/components/ui/accordion";
 import { TESTIMONIALS } from "@/lib/constants";
 import { SERVICE_DETAILS } from "@/lib/content";
-import erpAccounts from "@/assets/erp/accounts-dashboard.png";
 import erpMigrationCloud from "@/assets/erp/migration-cloud.png";
 import { ERP_MODULES } from "@/lib/erp-seo";
 import {
@@ -47,8 +48,6 @@ import {
 } from "@/lib/erp-hub-seo";
 import {
   ERP_HUB_QUERY_SECTIONS,
-  ERP_PROVIDER_INDUSTRIES,
-  ERP_PROVIDER_PILLS,
   ERP_PROVIDER_SERVICES,
   ERP_PROVIDER_WHY,
 } from "@/lib/erp-hub-content";
@@ -57,7 +56,51 @@ const workflow = SERVICE_DETAILS["erp-implementation"].workflow;
 const technologies = SERVICE_DETAILS["erp-implementation"].technologies;
 
 const SERVICE_ICONS = [ClipboardList, Settings, Database, Cloud, GraduationCap, Headset] as const;
-const INDUSTRY_ICONS = [Store, Factory, Truck, ShoppingBag] as const;
+/** Visual styling per ERP_MODULES row (erp-seo.ts) */
+const ERP_MODULE_UI = [
+  {
+    Icon: Landmark,
+    iconWrap: "bg-emerald-100 ring-emerald-500/25",
+    iconColor: "text-emerald-700",
+    accentBar: "bg-gradient-to-r from-emerald-500 to-teal-400",
+    cardHover: "hover:border-emerald-300/60 hover:shadow-emerald-500/10",
+  },
+  {
+    Icon: Package,
+    iconWrap: "bg-sky-100 ring-sky-500/25",
+    iconColor: "text-sky-700",
+    accentBar: "bg-gradient-to-r from-sky-500 to-cyan-400",
+    cardHover: "hover:border-sky-300/60 hover:shadow-sky-500/10",
+  },
+  {
+    Icon: TrendingUp,
+    iconWrap: "bg-violet-100 ring-violet-500/25",
+    iconColor: "text-violet-700",
+    accentBar: "bg-gradient-to-r from-violet-500 to-purple-400",
+    cardHover: "hover:border-violet-300/60 hover:shadow-violet-500/10",
+  },
+  {
+    Icon: ShoppingCart,
+    iconWrap: "bg-amber-100 ring-amber-500/25",
+    iconColor: "text-amber-800",
+    accentBar: "bg-gradient-to-r from-amber-500 to-orange-400",
+    cardHover: "hover:border-amber-300/60 hover:shadow-amber-500/10",
+  },
+  {
+    Icon: Factory,
+    iconWrap: "bg-rose-100 ring-rose-500/25",
+    iconColor: "text-rose-700",
+    accentBar: "bg-gradient-to-r from-rose-500 to-pink-400",
+    cardHover: "hover:border-rose-300/60 hover:shadow-rose-500/10",
+  },
+  {
+    Icon: Users,
+    iconWrap: "bg-cyan-100 ring-cyan-500/25",
+    iconColor: "text-cyan-800",
+    accentBar: "bg-gradient-to-r from-cyan-500 to-electric",
+    cardHover: "hover:border-cyan-300/60 hover:shadow-cyan-500/10",
+  },
+] as const;
 
 const COMPARISON = [
   {
@@ -99,79 +142,9 @@ export default function ErpSoftwarePakistan() {
         jsonLd={erpHubAllJsonLd()}
       />
 
-      {/* Hero — ERP provider positioning */}
-      <section className="relative overflow-hidden bg-white border-b border-slate-100 pt-32 pb-14 md:pt-40 md:pb-20">
-        <div className="aurora-bg opacity-60" />
-        <div className="hero-mesh" />
-        <div className="section-container relative z-10">
-          <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-            <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.55 }}>
-              <PageBreadcrumbs items={[{ label: "Home", href: "/" }, { label: "ERP solutions Pakistan" }]} />
-              <div className="flex flex-wrap gap-2 mb-5">
-                {ERP_PROVIDER_PILLS.map((pill) => (
-                  <span
-                    key={pill}
-                    className="text-[11px] font-semibold uppercase tracking-wide text-slate-600 bg-slate-50 border border-slate-200 rounded-full px-3 py-1"
-                  >
-                    {pill}
-                  </span>
-                ))}
-              </div>
-              <h1 className="heading-display text-slate-900 mb-6">
-                <span className="gradient-text">ERP solutions provider</span> in Pakistan
-              </h1>
-              <p className="text-lead mb-5">
-                CodeVente is an ERP solution provider specializing in <strong>ERPNext</strong> — erp software,
-                accounting, inventory, and operations for Pakistani businesses that have outgrown spreadsheets and
-                disconnected tools.
-              </p>
-              <p className="text-sm text-slate-600 leading-relaxed mb-6">
-                From discovery and data migration to customization, hosting, and go-live training — one partner for{" "}
-                <strong>erp solutions pakistan</strong> teams can run day to day, including{" "}
-                <strong>erp accounting software in pakistan</strong> configured for your chart of accounts and branches.
-              </p>
-              <div className="flex items-center gap-3 mb-8 text-sm text-slate-600">
-                <span className="flex text-amber-400">
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-current" />
-                  ))}
-                </span>
-                <span>5.0 from {TESTIMONIALS.length} client reviews</span>
-              </div>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/contact">
-                  <Button size="lg" className="btn-primary-gradient rounded-xl px-8 py-6 gap-2 w-full sm:w-auto">
-                    Talk to an ERP expert
-                    <ArrowRight className="w-4 h-4" />
-                  </Button>
-                </Link>
-                <Link href="/erpnext-implementation">
-                  <Button size="lg" variant="outline" className="rounded-xl px-8 py-6 border-slate-200 w-full sm:w-auto">
-                    ERPNext implementation
-                  </Button>
-                </Link>
-              </div>
-            </motion.div>
-            <motion.div
-              initial={{ opacity: 0, y: 24 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.55, delay: 0.1 }}
-            >
-              <div className="rounded-3xl overflow-hidden border border-slate-200 shadow-[0_24px_60px_-20px_rgba(0,102,255,0.2)] bg-white">
-                <img
-                  src={erpAccounts}
-                  alt="ERP accounting software in Pakistan — ERPNext accounts and ageing dashboard"
-                  className="w-full aspect-[4/3] object-cover object-top"
-                  loading="eager"
-                />
-              </div>
-              <p className="text-xs text-slate-500 mt-3 text-center">
-                ERPNext dashboards we configure for finance and operations teams
-              </p>
-            </motion.div>
-          </div>
-        </div>
-      </section>
+      <div className="pt-[72px] md:pt-[80px]">
+        <ErpHubLanding />
+      </div>
 
       {/* Trust strip */}
       <section className="border-b border-slate-100 bg-slate-50/80 py-6">
@@ -186,7 +159,7 @@ export default function ErpSoftwarePakistan() {
       </section>
 
       {/* Services grid — provider core */}
-      <section className="section-padding section-light">
+      <section id="solutions" className="section-padding section-light scroll-mt-24">
         <div className="section-container">
           <FadeInSection direction="up">
             <SectionHeader
@@ -228,24 +201,52 @@ export default function ErpSoftwarePakistan() {
       </section>
 
       {/* Modules */}
-      <section className="section-padding section-dark">
+      <section
+        id="modules"
+        className="section-padding relative overflow-hidden border-y border-slate-200/80 bg-gradient-to-br from-white via-cyan-50/40 to-emerald-50/30 scroll-mt-24"
+      >
+        <div
+          className="pointer-events-none absolute inset-0 opacity-40"
+          aria-hidden
+          style={{
+            backgroundImage:
+              "radial-gradient(circle at 20% 20%, rgba(0,102,255,0.08), transparent 45%), radial-gradient(circle at 80% 70%, rgba(16,185,129,0.1), transparent 40%)",
+          }}
+        />
         <div className="section-container relative z-10">
-          <SectionHeader
-            eyebrow="ERP modules"
-            title="ERP accounting software & operations in one system"
-            description="Configure the modules you need first — add manufacturing, HR, or CRM in later phases."
-            dark
-            align="center"
-          />
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-10">
-            {ERP_MODULES.map((mod, i) => (
-              <FadeInSection key={mod.name} delay={i * 0.05}>
-                <article className="card-holographic p-6 h-full">
-                  <h3 className="font-semibold text-slate-900 mb-2">{mod.name}</h3>
-                  <p className="text-sm text-slate-600 leading-relaxed">{mod.desc}</p>
-                </article>
-              </FadeInSection>
-            ))}
+          <FadeInSection direction="up">
+            <div className="text-center max-w-3xl mx-auto mb-10 md:mb-12">
+              <p className="text-xs font-semibold uppercase tracking-widest text-electric mb-3">ERP modules</p>
+              <h2 className="heading-section text-slate-900 mb-4">
+                ERP accounting software &amp; operations in one system
+              </h2>
+              <p className="text-lead-light">
+                Configure the modules you need first — add manufacturing, HR, or CRM in later phases.
+              </p>
+            </div>
+          </FadeInSection>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6">
+            {ERP_MODULES.map((mod, i) => {
+              const ui = ERP_MODULE_UI[i] ?? ERP_MODULE_UI[0];
+              const { Icon } = ui;
+              return (
+                <FadeInSection key={mod.name} delay={i * 0.05}>
+                  <motion.article
+                    className={`relative overflow-hidden rounded-2xl border border-slate-200/90 bg-white/90 backdrop-blur-sm p-6 h-full shadow-[0_8px_30px_-12px_rgba(15,23,42,0.12)] transition-all duration-300 ${ui.cardHover} hover:shadow-lg hover:-translate-y-0.5`}
+                    whileHover={{ y: -2 }}
+                  >
+                    <div className={`absolute inset-x-0 top-0 h-1 ${ui.accentBar}`} />
+                    <div
+                      className={`mt-1 mb-4 inline-flex w-12 h-12 items-center justify-center rounded-xl ring-2 ring-inset ${ui.iconWrap}`}
+                    >
+                      <Icon className={`w-6 h-6 ${ui.iconColor}`} strokeWidth={1.75} />
+                    </div>
+                    <h3 className="font-semibold text-slate-900 mb-2">{mod.name}</h3>
+                    <p className="text-sm text-slate-600 leading-relaxed">{mod.desc}</p>
+                  </motion.article>
+                </FadeInSection>
+              );
+            })}
           </div>
         </div>
       </section>
@@ -308,35 +309,6 @@ export default function ErpSoftwarePakistan() {
                 </div>
               </FadeInSection>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Industries */}
-      <section className="section-padding section-dark">
-        <div className="section-container relative z-10">
-          <SectionHeader
-            eyebrow="Industries"
-            title="ERP solutions across sectors in Pakistan"
-            description="Retail, manufacturing, trading, and service businesses — configured for how you operate."
-            dark
-            align="center"
-          />
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10">
-            {ERP_PROVIDER_INDUSTRIES.map((row, i) => {
-              const Icon = INDUSTRY_ICONS[i] ?? Store;
-              return (
-                <FadeInSection key={row.title} delay={i * 0.06}>
-                  <div className="card-holographic p-6 h-full text-center">
-                    <div className="mx-auto w-12 h-12 rounded-xl bg-electric/10 flex items-center justify-center mb-4">
-                      <Icon className="w-6 h-6 text-electric" />
-                    </div>
-                    <h3 className="font-semibold text-slate-900 mb-2">{row.title}</h3>
-                    <p className="text-sm text-slate-600">{row.description}</p>
-                  </div>
-                </FadeInSection>
-              );
-            })}
           </div>
         </div>
       </section>
@@ -463,7 +435,7 @@ export default function ErpSoftwarePakistan() {
       </section>
 
       {/* Guides */}
-      <section className="section-padding section-light">
+      <section id="resources" className="section-padding section-light scroll-mt-24">
         <div className="section-container">
           <SectionHeader
             eyebrow="Resources"
