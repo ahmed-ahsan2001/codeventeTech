@@ -18,6 +18,69 @@ export const ERP_HUB_ASSETS = {
   ],
 } as const;
 
+const ERP_HUB_CONT = "/erp-hub/continuation" as const;
+
+/** Continuation sections — copy from codevente_continuation_assets */
+export const ERP_HUB_CONTINUATION_ASSETS = {
+  whyMosque: `${ERP_HUB_CONT}/why-choose-mosque-scene.png`,
+  servicesLaptop: `${ERP_HUB_CONT}/services-laptop-dashboard-plant.png`,
+  faqIllustration: `${ERP_HUB_CONT}/faq-question-illustration.png`,
+  ctaBanner: `${ERP_HUB_CONT}/footer-islamabad-banner.png`,
+  whyIcons: [
+    `${ERP_HUB_CONT}/benefit-trusted-expertise-icon.png`,
+    `${ERP_HUB_CONT}/benefit-dedicated-support-icon.png`,
+    `${ERP_HUB_CONT}/benefit-scalable-solutions-icon.png`,
+    `${ERP_HUB_CONT}/benefit-customization-icon.png`,
+    `${ERP_HUB_CONT}/benefit-affordable-pricing-icon.png`,
+    `${ERP_HUB_CONT}/benefit-proven-results-icon.png`,
+  ],
+  processIcons: [
+    `${ERP_HUB_CONT}/process-consultation-icon.png`,
+    `${ERP_HUB_CONT}/process-planning-icon.png`,
+    `${ERP_HUB_CONT}/process-implementation-icon.png`,
+    `${ERP_HUB_CONT}/process-training-icon.png`,
+    `${ERP_HUB_CONT}/process-ongoing-support-icon.png`,
+  ],
+  serviceIcons: [
+    `${ERP_HUB_CONT}/services-erp-selection-icon.png`,
+    `${ERP_HUB_CONT}/services-customization-development-icon.png`,
+    `${ERP_HUB_CONT}/services-implementation-integration-icon.png`,
+    `${ERP_HUB_CONT}/services-training-support-icon.png`,
+    `${ERP_HUB_CONT}/services-data-migration-icon.png`,
+    `${ERP_HUB_CONT}/services-maintenance-upgrades-icon.png`,
+  ],
+} as const;
+
+export const ERP_HUB_PAGE_TESTIMONIALS = [
+  {
+    id: "ahmed",
+    author: "Ahmed Raza",
+    company: "CEO, ABC Trading Co.",
+    content:
+      "CodeVente guided our ERP selection and go-live. Inventory and accounts finally match — we close month-end in days, not weeks.",
+    rating: 5,
+    avatar: `${ERP_HUB_CONT}/testimonial-ahmed-raza-avatar.png`,
+  },
+  {
+    id: "ayesha",
+    author: "Ayesha Khan",
+    company: "Operations Director, Metro Retail",
+    content:
+      "Their team configured ERPNext for our branches and trained warehouse staff patiently. Support after launch has been responsive.",
+    rating: 5,
+    avatar: `${ERP_HUB_CONT}/testimonial-ayesha-khan-avatar.png`,
+  },
+  {
+    id: "bilal",
+    author: "Bilal Ahmed",
+    company: "Founder, Precision Manufacturing",
+    content:
+      "From BOMs to shop-floor reporting, the implementation was structured and transparent. We knew every milestone before build started.",
+    rating: 5,
+    avatar: `${ERP_HUB_CONT}/testimonial-bilal-ahmed-avatar.png`,
+  },
+] as const;
+
 /** Below-fold sections (mockup: Why, Process, Services, FAQ) */
 export const ERP_HUB_WHY_FEATURES = [
   {
@@ -37,8 +100,8 @@ export const ERP_HUB_WHY_FEATURES = [
     description: "Frappe DocTypes, approvals, print formats, and integrations built upgrade-safe on ERPNext.",
   },
   {
-    title: "Transparent scoping",
-    description: "Fixed-price quotes after discovery — no surprise scope creep or published rate-card guesswork.",
+    title: "Affordable Pricing",
+    description: "Scoped quotes after discovery — clear deliverables without surprise fees or generic rate cards.",
   },
   {
     title: "Proven Results",
