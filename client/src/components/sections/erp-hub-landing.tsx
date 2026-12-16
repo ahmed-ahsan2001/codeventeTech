@@ -40,8 +40,8 @@ export default function ErpHubLanding() {
 
           {/* Tap targets over designed CTAs (approx. positions on hero-header art) */}
           <Link
-            href="/contact"
-            className="absolute left-[3%] sm:left-[5%] bottom-[14%] sm:bottom-[18%] w-[42%] max-w-[240px] h-11 sm:h-14 rounded-full opacity-0 focus:opacity-100 focus:outline focus:outline-2 focus:outline-[#5eead4] z-10"
+            href={ERP_HUB_CONTACT_HREF}
+            className="absolute z-20 left-[2%] sm:left-[4%] bottom-[10%] sm:bottom-[12%] w-[52%] sm:w-[42%] max-w-[300px] h-14 sm:h-16 rounded-full opacity-0 focus:opacity-100 focus:outline focus:outline-2 focus:outline-[#5eead4]"
             aria-label="Get a Free ERP Audit"
           />
           <a
@@ -51,9 +51,9 @@ export default function ErpHubLanding() {
           />
         </div>
 
-        {/* Functional CTAs (keyboard / mobile; art has visual buttons on desktop) */}
-        <div className="section-container py-5 flex flex-col sm:flex-row gap-3 justify-center border-t border-white/10 lg:sr-only">
-          <Link href="/contact">
+        {/* Mobile / tablet CTAs (desktop uses enlarged tap targets on hero art) */}
+        <div className="section-container py-5 flex flex-col sm:flex-row gap-3 justify-center border-t border-white/10 lg:hidden">
+          <Link href={ERP_HUB_CONTACT_HREF} className="w-full sm:w-auto">
             <Button
               size="lg"
               className="rounded-full bg-[#5eead4] text-[#062018] hover:bg-[#6ef0d4] w-full sm:w-auto gap-2 font-semibold"
@@ -62,11 +62,11 @@ export default function ErpHubLanding() {
               <ArrowRight className="w-4 h-4" />
             </Button>
           </Link>
-          <a href="#erp-comparison">
+          <a href="#erp-comparison" className="w-full sm:w-auto">
             <Button
               size="lg"
               variant="outline"
-              className="rounded-full border-white/40 text-white hover:bg-white/10 w-full sm:w-auto gap-2"
+              className="rounded-full border-white/50 !bg-transparent !text-white hover:!bg-white/10 hover:!text-white w-full sm:w-auto gap-2 [&_svg]:!text-white"
             >
               <Scale className="w-4 h-4" />
               Compare ERP Options
