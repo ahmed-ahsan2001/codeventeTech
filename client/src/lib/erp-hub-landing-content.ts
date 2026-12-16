@@ -1,5 +1,21 @@
 /** Mockup-aligned content for /erp-software-pakistan landing */
 
+/** High-res PNGs in /public/erp-hub — copy from codevente_website_assets (see erp-hub/README.md) */
+export const ERP_HUB_ASSETS = {
+  heroHeader: "/erp-hub/hero-header.png",
+  compare: [
+    "/erp-hub/erpnext-card.png",
+    "/erp-hub/odoo-card.png",
+    "/erp-hub/tally-card.png",
+  ],
+  industry: [
+    "/erp-hub/trading-distribution-card.png",
+    "/erp-hub/manufacturing-card.png",
+    "/erp-hub/retail-ecommerce-card.png",
+    "/erp-hub/services-card.png",
+  ],
+} as const;
+
 export const ERP_HUB_NAV = [
   { label: "Solutions", href: "#solutions" },
   { label: "ERP Comparison", href: "#erp-comparison" },
@@ -18,7 +34,7 @@ export const ERP_HUB_COMPARE = [
   {
     id: "erpnext",
     brand: "ERPNext",
-    tagline: "Open-source ERP on Frappe",
+    tagline: "Flexible. Powerful. Open Source.",
     description:
       "Full accounting, inventory, HR, and manufacturing in one system. We implement and support ERPNext for Pakistani SMEs.",
     href: "/erpnext-implementation",
@@ -30,7 +46,7 @@ export const ERP_HUB_COMPARE = [
   {
     id: "odoo",
     brand: "Odoo",
-    tagline: "Odoo ERP",
+    tagline: "Simple. Scalable. Versatile.",
     description:
       "Modular ERP with a large app store. Strong when you have budget for Enterprise licensing and a trusted Odoo partner.",
     href: "/blog/erpnext-vs-odoo-small-business-pakistan",
@@ -42,7 +58,7 @@ export const ERP_HUB_COMPARE = [
   {
     id: "tally",
     brand: "Tally",
-    tagline: "Tally Accounting",
+    tagline: "Trusted. Established. Efficient.",
     description:
       "Finance-led teams across Pakistan rely on Tally for accounting. We help you migrate to full operations ERP when you outgrow it.",
     href: "/blog/migrate-excel-to-erp-software",
