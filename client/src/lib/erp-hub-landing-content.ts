@@ -16,13 +16,6 @@ export const ERP_HUB_ASSETS = {
   ],
 } as const;
 
-export const ERP_HUB_NAV = [
-  { label: "Solutions", href: "#solutions" },
-  { label: "ERP Comparison", href: "#erp-comparison" },
-  { label: "Industries", href: "#industries" },
-  { label: "Resources", href: "#resources" },
-] as const;
-
 export const ERP_HUB_MODULE_PILLS = [
   { label: "Accounting", href: "#modules" },
   { label: "Inventory", href: "#modules" },

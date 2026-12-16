@@ -1,13 +1,12 @@
 import type { ReactNode } from "react";
 import { Link } from "wouter";
 import { motion } from "framer-motion";
-import { ArrowRight, ChevronDown, Scale } from "lucide-react";
+import { ArrowRight, Scale } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
   ERP_HUB_ASSETS,
   ERP_HUB_COMPARE,
   ERP_HUB_INDUSTRY_ROWS,
-  ERP_HUB_NAV,
 } from "@/lib/erp-hub-landing-content";
 
 /** Design assets: /public/erp-hub/*.png */
@@ -16,30 +15,6 @@ export default function ErpHubLanding() {
     <div className="erp-hub-landing">
       {/* Hero — full-width design banner */}
       <section className="relative bg-[#061426] text-white overflow-hidden">
-        <div className="relative z-20 border-b border-white/10 bg-[#061426]/80 backdrop-blur-md">
-          <div className="section-container flex items-center justify-between gap-4 py-3.5">
-            <ul className="hidden lg:flex items-center gap-7 text-sm font-medium text-white/90">
-              {ERP_HUB_NAV.map((item) => (
-                <li key={item.href}>
-                  <a
-                    href={item.href}
-                    className="inline-flex items-center gap-1 hover:text-[#5eead4] transition-colors"
-                  >
-                    {item.label}
-                    <ChevronDown className="w-3.5 h-3.5 opacity-60" />
-                  </a>
-                </li>
-              ))}
-            </ul>
-            <Link href="/contact" className="ml-auto">
-              <span className="inline-flex items-center gap-2 rounded-full bg-[#5eead4] px-5 py-2.5 text-sm font-semibold text-[#062018] shadow-lg shadow-teal-500/25 hover:bg-[#6ef0d4] transition-colors cursor-pointer">
-                Book Free ERP Audit
-                <ArrowRight className="w-4 h-4" />
-              </span>
-            </Link>
-          </div>
-        </div>
-
         <div className="relative">
           <picture>
             <img
@@ -102,16 +77,17 @@ export default function ErpHubLanding() {
       {/* Compare */}
       <section id="erp-comparison" className="py-10 md:py-14 px-4 md:px-6 bg-[#e8f1f9] scroll-mt-24">
         <div className="max-w-[1240px] mx-auto">
-          <div className="grid md:grid-cols-3 gap-4 lg:gap-5 items-stretch">
+          <div className="grid md:grid-cols-3 gap-4 lg:gap-5 items-start">
             {ERP_HUB_COMPARE.map((platform, index) => (
               <FadeInCard key={platform.id} index={index}>
-                <Link href={platform.href} className="group block h-full focus:outline-none">
-                  <article className="h-full rounded-2xl overflow-hidden shadow-[0_16px_48px_-20px_rgba(15,23,42,0.35)] ring-1 ring-slate-200/90 transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-xl group-focus-visible:ring-2 group-focus-visible:ring-electric">
+                <Link href={platform.href} className="group block focus:outline-none">
+                  <article className="rounded-2xl overflow-hidden shadow-[0_16px_48px_-20px_rgba(15,23,42,0.35)] ring-1 ring-slate-200/90 transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-xl group-focus-visible:ring-2 group-focus-visible:ring-electric">
                     <img
                       src={ERP_HUB_ASSETS.compare[index]}
                       alt={`${platform.brand} — ${platform.tagline}. ${platform.description}`}
-                      className="w-full h-full object-cover object-center min-h-[280px] md:min-h-[340px]"
+                      className="w-full h-auto block"
                       loading={index === 0 ? "eager" : "lazy"}
+                      decoding="async"
                     />
                   </article>
                 </Link>
@@ -146,7 +122,7 @@ export default function ErpHubLanding() {
                     <img
                       src={ERP_HUB_ASSETS.industry[i]}
                       alt={`${row.title} — ${row.description}`}
-                      className="w-full h-auto object-cover object-left min-h-[120px]"
+                      className="w-full h-auto block"
                       loading="lazy"
                     />
                   </article>
