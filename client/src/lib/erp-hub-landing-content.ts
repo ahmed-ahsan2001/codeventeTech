@@ -18,6 +18,108 @@ export const ERP_HUB_ASSETS = {
   ],
 } as const;
 
+/** Below-fold sections (mockup: Why, Process, Services, FAQ) */
+export const ERP_HUB_WHY_FEATURES = [
+  {
+    title: "Trusted Expertise",
+    description: "Production ERPNext implementations — finance, stock, and operations tuned for Pakistani workflows.",
+  },
+  {
+    title: "Dedicated Support",
+    description: "Go-live hypercare and retainers so your team is never stuck between spreadsheets and the ERP.",
+  },
+  {
+    title: "Scalable Solutions",
+    description: "Start with accounting and inventory; add manufacturing, HR, or CRM when the business is ready.",
+  },
+  {
+    title: "Customization",
+    description: "Frappe DocTypes, approvals, print formats, and integrations built upgrade-safe on ERPNext.",
+  },
+  {
+    title: "Transparent scoping",
+    description: "Fixed-price quotes after discovery — no surprise scope creep or published rate-card guesswork.",
+  },
+  {
+    title: "Proven Results",
+    description: "Phased rollouts with UAT, migration validation, and training before you cut over live stock.",
+  },
+] as const;
+
+export const ERP_HUB_PROCESS_STEPS = [
+  {
+    title: "Consultation",
+    description: "Understand your business needs, current tools, and goals.",
+  },
+  {
+    title: "Planning",
+    description: "Process map, module shortlist, and a clear timeline with milestones.",
+  },
+  {
+    title: "Implementation",
+    description: "Configuration, customization, integrations, and data migration.",
+  },
+  {
+    title: "Training",
+    description: "Role-based sessions so finance, warehouse, and sales adopt the system.",
+  },
+  {
+    title: "Ongoing support",
+    description: "Post go-live fixes, reports, and optional retainers as you grow.",
+  },
+] as const;
+
+export const ERP_HUB_SERVICE_CARDS = [
+  {
+    title: "ERP selection & advisory",
+    description: "Compare ERPNext, Tally, and Odoo honestly — then pick a path that fits your operations.",
+  },
+  {
+    title: "Customization & development",
+    description: "Workflows, DocTypes, dashboards, and Frappe apps aligned with how your team works.",
+  },
+  {
+    title: "Implementation & integration",
+    description: "Accounting, inventory, sales, purchasing, and HR configured for multi-branch Pakistan ops.",
+  },
+  {
+    title: "Training & support",
+    description: "Hands-on training plus hypercare when you flip the switch to live transactions.",
+  },
+  {
+    title: "Data migration",
+    description: "Imports from Excel, Tally, or legacy ERP with reconciliation before cutover.",
+  },
+  {
+    title: "Maintenance & upgrades",
+    description: "Hosting, backups, version upgrades, and steady improvements after go-live.",
+  },
+] as const;
+
+/** Shown in on-page FAQ accordion (full list remains in erp-hub-seo for schema) */
+export const ERP_HUB_FAQ_DISPLAY = [
+  {
+    question: "Which ERP solution is best for my business?",
+    answer:
+      "It depends on scope: Tally for finance-only micro businesses, ERPNext for SMEs that need inventory and operations without per-seat fees, Odoo or SAP when budget and IT justify enterprise tools. We map your processes first, then recommend — we implement ERPNext when it is the best fit.",
+  },
+  {
+    question: "Is ERPNext suitable for small businesses in Pakistan?",
+    answer:
+      "Yes. ERPNext is open source with no per-user license, so growing Pakistani SMEs can run accounting, stock, sales, and HR in one system. We phase modules so you are not overwhelmed on day one.",
+  },
+  {
+    question: "How long does implementation take?",
+    answer:
+      "A focused finance-plus-inventory rollout often takes 6–12 weeks after discovery; larger manufacturing or multi-branch projects run longer. We quote milestones after the audit so you know go-live dates before build starts.",
+  },
+  {
+    question: "Do you provide local support in Pakistan?",
+    answer:
+      "Yes. CodeVente is Karachi-based and delivers nationwide — remote-first with on-site workshops when your rollout needs them (Karachi, Lahore, Islamabad, and branches).",
+  },
+] as const;
+
 export const ERP_HUB_MODULE_PILLS = [
   { label: "Accounting", href: "#modules" },
   { label: "Inventory", href: "#modules" },
