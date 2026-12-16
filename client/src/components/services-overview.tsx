@@ -52,6 +52,13 @@ export default function ServicesOverview() {
                 ),
               )}
             </ul>
+            <p className="mt-5 text-sm text-slate-600">
+              Comparing platforms?{" "}
+              <Link href="/erp-software-pakistan" className="text-electric font-medium hover:underline">
+                ERP software in Pakistan
+              </Link>{" "}
+              — hub for ERPNext, Tally, and Odoo.
+            </p>
           </div>
         </FadeInSection>
 

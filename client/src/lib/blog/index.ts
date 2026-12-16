@@ -180,9 +180,9 @@ const ALL_BLOG_POSTS: BlogPost[] = [
   {
     slug: "best-erp-software-small-business-pakistan",
     title: "Best ERP Software for Small Businesses in Pakistan (2026)",
-    seoTitle: "ERP System for Small Business — Best Options in Pakistan (2026) | CodeVente",
+    seoTitle: "Best ERP Software for Small Businesses in Pakistan (2026) | CodeVente",
     seoDescription:
-      "ERP system for small business — ERPNext, Tally, Odoo & SAP compared for Pakistani SMEs. Which platform fits trading, manufacturing, and services.",
+      "Small-business ERP shortlist for Pakistan — ERPNext, Tally, Odoo & SAP compared for trading, manufacturing, and services SMEs (5–100 employees).",
     excerpt:
       "ERPNext, Tally, Odoo, and more — compared for Pakistani SMEs with honest pros, cons, and fit.",
     category: "ERP",

@@ -393,6 +393,12 @@ export function BestErpSmallBusinessPakistan() {
   return (
     <>
       <P>
+        Looking for a broader overview first? Read our dedicated{" "}
+        <InternalLink href="/erp-software-pakistan">ERP software in Pakistan</InternalLink> hub —
+        comparisons, FAQs, and when to choose ERPNext — then use this article for a small-business
+        shortlist.
+      </P>
+      <P>
         Choosing ERP software is a five-to-ten-year decision for most small businesses. The wrong
         platform means wasted implementation money, staff workarounds, and eventually migrating again.
         The right one centralizes operations and scales as you add users, products, and locations.
@@ -496,7 +502,8 @@ export function BestErpSmallBusinessPakistan() {
 
       <Callout>
         We help Pakistani businesses implement ERPNext with fixed-scope quotes and phased go-lives.{" "}
-        <InternalLink href="/erpnext-implementation">Explore ERPNext with CodeVente</InternalLink>.
+        <InternalLink href="/erp-software-pakistan">ERP software in Pakistan</InternalLink> ·{" "}
+        <InternalLink href="/erpnext-implementation">ERPNext implementation services</InternalLink>
       </Callout>
     </>
   );
