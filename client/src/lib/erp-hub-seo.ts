@@ -9,6 +9,10 @@ export const ERP_HUB_KEYWORDS = [
   "best erp software in pakistan",
   "erp system in pakistan",
   "erp accounting software in pakistan",
+  "erp accounting software pakistan",
+  "erp solutions pakistan",
+  "erp solutions in pakistan",
+  "erp solution pakistan",
   "best erp in pakistan",
   "open source erp pakistan",
   "erp software for small business pakistan",
@@ -28,7 +32,7 @@ export const ERP_HUB_PAGE_TITLE =
   "ERP Software in Pakistan | ERP in Pakistan, Accounting & Providers (2026)";
 
 export const ERP_HUB_PAGE_DESCRIPTION =
-  "ERP software in Pakistan and ERP in Pakistan — compare the best ERP options, accounting software, and solution providers. ERPNext, Tally & Odoo for SMEs. CodeVente, Karachi · free audit.";
+  "ERP software and ERP solutions in Pakistan — compare accounting software, providers, and ERPNext vs Tally & Odoo. ERP accounting software in Pakistan for SMEs. CodeVente, Karachi · free audit.";
 
 export const ERP_HUB_OG_TITLE = "Best ERP Software in Pakistan (2026) | CodeVente";
 
@@ -77,6 +81,11 @@ export const ERP_HUB_FAQS = [
     question: "Who are ERP solution providers in Pakistan?",
     answer:
       "ERP solution providers in Pakistan include global vendors, local Tally partners, and Frappe/ERPNext implementers like CodeVente. Choose a provider with production references, fixed-scope quotes, and clear migration ownership — not only software installation.",
+  },
+  {
+    question: "What ERP solutions in Pakistan fit growing SMEs?",
+    answer:
+      "ERP solutions in Pakistan range from accounting-only (Tally) to full operations platforms (ERPNext, Odoo, SAP). Pakistani SMEs often need inventory, purchasing, and finance in one database — ERPNext is a common ERP solution Pakistan teams pick when they want open-source software and a local implementation partner.",
   },
 ] as const;
 

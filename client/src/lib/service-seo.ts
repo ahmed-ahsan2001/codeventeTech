@@ -83,7 +83,7 @@ export const SERVICE_META: Record<string, ServiceMeta> = {
     seoDescription:
       "ERPNext implementation in Pakistan and the GCC — UAE, Saudi Arabia, Qatar, and more. Consulting, customization, migration, VAT-ready finance, and remote delivery from Karachi.",
     keywords:
-      "ERPNext service, ERPNext services, ErpNext service, ERPNext implementation Pakistan, ERPNext implementation UAE, ERPNext Dubai, ERPNext GCC, Frappe ERPNext partner",
+      "ERPNext service, erp solutions pakistan, erp accounting software in pakistan, ERPNext implementation Pakistan, ERPNext implementation UAE, ERPNext Dubai, ERPNext GCC, Frappe ERPNext partner",
     canonicalPath: "/erpnext-implementation",
     relatedServices: ["hr-software", "web-development", "ai-solutions"],
     relatedCaseStudies: [],

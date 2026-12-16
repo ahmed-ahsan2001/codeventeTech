@@ -106,10 +106,11 @@ export default function ErpSoftwarePakistan() {
                 <span className="gradient-text">ERP software in Pakistan</span> — compare options &amp; implement with confidence
               </h1>
               <p className="text-lead mb-6">
-                If you searched for <strong>erp software in pakistan</strong>, <strong>erp software pakistan</strong>, or{" "}
-                <strong>erp in pakistan</strong>, you are usually comparing accounting-only tools, modular SaaS, and full
-                operations platforms. This hub explains what fits Pakistani SMEs — and where{" "}
-                <strong>ERPNext implementation</strong> wins on scalability without per-seat ERP licensing.
+                If you searched for <strong>erp software in pakistan</strong>, <strong>erp solutions pakistan</strong>,{" "}
+                <strong>erp accounting software in pakistan</strong>, or <strong>erp in pakistan</strong>, you are usually
+                comparing accounting-only tools, modular SaaS, and full operations platforms. This hub explains what fits
+                Pakistani SMEs — and where <strong>ERPNext implementation</strong> wins on scalability without per-seat
+                ERP licensing.
               </p>
               <p className="text-sm text-slate-600 leading-relaxed mb-8">
                 CodeVente is a Karachi-based software company. We help businesses select ERP scope honestly, then
@@ -316,7 +317,7 @@ export default function ErpSoftwarePakistan() {
           <SectionHeader
             eyebrow="FAQ"
             title="ERP software in Pakistan — common questions"
-            description="Answers for searches like erp accounting software in pakistan and best erp in pakistan."
+            description="ERP solutions Pakistan, accounting software, providers, and best ERP picks — answered here."
           />
           <Accordion type="single" collapsible className="w-full">
             {ERP_HUB_FAQS.map((faq, i) => (

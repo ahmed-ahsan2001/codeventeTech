@@ -71,7 +71,7 @@ export default function Home() {
       <SEOHead
         title="ERP Software & ERPNext Implementation Pakistan (2026) | CodeVente"
         description="ERP software in Pakistan — ERPNext implementation, customization & hosting from Karachi. AI, web & mobile apps for startups. Free ERP requirements audit."
-        keywords="erp software in pakistan, erp software pakistan, ERPNext implementation Pakistan, ERPNext consultant Karachi, software development Pakistan, AI development agency"
+        keywords="erp software in pakistan, erp solutions pakistan, erp accounting software in pakistan, ERPNext implementation Pakistan, ERPNext consultant Karachi, software development Pakistan"
         canonicalPath="/"
         jsonLd={[organizationJsonLd(), webSiteJsonLd(), localBusinessJsonLd()]}
       />
