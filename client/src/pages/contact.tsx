@@ -14,9 +14,9 @@ import {
   Linkedin,
   Mail,
   MapPin,
-  MessageCircle,
   Phone,
 } from "lucide-react";
+import { WhatsAppIcon, whatsappButtonClassName } from "@/components/icons/whatsapp-icon";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -44,9 +44,11 @@ import FadeInSection from "@/components/animations/FadeInSection";
 import { insertContactSchema } from "@shared/schema";
 import { COMPANY_INFO } from "@/lib/constants";
 
-const contactFormSchema = insertContactSchema.extend({
-  phone: z.string().optional(),
-});
+const contactFormSchema = insertContactSchema
+  .omit({ budget: true })
+  .extend({
+    phone: z.string().optional(),
+  });
 
 type ContactFormValues = z.infer<typeof contactFormSchema>;
 
@@ -103,7 +105,6 @@ export default function Contact() {
       phone: "",
       company: "",
       service: "",
-      budget: "",
       message: "",
       newsletter: false,
     },
@@ -131,7 +132,7 @@ export default function Contact() {
         reply_to: data.email,
         company: data.company || "N/A",
         service: data.service || "N/A",
-        budget: data.budget || "N/A",
+        budget: "N/A",
         phone: data.phone || "N/A",
         message: messageWithPhone,
         newsletter: data.newsletter ? "Yes" : "No",
@@ -206,9 +207,9 @@ export default function Contact() {
             <ArrowRight className="w-4 h-4" />
           </a>
         </Button>
-        <Button asChild size="lg" className="btn-outline-light rounded-xl px-8 py-6 gap-2">
+        <Button asChild size="lg" className={`px-8 py-6 ${whatsappButtonClassName}`}>
           <a href={whatsappHref} target="_blank" rel="noopener noreferrer">
-            <MessageCircle className="w-4 h-4" />
+            <WhatsAppIcon className="w-5 h-5 shrink-0" />
             WhatsApp us
           </a>
         </Button>
@@ -249,8 +250,8 @@ export default function Contact() {
                       Send another message
                     </Button>
                     <a href={whatsappHref} target="_blank" rel="noopener noreferrer">
-                      <Button className="btn-outline-light rounded-xl gap-2">
-                        <MessageCircle className="w-4 h-4" />
+                      <Button className={whatsappButtonClassName}>
+                        <WhatsAppIcon className="w-5 h-5 shrink-0" />
                         WhatsApp
                       </Button>
                     </a>
@@ -321,59 +322,33 @@ export default function Contact() {
                       />
                     </div>
 
-                    <div className="grid sm:grid-cols-2 gap-5">
-                      <FormField
-                        control={form.control}
-                        name="service"
-                        render={({ field }) => (
-                          <FormItem>
-                            <FormLabel className="text-slate-700">What do you need?</FormLabel>
-                            <Select onValueChange={field.onChange} value={field.value ?? undefined}>
-                              <FormControl>
-                                <SelectTrigger className="input-dark">
-                                  <SelectValue placeholder="Select a service" />
-                                </SelectTrigger>
-                              </FormControl>
-                              <SelectContent>
-                                <SelectItem value="erp-implementation">ERPNext implementation</SelectItem>
-                                <SelectItem value="web-app-development">Web & app development</SelectItem>
-                                <SelectItem value="ai-solutions">AI solutions & integration</SelectItem>
-                                <SelectItem value="ui-ux">UI/UX design</SelectItem>
-                                <SelectItem value="digital-marketing">Digital marketing</SelectItem>
-                                <SelectItem value="seo">SEO</SelectItem>
-                                <SelectItem value="consultation">Consultation / audit</SelectItem>
-                                <SelectItem value="other">Other</SelectItem>
-                              </SelectContent>
-                            </Select>
-                            <FormMessage />
-                          </FormItem>
-                        )}
-                      />
-                      <FormField
-                        control={form.control}
-                        name="budget"
-                        render={({ field }) => (
-                          <FormItem>
-                            <FormLabel className="text-slate-700">Budget range</FormLabel>
-                            <Select onValueChange={field.onChange} value={field.value ?? undefined}>
-                              <FormControl>
-                                <SelectTrigger className="input-dark">
-                                  <SelectValue placeholder="Optional" />
-                                </SelectTrigger>
-                              </FormControl>
-                              <SelectContent>
-                                <SelectItem value="under-5k">Under $5k / PKR 1.5M</SelectItem>
-                                <SelectItem value="5k-15k">$5k–15k</SelectItem>
-                                <SelectItem value="15k-40k">$15k–40k</SelectItem>
-                                <SelectItem value="40k-plus">$40k+</SelectItem>
-                                <SelectItem value="not-sure">Not sure yet</SelectItem>
-                              </SelectContent>
-                            </Select>
-                            <FormMessage />
-                          </FormItem>
-                        )}
-                      />
-                    </div>
+                    <FormField
+                      control={form.control}
+                      name="service"
+                      render={({ field }) => (
+                        <FormItem>
+                          <FormLabel className="text-slate-700">What do you need?</FormLabel>
+                          <Select onValueChange={field.onChange} value={field.value ?? undefined}>
+                            <FormControl>
+                              <SelectTrigger className="input-dark">
+                                <SelectValue placeholder="Select a service" />
+                              </SelectTrigger>
+                            </FormControl>
+                            <SelectContent>
+                              <SelectItem value="erp-implementation">ERPNext implementation</SelectItem>
+                              <SelectItem value="web-app-development">Web & app development</SelectItem>
+                              <SelectItem value="ai-solutions">AI solutions & integration</SelectItem>
+                              <SelectItem value="ui-ux">UI/UX design</SelectItem>
+                              <SelectItem value="digital-marketing">Digital marketing</SelectItem>
+                              <SelectItem value="seo">SEO</SelectItem>
+                              <SelectItem value="consultation">Consultation / audit</SelectItem>
+                              <SelectItem value="other">Other</SelectItem>
+                            </SelectContent>
+                          </Select>
+                          <FormMessage />
+                        </FormItem>
+                      )}
+                    />
 
                     <FormField
                       control={form.control}
@@ -420,7 +395,13 @@ export default function Contact() {
                     </Button>
                     <p className="text-xs text-slate-500 text-center">
                       Prefer chat?{" "}
-                      <a href={whatsappHref} className="text-cyan-400 hover:underline" target="_blank" rel="noopener noreferrer">
+                      <a
+                        href={whatsappHref}
+                        className="inline-flex items-center gap-1.5 text-[#25D366] hover:text-[#20BD5A] font-medium hover:underline"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        <WhatsAppIcon className="w-4 h-4 shrink-0" />
                         Message us on WhatsApp
                       </a>
                     </p>
@@ -439,10 +420,10 @@ export default function Contact() {
                 href={whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="card-glass p-6 flex items-start gap-4 hover:border-cyan-400/30 transition-colors block"
+                className="card-glass p-6 flex items-start gap-4 hover:border-[#25D366]/40 transition-colors block"
               >
-                <div className="w-11 h-11 rounded-xl bg-cyan-400/10 flex items-center justify-center flex-shrink-0">
-                  <MessageCircle className="w-5 h-5 text-cyan-400" />
+                <div className="w-11 h-11 rounded-xl bg-[#25D366]/15 flex items-center justify-center flex-shrink-0">
+                  <WhatsAppIcon className="w-5 h-5 text-[#25D366]" />
                 </div>
                 <div>
                   <p className="text-slate-900 font-semibold mb-1">WhatsApp</p>

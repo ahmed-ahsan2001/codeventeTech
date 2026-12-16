@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import {
   ERP_HUB_ASSETS,
   ERP_HUB_COMPARE,
+  ERP_HUB_CONTACT_HREF,
   ERP_HUB_INDUSTRY_ROWS,
 } from "@/lib/erp-hub-landing-content";
 
@@ -80,7 +81,11 @@ export default function ErpHubLanding() {
           <div className="grid md:grid-cols-3 gap-4 lg:gap-5 items-start">
             {ERP_HUB_COMPARE.map((platform, index) => (
               <FadeInCard key={platform.id} index={index}>
-                <Link href={platform.href} className="group block focus:outline-none">
+                <Link
+                  href={platform.href}
+                  className="group block focus:outline-none"
+                  aria-label={`${platform.cta} — schedule a call`}
+                >
                   <article className="rounded-2xl overflow-hidden shadow-[0_16px_48px_-20px_rgba(15,23,42,0.35)] ring-1 ring-slate-200/90 transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-xl group-focus-visible:ring-2 group-focus-visible:ring-electric">
                     <img
                       src={ERP_HUB_ASSETS.compare[index]}
@@ -95,7 +100,7 @@ export default function ErpHubLanding() {
             ))}
           </div>
           <p className="text-center mt-8">
-            <Link href="/blog/best-erp-software-small-business-pakistan">
+            <Link href={ERP_HUB_CONTACT_HREF}>
               <span className="inline-flex items-center gap-2 text-sm font-semibold text-slate-700 hover:text-electric transition-colors cursor-pointer">
                 Explore comparison
                 <ArrowRight className="w-4 h-4" />
@@ -117,7 +122,11 @@ export default function ErpHubLanding() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {ERP_HUB_INDUSTRY_ROWS.map((row, i) => (
               <FadeInCard key={row.title} index={i}>
-                <Link href={row.href} className="group block h-full focus:outline-none">
+                <Link
+                  href={row.href}
+                  className="group block h-full focus:outline-none"
+                  aria-label={`${row.title} — schedule a call`}
+                >
                   <article className="h-full rounded-xl overflow-hidden bg-white shadow-md ring-1 ring-sky-200/70 transition-all group-hover:-translate-y-0.5 group-hover:shadow-lg group-focus-visible:ring-2 group-focus-visible:ring-electric">
                     <img
                       src={ERP_HUB_ASSETS.industry[i]}
