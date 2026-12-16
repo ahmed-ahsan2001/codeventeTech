@@ -126,9 +126,9 @@ const ALL_BLOG_POSTS: BlogPost[] = [
   {
     slug: "shopify-development-cost-pakistan",
     title: "How Much Does Shopify Development Cost in Pakistan? (2026)",
-    seoTitle: "Shopify Store Design Price in Pakistan (2026) & Development Cost | CodeVente",
+    seoTitle: "Shopify Development Cost & Store Design Price in Pakistan (2026) | CodeVente",
     seoDescription:
-      "Shopify store design price in Pakistan — PKR ranges for branded themes vs full builds, plus development cost for catalogs, checkout, and integrations.",
+      "How Shopify store design price in Pakistan and full development quotes are scoped — theme vs custom build, catalogs, checkout. Links to our Shopify development company services.",
     excerpt:
       "PKR pricing for Shopify store setup, custom themes, integrations, and what a professional e-commerce build includes.",
     category: "E-Commerce",

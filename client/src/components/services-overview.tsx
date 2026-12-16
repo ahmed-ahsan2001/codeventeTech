@@ -57,7 +57,11 @@ export default function ServicesOverview() {
               <Link href="/erp-software-pakistan" className="text-electric font-medium hover:underline">
                 ERP software in Pakistan
               </Link>{" "}
-              — hub for ERPNext, Tally, and Odoo.
+              — hub for ERPNext, Tally, and Odoo.{" "}
+              <Link href="/shopify-development-company" className="text-electric font-medium hover:underline">
+                Shopify development company
+              </Link>{" "}
+              for Pakistani e-commerce.
             </p>
           </div>
         </FadeInSection>

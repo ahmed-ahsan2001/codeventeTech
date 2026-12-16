@@ -227,6 +227,35 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="section-padding-sm section-light border-b border-slate-100">
+        <div className="section-container">
+          <FadeInSection direction="up">
+            <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6 p-8 md:p-10 rounded-3xl border border-slate-200 bg-white shadow-sm">
+              <div>
+                <p className="eyebrow-light mb-2">E-Commerce</p>
+                <h2 className="text-xl md:text-2xl font-bold text-slate-900 mb-2">
+                  Shopify development company in Pakistan
+                </h2>
+                <p className="text-slate-600 text-sm md:text-base max-w-xl">
+                  Custom Shopify stores — Online Store 2.0, PKR checkout, collections, and integrations.
+                  Researching{" "}
+                  <Link href="/blog/shopify-development-cost-pakistan" className="text-electric font-medium hover:underline">
+                    Shopify store design price in Pakistan
+                  </Link>
+                  ? Compare scope on our services page first.
+                </p>
+              </div>
+              <Link href="/shopify-development-company">
+                <Button className="btn-primary-gradient rounded-xl px-8 py-6 gap-2 w-full md:w-auto shrink-0">
+                  Shopify services
+                  <ArrowRight className="w-4 h-4" />
+                </Button>
+              </Link>
+            </div>
+          </FadeInSection>
+        </div>
+      </section>
+
       <AIExpertiseSection />
       <IndustriesSection />
 

@@ -25,10 +25,10 @@ export const ERP_HUB_KEYWORDS = [
 ].join(", ");
 
 export const ERP_HUB_PAGE_TITLE =
-  "ERP Software in Pakistan (2026) — Best Options & ERPNext | CodeVente";
+  "ERP Software in Pakistan | ERP in Pakistan, Accounting & Providers (2026)";
 
 export const ERP_HUB_PAGE_DESCRIPTION =
-  "Compare ERP software in Pakistan — ERPNext, Tally, Odoo & more. Honest fit for SMEs, accounting & inventory, Karachi to nationwide. Free requirements audit with CodeVente.";
+  "ERP software in Pakistan and ERP in Pakistan — compare the best ERP options, accounting software, and solution providers. ERPNext, Tally & Odoo for SMEs. CodeVente, Karachi · free audit.";
 
 export const ERP_HUB_OG_TITLE = "Best ERP Software in Pakistan (2026) | CodeVente";
 
@@ -62,6 +62,21 @@ export const ERP_HUB_FAQS = [
     question: "When should we migrate from Excel to ERP software?",
     answer:
       "When inventory, sales, and accounts live in conflicting spreadsheets, month-end close takes days, or you cannot trace a sale to stock and invoice in one system. Our Excel-to-ERP guide walks through data cleanup and phased go-live.",
+  },
+  {
+    question: "What is the best ERP in Pakistan?",
+    answer:
+      "Best ERP in Pakistan depends on scope: Tally for finance-only micro businesses, ERPNext for growing SMEs that need inventory and operations without per-seat license fees, Odoo or SAP when budget and IT capacity justify enterprise tools. CodeVente implements ERPNext when it matches your process map.",
+  },
+  {
+    question: "What is the best ERP accounting software in Pakistan?",
+    answer:
+      "Teams searching ERP accounting software in Pakistan often need ledgers, invoicing, and tax setup plus optional inventory. ERPNext and Tally both cover accounting; ERPNext extends into warehouse, manufacturing, and HR in one system. We configure chart of accounts and reporting for how Pakistani finance teams close books.",
+  },
+  {
+    question: "Who are ERP solution providers in Pakistan?",
+    answer:
+      "ERP solution providers in Pakistan include global vendors, local Tally partners, and Frappe/ERPNext implementers like CodeVente. Choose a provider with production references, fixed-scope quotes, and clear migration ownership — not only software installation.",
   },
 ] as const;
 

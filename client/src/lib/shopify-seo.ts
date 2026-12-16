@@ -22,7 +22,7 @@ export const SHOPIFY_PAGE_TITLE =
   "Shopify Development Company in Pakistan | Custom Stores | CodeVente";
 
 export const SHOPIFY_PAGE_DESCRIPTION =
-  "Shopify development company in Pakistan — custom Online Store 2.0 themes, catalogs, checkout, and integrations for Pakistani brands. See our Fiabila storefront. Free store audit.";
+  "Shopify development company in Pakistan — custom stores, integrations, and Fiabila case study. Shopify store design price in Pakistan depends on scope; read our cost guide or book a free store audit.";
 
 export const SHOPIFY_OG_TITLE = "Shopify Development Company | CodeVente";
 
@@ -46,6 +46,11 @@ export const SHOPIFY_FAQS = [
     question: "Can you show Shopify stores you have built?",
     answer:
       "Yes. See our Fiabila case study — a live skincare Shopify store we built for the Pakistani market.",
+  },
+  {
+    question: "What is Shopify store design price in Pakistan?",
+    answer:
+      "Shopify store design price in Pakistan depends on whether you need a configured premium theme or a custom Online Store 2.0 build with collections, filters, and branded sections. CodeVente quotes after a free audit — see our Shopify development cost article for scope factors, not a public rate card.",
   },
 ] as const;
 

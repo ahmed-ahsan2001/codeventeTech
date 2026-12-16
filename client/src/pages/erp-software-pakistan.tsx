@@ -24,6 +24,7 @@ import {
   ERP_HUB_PAGE_TITLE,
   erpHubAllJsonLd,
 } from "@/lib/erp-hub-seo";
+import { ERP_HUB_QUERY_SECTIONS } from "@/lib/erp-hub-content";
 
 const COMPARISON = [
   {
@@ -105,9 +106,10 @@ export default function ErpSoftwarePakistan() {
                 <span className="gradient-text">ERP software in Pakistan</span> — compare options &amp; implement with confidence
               </h1>
               <p className="text-lead mb-6">
-                If you searched for <strong>best ERP software in Pakistan</strong>, you are usually deciding between
-                accounting-only tools, modular SaaS, and full operations platforms. This hub explains what fits Pakistani
-                SMEs — and where <strong>ERPNext implementation</strong> wins on total cost and scalability.
+                If you searched for <strong>erp software in pakistan</strong>, <strong>erp software pakistan</strong>, or{" "}
+                <strong>erp in pakistan</strong>, you are usually comparing accounting-only tools, modular SaaS, and full
+                operations platforms. This hub explains what fits Pakistani SMEs — and where{" "}
+                <strong>ERPNext implementation</strong> wins on scalability without per-seat ERP licensing.
               </p>
               <p className="text-sm text-slate-600 leading-relaxed mb-8">
                 CodeVente is a Karachi-based software company. We help businesses select ERP scope honestly, then
@@ -229,6 +231,31 @@ export default function ErpSoftwarePakistan() {
                 </Link>
               </div>
             </FadeInSection>
+          </div>
+        </div>
+      </section>
+
+      <section className="section-padding section-muted" aria-labelledby="erp-queries-heading">
+        <div className="section-container max-w-4xl">
+          <SectionHeader
+            eyebrow="Search topics"
+            title="How top ERP searches in Pakistan map to real needs"
+            description="Align your shortlist with what you are trying to fix in finance and operations."
+          />
+          <div className="grid sm:grid-cols-2 gap-6 mt-4">
+            {ERP_HUB_QUERY_SECTIONS.map((block, i) => (
+              <FadeInSection key={block.title} delay={i * 0.06}>
+                <article className="card-light p-6 h-full border border-slate-200">
+                  <h2
+                    id={i === 0 ? "erp-queries-heading" : undefined}
+                    className="text-base font-semibold text-slate-900 mb-2"
+                  >
+                    {block.title}
+                  </h2>
+                  <p className="text-sm text-slate-600 leading-relaxed">{block.description}</p>
+                </article>
+              </FadeInSection>
+            ))}
           </div>
         </div>
       </section>
