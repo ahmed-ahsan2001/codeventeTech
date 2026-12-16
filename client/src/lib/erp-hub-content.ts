@@ -1,5 +1,59 @@
 /** On-page sections aligned with GSC queries for /erp-software-pakistan */
 
+export const ERP_PROVIDER_PILLS = [
+  "ERPNext implementation partner",
+  "Frappe framework development",
+  "Karachi · Lahore · Islamabad",
+  "Free requirements audit",
+] as const;
+
+export const ERP_PROVIDER_SERVICES = [
+  {
+    title: "ERP consulting & audit",
+    description:
+      "Workshops, process maps, and module shortlists — fixed scope before configuration so you know what go-live includes.",
+  },
+  {
+    title: "Implementation & configuration",
+    description:
+      "Accounting, inventory, sales, purchasing, and HR set up for Pakistani operations — chart of accounts, warehouses, roles, and approvals.",
+  },
+  {
+    title: "Customization on Frappe",
+    description:
+      "DocTypes, workflows, print formats, dashboards, and reports that match how your team works — built upgrade-safe on ERPNext.",
+  },
+  {
+    title: "Data migration",
+    description:
+      "Excel, Tally, QuickBooks, and legacy ERP imports with validation, reconciliation, and parallel-run testing before cutover.",
+  },
+  {
+    title: "Cloud & on-premise hosting",
+    description:
+      "Managed AWS/VPS with backups and SSL, or deployment on your servers with documentation and handover to your IT team.",
+  },
+  {
+    title: "Training & support",
+    description:
+      "Role-based training, go-live hypercare, and optional retainers for updates, new reports, and user support.",
+  },
+] as const;
+
+export const ERP_PROVIDER_WHY = [
+  "We implement ERPNext in production — not slide decks",
+  "Business process design before generic module toggles",
+  "Pakistani tax, multi-company, and multi-warehouse experience",
+  "Same team for discovery, build, hosting, and post go-live support",
+] as const;
+
+export const ERP_PROVIDER_INDUSTRIES = [
+  { title: "Retail & distribution", description: "Stock, pricing, transfers, and live sales reporting across branches." },
+  { title: "Manufacturing", description: "BOMs, work orders, job cards, and shop-floor workflows." },
+  { title: "Trading & import/export", description: "Purchasing, landed cost, warehouse control, and finance in one flow." },
+  { title: "Services & SMEs", description: "Projects, CRM, HR, and accounting without enterprise ERP cost." },
+] as const;
+
 export const ERP_HUB_QUERY_SECTIONS = [
   {
     title: "ERP in Pakistan",

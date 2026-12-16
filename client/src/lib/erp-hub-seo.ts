@@ -34,7 +34,7 @@ export const ERP_HUB_PAGE_TITLE =
 export const ERP_HUB_PAGE_DESCRIPTION =
   "ERP software and ERP solutions in Pakistan — compare accounting software, providers, and ERPNext vs Tally & Odoo. ERP accounting software in Pakistan for SMEs. CodeVente, Karachi · free audit.";
 
-export const ERP_HUB_OG_TITLE = "Best ERP Software in Pakistan (2026) | CodeVente";
+export const ERP_HUB_OG_TITLE = "ERP Solutions Provider in Pakistan | CodeVente ERPNext";
 
 export const ERP_HUB_FAQS = [
   {
@@ -121,7 +121,7 @@ export function erpHubProfessionalServiceJsonLd() {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     name: COMPANY_INFO.name,
-    description: "ERP software selection and ERPNext implementation for businesses in Pakistan",
+    description: "ERP solutions provider in Pakistan — ERPNext consulting, implementation, migration, hosting, and support",
     url: absoluteUrl(ERP_HUB_CANONICAL_PATH),
     telephone: COMPANY_INFO.phone,
     email: COMPANY_INFO.email,
