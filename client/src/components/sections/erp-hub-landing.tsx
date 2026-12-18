@@ -20,7 +20,7 @@ export default function ErpHubLanding() {
           <picture>
             <img
               src={ERP_HUB_ASSETS.heroHeader}
-              alt=""
+              alt="ERP software in Pakistan — compare ERPNext, Odoo, and Tally; CodeVente ERP dashboard over Islamabad skyline"
               className="w-full h-auto block"
               loading="eager"
               fetchPriority="high"
@@ -99,10 +99,16 @@ export default function ErpHubLanding() {
               </FadeInCard>
             ))}
           </div>
-          <p className="text-center mt-8">
+          <p className="text-center mt-8 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8">
             <Link href={ERP_HUB_CONTACT_HREF}>
               <span className="inline-flex items-center gap-2 text-sm font-semibold text-slate-700 hover:text-electric transition-colors cursor-pointer">
-                Explore comparison
+                Book ERP consultation
+                <ArrowRight className="w-4 h-4" />
+              </span>
+            </Link>
+            <Link href="/blog/erp-implementation-checklist">
+              <span className="inline-flex items-center gap-2 text-sm font-semibold text-slate-700 hover:text-electric transition-colors cursor-pointer">
+                ERP implementation checklist
                 <ArrowRight className="w-4 h-4" />
               </span>
             </Link>

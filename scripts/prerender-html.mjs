@@ -106,7 +106,8 @@ function seoFallbackBlock(route) {
   const links = NAV_LINKS.filter(([p]) => p !== route.path)
     .map(([p, label]) => `<li><a href="${p}">${escapeHtml(label)}</a></li>`)
     .join("");
-  return `<div id="cv-seo-fallback" class="cv-seo-fallback" aria-hidden="true"><main><h1>${escapeHtml(h1)}</h1><p>${escapeHtml(route.description)}</p><nav aria-label="Main"><ul>${links}</ul></nav></main></div>\n    <div id="root"></div>`;
+  const extra = route.seoExtraHtml ? `\n${route.seoExtraHtml}` : "";
+  return `<div id="cv-seo-fallback" class="cv-seo-fallback" aria-hidden="true"><main><h1>${escapeHtml(h1)}</h1><p>${escapeHtml(route.description)}</p>${extra}<nav aria-label="Main"><ul>${links}</ul></nav></main></div>\n    <div id="root"></div>`;
 }
 
 const ROOT_PLACEHOLDER = '<div id="root"></div>';

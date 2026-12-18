@@ -9,7 +9,7 @@
   </defs>
   <rect width="1200" height="630" fill="url(#blob)"/>
   <text x="72" y="120" fill="#0066FF" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" letter-spacing="0.2em">ERP</text>
-  <text x="72" y="180" fill="#0F172A" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="38" font-weight="700"><tspan x="72" dy="0">ERP Implementation Checklist for</tspan><tspan x="72" dy="44">Small Businesses</tspan></text>
+  <text x="72" y="180" fill="#0F172A" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="38" font-weight="700"><tspan x="72" dy="0">ERP Implementation Checklist for</tspan><tspan x="72" dy="44">Distributors</tspan></text>
   <text x="1080" y="56" text-anchor="end" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Code<tspan fill="#0066FF">Vente</tspan></text>
   
     <rect x="620" y="120" width="280" height="200" rx="12" fill="#fff" stroke="#CBD5E1" stroke-width="2"/>

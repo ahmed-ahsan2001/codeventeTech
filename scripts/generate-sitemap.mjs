@@ -71,6 +71,7 @@ const blogSlugs = [
 ];
 
 const highPriorityBlog = new Set([
+  "erp-implementation-checklist",
   "tally-vs-erpnext-pakistan",
   "erpnext-hosting-pakistan",
   "erpnext-implementation-cost-pakistan",

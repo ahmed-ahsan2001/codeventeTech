@@ -11,6 +11,7 @@ const navItems = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/services", label: "Services", hasDropdown: true },
+  { href: "/erp-software-pakistan", label: "ERP Pakistan" },
   { href: "/portfolio", label: "Portfolio" },
   { href: "/blog", label: "Blog" },
   { href: "/careers", label: "Careers" },
@@ -202,7 +203,7 @@ export default function Navigation() {
             </div>
 
             <button
-              className="lg:hidden text-slate-800 p-2 hover:bg-slate-100 rounded-lg transition-colors"
+              className="xl:hidden text-slate-800 p-2 hover:bg-slate-100 rounded-lg transition-colors"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               aria-label="Toggle menu"
             >
@@ -220,7 +221,7 @@ export default function Navigation() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
-              className="fixed inset-0 bg-black/70 backdrop-blur-sm z-[90] lg:hidden"
+              className="fixed inset-0 bg-black/70 backdrop-blur-sm z-[90] xl:hidden"
               onClick={() => setIsMobileMenuOpen(false)}
             />
             <motion.div
@@ -228,15 +229,47 @@ export default function Navigation() {
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
               transition={{ type: "spring", damping: 28, stiffness: 220 }}
-              className="fixed top-0 right-0 bottom-0 w-full max-w-sm bg-white border-l border-slate-200 shadow-2xl z-[95] lg:hidden overflow-y-auto"
+              className="fixed top-0 right-0 bottom-0 w-full max-w-sm bg-white border-l border-slate-200 shadow-2xl z-[95] xl:hidden overflow-y-auto"
             >
               <div className="p-6 pt-20 space-y-1">
+                <Link href="/erp-software-pakistan">
+                  <motion.div
+                    initial={{ opacity: 0, x: 24 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    className={`mb-4 px-4 py-4 rounded-xl border transition-all cursor-pointer ${
+                      isActive("/erp-software-pakistan")
+                        ? "bg-electric/10 border-electric/30"
+                        : "bg-electric/5 border-electric/15 hover:bg-electric/10"
+                    }`}
+                  >
+                    <p className="text-base font-semibold text-slate-900">ERP software in Pakistan</p>
+                    <p className="text-sm text-slate-500 mt-1 leading-snug">
+                      Compare ERPNext, Tally &amp; Odoo — free ERP audit
+                    </p>
+                  </motion.div>
+                </Link>
+
+                <Link href="/erpnext-implementation">
+                  <motion.div
+                    initial={{ opacity: 0, x: 24 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: 0.03 }}
+                    className={`mb-3 px-4 py-3 rounded-xl text-sm font-medium transition-all cursor-pointer ${
+                      isActive("/erpnext-implementation")
+                        ? "bg-electric/5 text-electric border border-electric/15"
+                        : "text-slate-600 hover:text-slate-900 hover:bg-slate-50 border border-transparent"
+                    }`}
+                  >
+                    ERPNext implementation
+                  </motion.div>
+                </Link>
+
                 {navItems.map((item, index) => (
                   <Link key={item.href} href={item.href}>
                     <motion.div
                       initial={{ opacity: 0, x: 24 }}
                       animate={{ opacity: 1, x: 0 }}
-                      transition={{ delay: index * 0.04 }}
+                      transition={{ delay: (index + 2) * 0.04 }}
                       className={`block px-4 py-3.5 rounded-xl text-base font-medium transition-all cursor-pointer ${
                         isActive(item.href)
                           ? "bg-electric/5 text-electric border border-electric/15"

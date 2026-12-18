@@ -181,6 +181,11 @@ export const ERP_HUB_FAQ_DISPLAY = [
     answer:
       "Yes. CodeVente is Karachi-based and delivers nationwide — remote-first with on-site workshops when your rollout needs them (Karachi, Lahore, Islamabad, and branches).",
   },
+  {
+    question: "Do you have an ERP implementation checklist for distributors?",
+    answer:
+      "Yes. Our ERP implementation checklist covers distributors and SMEs — warehouses, purchasing, master data, and go-live. Find it in the blog under ERP Implementation Checklist for Distributors, or book a free audit and we will walk through it with you.",
+  },
 ] as const;
 
 export const ERP_HUB_MODULE_PILLS = [

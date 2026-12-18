@@ -161,8 +161,46 @@ export function ErpImplementationChecklist() {
   return (
     <>
       <P>
-        Most failed ERP projects fail on preparation, not software. Use this checklist before you
-        sign with any vendor or start configuring a system.
+        Most failed ERP projects fail on preparation, not software. Use this{" "}
+        <strong>ERP implementation checklist</strong> before you sign with any vendor or start
+        configuring a system — whether you are a distributor with multiple warehouses or a growing SME
+        in Pakistan.
+      </P>
+
+      <H2>ERP implementation checklist for distributors &amp; trading companies</H2>
+      <P>
+        Importers, wholesalers, and multi-branch distributors usually need stock, purchasing, and finance
+        in one place before vanity modules. Verify these before phase one:
+      </P>
+      <Ol>
+        <Li>
+          <strong>Item master:</strong> SKU codes, units, barcodes, brands, and default warehouses per
+          branch
+        </Li>
+        <Li>
+          <strong>Multi-warehouse rules:</strong> transfers, inter-branch pricing, and who can post stock
+          movements
+        </Li>
+        <Li>
+          <strong>Purchasing flow:</strong> indent → PO → GRN → supplier invoice — with approvals written
+          down
+        </Li>
+        <Li>
+          <strong>Sales flow:</strong> quotation, delivery note, invoice, and returns — matched to how
+          drivers and cash counters actually work
+        </Li>
+        <Li>
+          <strong>Opening stock:</strong> physical count schedule and who signs off before migration
+        </Li>
+        <Li>
+          <strong>Reports:</strong> stock ageing, branch-wise sales, and gross margin — agreed with
+          finance before go-live
+        </Li>
+      </Ol>
+      <P>
+        Trading teams often start from our{" "}
+        <InternalLink href="/erp-software-pakistan">ERP solutions in Pakistan</InternalLink> hub or book a
+        free audit on <InternalLink href="/contact">contact</InternalLink>.
       </P>
 
       <H2>Before you choose software</H2>

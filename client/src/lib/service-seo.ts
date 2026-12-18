@@ -19,11 +19,11 @@ export const SERVICE_META: Record<string, ServiceMeta> = {
   "web-development": {
     id: "web-development",
     title: "Web & App Development",
-    seoTitle: "Web Development Company in Pakistan | CodeVente",
+    seoTitle: "Scalable Web Development for Pakistan SMEs | CodeVente",
     seoDescription:
-      "Full-stack web development in Pakistan — React, Next.js, Node.js, APIs, e-commerce, and SaaS platforms built for performance and scale.",
+      "Scalable web development for Pakistan's SMEs — React, Next.js, Node.js, APIs, e-commerce, and SaaS built for growth without rewrite debt.",
     keywords:
-      "web development Pakistan, web development company Karachi, React development, Next.js development, full-stack development, custom web applications",
+      "scalable web development Pakistan, web development Pakistan, web development company Karachi, React development, Next.js development, SMEs Pakistan, custom web applications",
     canonicalPath: "/services/web-development",
     relatedServices: ["react-development", "mobile-app-development", "shopify-development", "ui-ux"],
     relatedCaseStudies: ["zakaria-masjid", "khadija-tul-kubra", "fiabila-shopify-store"],

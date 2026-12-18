@@ -22,7 +22,7 @@ export const SHOPIFY_PAGE_TITLE =
   "Shopify Development Company in Pakistan | Custom Stores | CodeVente";
 
 export const SHOPIFY_PAGE_DESCRIPTION =
-  "Shopify development company in Pakistan — custom stores, integrations, and Fiabila case study. Shopify store design price in Pakistan depends on scope; read our cost guide or book a free store audit.";
+  "Shopify development company in Pakistan — custom Online Store 2.0 themes, catalogs, PKR checkout & integrations. See Fiabila case study · free store audit.";
 
 export const SHOPIFY_OG_TITLE = "Shopify Development Company | CodeVente";
 

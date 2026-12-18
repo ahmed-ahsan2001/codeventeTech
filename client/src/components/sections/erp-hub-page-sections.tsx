@@ -20,6 +20,7 @@ import {
   ERP_HUB_SERVICE_CARDS,
   ERP_HUB_WHY_FEATURES,
 } from "@/lib/erp-hub-landing-content";
+import { ERP_HUB_GUIDES } from "@/lib/erp-hub-seo";
 
 function SectionPill({ children }: { children: ReactNode }) {
   return (
@@ -73,7 +74,7 @@ export default function ErpHubPageSections() {
       <section className="relative overflow-hidden bg-gradient-to-b from-[#f4f9fd] to-white py-14 md:py-20 scroll-mt-24">
         <img
           src={assets.whyMosque}
-          alt=""
+          alt="Faisal Mosque and Islamabad skyline beside CodeVente ERP implementation partner messaging"
           className="pointer-events-none absolute right-0 top-0 h-full w-[min(52%,28rem)] object-cover object-right opacity-90 hidden md:block"
           loading="lazy"
           decoding="async"
@@ -109,7 +110,7 @@ export default function ErpHubPageSections() {
                 <article className="rounded-2xl border border-sky-100/90 bg-white/95 backdrop-blur-sm p-5 md:p-6 shadow-[0_12px_40px_-24px_rgba(15,23,42,0.2)] h-full">
                   <motion.div whileHover={{ y: -2 }} className="h-full">
                     <div className="w-12 h-12 flex items-center justify-center mb-4">
-                      <AssetIcon src={assets.whyIcons[i]} alt="" />
+                      <AssetIcon src={assets.whyIcons[i]} alt={`${item.title} — icon`} />
                     </div>
                     <h3 className="font-semibold text-slate-900 mb-2">{item.title}</h3>
                     <p className="text-sm text-slate-600 leading-relaxed">{item.description}</p>
@@ -192,7 +193,7 @@ export default function ErpHubPageSections() {
                       className="group flex gap-3 rounded-xl border border-sky-100 bg-white p-4 shadow-sm hover:border-sky-200 hover:shadow-md transition-all h-full"
                     >
                       <div className="w-10 h-10 flex items-center justify-center flex-shrink-0">
-                        <AssetIcon src={assets.serviceIcons[i]} alt="" />
+                        <AssetIcon src={assets.serviceIcons[i]} alt={`${service.title} — icon`} />
                       </div>
                       <div className="min-w-0 flex-1">
                         <p className="text-sm font-semibold text-slate-900 group-hover:text-[#0066ff] transition-colors pr-6 relative">
@@ -212,14 +213,43 @@ export default function ErpHubPageSections() {
 
       <ErpHubTestimonials />
 
+      {/* Guides — targets checklist / erp solutions long-tail */}
+      <section id="resources" className="py-12 md:py-14 bg-[#f4f9fd] border-y border-sky-100 scroll-mt-24">
+        <div className="section-container">
+          <FadeInSection>
+            <div className="text-center max-w-2xl mx-auto mb-8">
+              <SectionPill>Resources</SectionPill>
+              <h2 className="mt-4 text-2xl md:text-3xl font-bold text-[#0a2540]">ERP guides &amp; checklists</h2>
+              <p className="mt-2 text-sm text-slate-600">
+                Start with the implementation checklist if you are a distributor or SME planning ERP in Pakistan.
+              </p>
+            </div>
+          </FadeInSection>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 max-w-5xl mx-auto">
+            {ERP_HUB_GUIDES.slice(0, 6).map((guide) => (
+              <Link
+                key={guide.href}
+                href={guide.href}
+                className="rounded-xl border border-sky-100 bg-white p-4 hover:border-sky-200 hover:shadow-sm transition-all group"
+              >
+                <p className="text-sm font-semibold text-slate-900 group-hover:text-[#0066ff] transition-colors">
+                  {guide.title}
+                </p>
+                <p className="text-xs text-slate-500 mt-1 leading-relaxed">{guide.desc}</p>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* FAQ */}
-      <section id="resources" className="py-14 md:py-20 bg-white scroll-mt-24">
+      <section className="py-14 md:py-20 bg-white">
         <div className="section-container">
           <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
             <FadeInSection>
               <img
                 src={assets.faqIllustration}
-                alt=""
+                alt="Illustration of a thinking character and question mark — ERP software FAQ for Pakistan businesses"
                 className="w-full max-w-md mx-auto h-auto"
                 loading="lazy"
                 decoding="async"
@@ -258,7 +288,7 @@ export default function ErpHubPageSections() {
       <section className="relative overflow-hidden py-16 md:py-20">
         <img
           src={assets.ctaBanner}
-          alt=""
+          alt="Islamabad cityscape with Faisal Mosque — book a free ERP consultation with CodeVente"
           className="absolute inset-0 w-full h-full object-cover object-center"
           loading="lazy"
           decoding="async"
@@ -369,7 +399,7 @@ function TestimonialCard({ review }: { review: (typeof ERP_HUB_PAGE_TESTIMONIALS
       <div className="flex items-center gap-3 mt-6 pt-4 border-t border-slate-100">
         <img
           src={review.avatar}
-          alt=""
+          alt={`${review.author}, ${review.company}`}
           className="w-11 h-11 rounded-full object-cover ring-2 ring-sky-100"
           width={44}
           height={44}

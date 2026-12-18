@@ -75,17 +75,21 @@ const ALL_BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "erp-implementation-checklist",
-    title: "ERP Implementation Checklist for Small Businesses",
-    seoTitle: "ERP Implementation Checklist for Small Business (2026) | CodeVente",
+    title: "ERP Implementation Checklist for Distributors & Small Business",
+    seoTitle: "ERP Implementation Checklist for Distributors (2026) | CodeVente",
     seoDescription:
-      "A practical ERP implementation checklist: what to prepare before choosing software, before implementation and before go-live.",
+      "ERP implementation checklist for distributors and SMEs — prepare master data, warehouses, purchasing, and go-live steps before ERPNext or any ERP rollout in Pakistan.",
     excerpt:
-      "A practical before-you-start, before-implementation, and before-go-live checklist to avoid the usual ERP failures.",
+      "Before you choose software, start build, or go live — a checklist for trading & distribution teams plus general SME ERP rollout steps.",
     category: "ERP",
-    readTime: "5 min read",
-    date: "Dec 2, 2026",
+    readTime: "7 min read",
+    date: "Dec 18, 2026",
     image: getBlogCoverImagePath("erp-implementation-checklist"),
-    relatedSlugs: ["migrate-excel-to-erp-software", "erpnext-implementation-guide-pakistan"],
+    relatedSlugs: [
+      "best-erp-software-small-business-pakistan",
+      "migrate-excel-to-erp-software",
+      "erpnext-implementation-guide-pakistan",
+    ],
     Content: ErpImplementationChecklist,
   },
   {

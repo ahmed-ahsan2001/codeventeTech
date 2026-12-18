@@ -7,8 +7,7 @@ function LogoMark({ name, logo, darkBg, appIcon, embedded }: TrustLogo) {
     return (
       <img
         src={logo}
-        alt=""
-        aria-hidden
+        alt={`${name} app icon`}
         className="h-[4.5rem] w-[4.5rem] rounded-2xl object-cover shadow-sm ring-1 ring-slate-200/80 sm:h-20 sm:w-20"
         loading="lazy"
         width={80}
@@ -22,8 +21,7 @@ function LogoMark({ name, logo, darkBg, appIcon, embedded }: TrustLogo) {
       <div className="h-[4.5rem] w-full rounded-xl overflow-hidden ring-1 ring-slate-200 sm:h-20">
         <img
           src={logo}
-          alt=""
-          aria-hidden
+          alt={`${name} project preview`}
           className="h-full w-full object-cover"
           loading="lazy"
         />
@@ -40,8 +38,7 @@ function LogoMark({ name, logo, darkBg, appIcon, embedded }: TrustLogo) {
     >
       <img
         src={logo}
-        alt=""
-        aria-hidden
+        alt={`${name} logo`}
         className="max-h-12 max-w-[150px] w-auto object-contain sm:max-h-14 sm:max-w-[180px]"
         loading="lazy"
       />

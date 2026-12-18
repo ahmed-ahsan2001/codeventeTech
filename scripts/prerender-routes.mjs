@@ -5,12 +5,12 @@
 export const PRERENDER_ROUTES = [
   {
     path: "/",
-    title: "ERP Software & ERPNext Implementation Pakistan (2026) | CodeVente",
+    title: "AI & Software Development Pakistan | ERPNext Partner | CodeVente",
     description:
-      "ERP software in Pakistan — ERPNext implementation, customization & hosting from Karachi. AI, web & mobile apps for startups. Free ERP requirements audit.",
+      "AI, web & mobile apps for startups — plus ERPNext implementation from Karachi. Compare ERP options on our ERP software in Pakistan guide. Free audit.",
     keywords:
-      "erp software in pakistan, erp software pakistan, ERPNext implementation Pakistan, ERPNext consultant Karachi, software development Pakistan",
-    ogTitle: "ERP Software in Pakistan | ERPNext Implementation | CodeVente",
+      "software development Pakistan, AI development Karachi, ERPNext implementation Pakistan, erp software in pakistan, erp solutions pakistan",
+    ogTitle: "CodeVente — AI & Software Development Pakistan",
   },
   {
     path: "/erp-system-small-business",
@@ -24,18 +24,26 @@ export const PRERENDER_ROUTES = [
     path: "/shopify-development-company",
     title: "Shopify Development Company in Pakistan | Custom Stores | CodeVente",
     description:
-      "Shopify development company in Pakistan — custom Online Store 2.0 themes, catalogs, checkout, and integrations. Fiabila case study. Free store audit.",
+      "Shopify development company in Pakistan — Online Store 2.0 themes, catalogs, PKR checkout & integrations. Fiabila case study · free store audit.",
     keywords: "shopify development company, shopify development company pakistan, shopify agency pakistan",
     ogTitle: "Shopify Development Company | CodeVente",
   },
   {
     path: "/erp-software-pakistan",
-    title: "ERP Software in Pakistan (2026) — Best Options & ERPNext | CodeVente",
+    title: "ERP Solutions Pakistan | ERP Software & ERPNext Provider (2026)",
     description:
-      "Compare ERP software in Pakistan — ERPNext, Tally, Odoo & more. Honest fit for SMEs, accounting & inventory, Karachi to nationwide. Free requirements audit with CodeVente.",
+      "ERP solutions in Pakistan — compare ERPNext, Tally & Odoo, free ERP audit, implementation for distributors & SMEs. Karachi-based ERP software partner.",
     keywords:
-      "erp software in pakistan, best erp software in pakistan, erp system in pakistan, erp accounting software in pakistan, erp software pakistan",
-    ogTitle: "Best ERP Software in Pakistan (2026) | CodeVente",
+      "erp solutions, erp solutions pakistan, erp software in pakistan, erp implementation checklist distributors, erp accounting software in pakistan",
+    ogTitle: "ERP Solutions Pakistan | CodeVente",
+    ogImage: "https://codevente.com/erp-hub/hero-header.png",
+    seoExtraHtml: `
+      <h2>ERP software in Pakistan</h2>
+      <p>ERP solutions in Pakistan — compare ERPNext, Tally and Odoo, ERP accounting software, and ERP implementation for distributors and SMEs. Free ERP audit with CodeVente in Karachi.</p>
+      <h2>ERP solutions Pakistan</h2>
+      <p>CodeVente is an ERP solution provider: selection, ERPNext implementation, migration, training, and support nationwide.</p>
+      <p><a href="/blog/erp-implementation-checklist">ERP implementation checklist for distributors</a></p>
+    `,
   },
   {
     path: "/erpnext-implementation",
@@ -153,11 +161,12 @@ export const PRERENDER_ROUTES = [
   },
   {
     path: "/blog/erp-implementation-checklist",
-    title: "ERP Implementation Checklist for Small Business (2026) | CodeVente",
+    title: "ERP Implementation Checklist for Distributors (2026) | CodeVente",
     description:
-      "A practical ERP implementation checklist: what to prepare before choosing software, before implementation and before go-live.",
-    keywords: "erp implementation checklist, erp implementation steps small business",
-    ogTitle: "ERP Implementation Checklist",
+      "ERP implementation checklist for distributors and SMEs — warehouses, purchasing, master data, and go-live steps before ERPNext or any ERP rollout in Pakistan.",
+    keywords:
+      "erp implementation checklist, erp implementation checklist for distributors, erp implementation steps, erp solutions",
+    ogTitle: "ERP Implementation Checklist for Distributors",
   },
   {
     path: "/blog",

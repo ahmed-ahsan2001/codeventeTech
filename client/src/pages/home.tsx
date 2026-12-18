@@ -69,9 +69,9 @@ export default function Home() {
   return (
     <>
       <SEOHead
-        title="ERP Software & ERPNext Implementation Pakistan (2026) | CodeVente"
-        description="ERP software in Pakistan — ERPNext implementation, customization & hosting from Karachi. AI, web & mobile apps for startups. Free ERP requirements audit."
-        keywords="erp software in pakistan, erp solutions pakistan, erp accounting software in pakistan, ERPNext implementation Pakistan, ERPNext consultant Karachi, software development Pakistan"
+        title="AI & Software Development Pakistan | ERPNext Partner | CodeVente"
+        description="AI, web & mobile apps for startups — plus ERPNext implementation from Karachi. Compare ERP options on our ERP software in Pakistan guide. Free audit."
+        keywords="software development Pakistan, AI development Karachi, ERPNext implementation Pakistan, erp software in pakistan, erp solutions pakistan"
         canonicalPath="/"
         jsonLd={[organizationJsonLd(), webSiteJsonLd(), localBusinessJsonLd()]}
       />
@@ -216,7 +216,7 @@ export default function Home() {
                     </Link>
                     <Link href="/erp-software-pakistan">
                       <Button variant="outline" className="rounded-xl px-8 py-6 border-slate-200 w-fit">
-                        ERP software guide
+                        ERP solutions Pakistan
                       </Button>
                     </Link>
                   </div>

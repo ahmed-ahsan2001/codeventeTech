@@ -3,6 +3,8 @@ import { absoluteUrl, breadcrumbJsonLd, DEFAULT_OG_IMAGE, webPageJsonLd } from "
 
 export const ERP_HUB_CANONICAL_PATH = "/erp-software-pakistan";
 
+export const ERP_HUB_OG_IMAGE = absoluteUrl("/erp-hub/hero-header.png");
+
 export const ERP_HUB_KEYWORDS = [
   "erp software in pakistan",
   "erp software pakistan",
@@ -29,10 +31,10 @@ export const ERP_HUB_KEYWORDS = [
 ].join(", ");
 
 export const ERP_HUB_PAGE_TITLE =
-  "ERP Software in Pakistan | ERP in Pakistan, Accounting & Providers (2026)";
+  "ERP Solutions Pakistan | ERP Software & ERPNext Provider (2026)";
 
 export const ERP_HUB_PAGE_DESCRIPTION =
-  "ERP software and ERP solutions in Pakistan — compare accounting software, providers, and ERPNext vs Tally & Odoo. ERP accounting software in Pakistan for SMEs. CodeVente, Karachi · free audit.";
+  "ERP solutions in Pakistan — compare ERPNext, Tally & Odoo, free ERP audit, implementation for distributors & SMEs. Karachi-based ERP software partner. Book a call.";
 
 export const ERP_HUB_OG_TITLE = "ERP Solutions Provider in Pakistan | CodeVente ERPNext";
 
@@ -87,6 +89,11 @@ export const ERP_HUB_FAQS = [
     answer:
       "ERP solutions in Pakistan range from accounting-only (Tally) to full operations platforms (ERPNext, Odoo, SAP). Pakistani SMEs often need inventory, purchasing, and finance in one database — ERPNext is a common ERP solution Pakistan teams pick when they want open-source software and a local implementation partner.",
   },
+  {
+    question: "Is there an ERP implementation checklist for distributors?",
+    answer:
+      "Yes. CodeVente maintains an ERP implementation checklist for distributors and trading companies — multi-warehouse stock, purchasing, sales flows, opening balances, and go-live steps — plus general SME preparation. It is published on our blog as ERP Implementation Checklist for Distributors.",
+  },
 ] as const;
 
 export function erpHubFaqJsonLd() {
@@ -140,6 +147,11 @@ export function erpHubAllJsonLd() {
 }
 
 export const ERP_HUB_GUIDES = [
+  {
+    title: "ERP implementation checklist (distributors & SMEs)",
+    href: "/blog/erp-implementation-checklist",
+    desc: "Prepare warehouses, purchasing, and go-live before you sign with any vendor.",
+  },
   {
     title: "Best ERP software for small businesses in Pakistan",
     href: "/blog/best-erp-software-small-business-pakistan",
