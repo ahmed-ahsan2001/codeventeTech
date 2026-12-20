@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Link } from "wouter";
+import { Link, useLocation } from "wouter";
 import { motion } from "framer-motion";
 import { ArrowRight, Scale } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -152,11 +152,14 @@ export default function ErpHubLanding() {
 }
 
 function FadeInCard({ children, index }: { children: ReactNode; index: number }) {
+  const [location] = useLocation();
+
   return (
     <motion.div
+      key={`${location}-fade-${index}`}
       initial={{ opacity: 0, y: 16 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-40px" }}
+      viewport={{ once: true, margin: "-40px", amount: 0.05 }}
       transition={{ duration: 0.45, delay: index * 0.08 }}
     >
       {children}

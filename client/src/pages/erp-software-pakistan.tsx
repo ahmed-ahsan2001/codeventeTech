@@ -1,7 +1,6 @@
 import SEOHead from "@/components/seo-head";
 import ErpHubLanding from "@/components/sections/erp-hub-landing";
 import ErpHubPageSections from "@/components/sections/erp-hub-page-sections";
-import ErpHubSeoIntro from "@/components/sections/erp-hub-seo-intro";
 import {
   ERP_HUB_CANONICAL_PATH,
   ERP_HUB_KEYWORDS,
@@ -28,7 +27,6 @@ export default function ErpSoftwarePakistan() {
 
       <div className="pt-[72px] md:pt-[80px]">
         <ErpHubLanding />
-        <ErpHubSeoIntro />
         <ErpHubPageSections />
       </div>
     </>

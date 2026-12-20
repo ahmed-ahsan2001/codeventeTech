@@ -7,7 +7,10 @@ import { ERP_HUB_CONTACT_HREF } from "@/lib/erp-hub-landing-content";
 /** Visible keyword-rich copy for crawlers and buyers (complements hero artwork). */
 export default function ErpHubSeoIntro() {
   return (
-    <section className="bg-white border-b border-slate-100 py-10 md:py-12 scroll-mt-24" aria-labelledby="erp-hub-overview">
+    <section
+      className="bg-gradient-to-b from-white to-[#f4f9fd] border-t border-slate-100 py-10 md:py-12 scroll-mt-24"
+      aria-labelledby="erp-hub-overview"
+    >
       <div className="section-container max-w-4xl">
         <FadeInSection>
           <p className="text-xs font-semibold uppercase tracking-widest text-electric mb-3">Overview</p>

@@ -1,20 +1,28 @@
-import { useEffect } from "react";
+import { useEffect, useLayoutEffect } from "react";
 import { useLocation } from "wouter";
 
 export default function ScrollToTop() {
   const [location] = useLocation();
 
   useEffect(() => {
+    if ("scrollRestoration" in history) {
+      history.scrollRestoration = "manual";
+    }
+  }, []);
+
+  useLayoutEffect(() => {
     const hash = window.location.hash.slice(1);
 
     if (hash) {
-      const timer = window.setTimeout(() => {
+      requestAnimationFrame(() => {
         document.getElementById(hash)?.scrollIntoView({ behavior: "smooth" });
-      }, 0);
-      return () => window.clearTimeout(timer);
+      });
+      return;
     }
 
     window.scrollTo(0, 0);
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
   }, [location]);
 
   useEffect(() => {

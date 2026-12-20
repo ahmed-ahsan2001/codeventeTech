@@ -11,6 +11,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import FadeInSection from "@/components/animations/FadeInSection";
+import ErpHubSeoIntro from "@/components/sections/erp-hub-seo-intro";
 import {
   ERP_HUB_CONTACT_HREF,
   ERP_HUB_CONTINUATION_ASSETS,
@@ -212,6 +213,8 @@ export default function ErpHubPageSections() {
       </section>
 
       <ErpHubTestimonials />
+
+      <ErpHubSeoIntro />
 
       {/* Guides — targets checklist / erp solutions long-tail */}
       <section id="resources" className="py-12 md:py-14 bg-[#f4f9fd] border-y border-sky-100 scroll-mt-24">

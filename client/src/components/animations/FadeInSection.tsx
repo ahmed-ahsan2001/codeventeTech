@@ -1,5 +1,6 @@
-import { ReactNode, useRef } from "react";
+import { ReactNode, useEffect, useRef, useState } from "react";
 import { motion, useInView, useReducedMotion } from "framer-motion";
+import { useLocation } from "wouter";
 
 interface FadeInSectionProps {
   children: ReactNode;
@@ -19,8 +20,26 @@ export default function FadeInSection({
   once = true,
 }: FadeInSectionProps) {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once, margin: "-80px" });
+  const [location] = useLocation();
+  const isInView = useInView(ref, { once, margin: "-80px", amount: 0.05 });
   const reduceMotion = useReducedMotion();
+  const [revealed, setRevealed] = useState(false);
+
+  useEffect(() => {
+    setRevealed(false);
+  }, [location]);
+
+  useEffect(() => {
+    if (isInView) setRevealed(true);
+  }, [isInView]);
+
+  useEffect(() => {
+    if (revealed) return;
+    const timer = window.setTimeout(() => setRevealed(true), 800);
+    return () => window.clearTimeout(timer);
+  }, [location, revealed]);
+
+  const show = reduceMotion || revealed;
 
   const directionOffset = {
     up: { y: 32 },
@@ -46,13 +65,16 @@ export default function FadeInSection({
         ...directionOffset[direction],
       }}
       animate={
-        isInView
+        show
           ? {
               opacity: 1,
               x: 0,
               y: 0,
             }
-          : {}
+          : {
+              opacity: 0,
+              ...directionOffset[direction],
+            }
       }
       transition={{
         duration,
