@@ -152,6 +152,36 @@ export default function Navigation() {
                               </p>
                             </div>
                           </Link>
+                          <Link href="/shopify-development-company">
+                            <div className="px-4 py-3 mb-1 rounded-xl hover:bg-slate-50 transition-colors cursor-pointer group">
+                              <p className="text-sm font-semibold text-slate-900 group-hover:text-electric transition-colors">
+                                Shopify development company
+                              </p>
+                              <p className="text-xs text-slate-500 mt-0.5 line-clamp-2">
+                                Custom stores, PKR checkout &amp; Online Store 2.0
+                              </p>
+                            </div>
+                          </Link>
+                          <Link href="/seo-services-pakistan">
+                            <div className="px-4 py-3 mb-1 rounded-xl hover:bg-slate-50 transition-colors cursor-pointer group">
+                              <p className="text-sm font-semibold text-slate-900 group-hover:text-electric transition-colors">
+                                SEO services Pakistan
+                              </p>
+                              <p className="text-xs text-slate-500 mt-0.5 line-clamp-2">
+                                Technical SEO, content &amp; local visibility
+                              </p>
+                            </div>
+                          </Link>
+                          <Link href="/digital-marketing-pakistan">
+                            <div className="px-4 py-3 mb-1 rounded-xl hover:bg-slate-50 transition-colors cursor-pointer group">
+                              <p className="text-sm font-semibold text-slate-900 group-hover:text-electric transition-colors">
+                                Digital marketing Pakistan
+                              </p>
+                              <p className="text-xs text-slate-500 mt-0.5 line-clamp-2">
+                                Paid media, social &amp; full-funnel growth
+                              </p>
+                            </div>
+                          </Link>
                           {SERVICES.map((service) => (
                             <Link key={service.id} href={getServicePath(service.id)}>
                               <div className="px-4 py-3 rounded-xl hover:bg-slate-50 transition-colors cursor-pointer group">
@@ -263,6 +293,27 @@ export default function Navigation() {
                     ERPNext implementation
                   </motion.div>
                 </Link>
+
+                {[
+                  { href: "/shopify-development-company", label: "Shopify development company" },
+                  { href: "/seo-services-pakistan", label: "SEO services Pakistan" },
+                  { href: "/digital-marketing-pakistan", label: "Digital marketing Pakistan" },
+                ].map((link, i) => (
+                  <Link key={link.href} href={link.href}>
+                    <motion.div
+                      initial={{ opacity: 0, x: 24 }}
+                      animate={{ opacity: 1, x: 0 }}
+                      transition={{ delay: 0.05 + i * 0.03 }}
+                      className={`mb-2 px-4 py-3 rounded-xl text-sm font-medium transition-all cursor-pointer ${
+                        isActive(link.href)
+                          ? "bg-electric/5 text-electric border border-electric/15"
+                          : "text-slate-600 hover:text-slate-900 hover:bg-slate-50 border border-transparent"
+                      }`}
+                    >
+                      {link.label}
+                    </motion.div>
+                  </Link>
+                ))}
 
                 {navItems.map((item, index) => (
                   <Link key={item.href} href={item.href}>

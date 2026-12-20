@@ -18,6 +18,8 @@ const staticPages = [
   { path: "/erp-software-pakistan", priority: "1.0", changefreq: "weekly" },
   { path: "/erp-system-small-business", priority: "1.0", changefreq: "weekly" },
   { path: "/shopify-development-company", priority: "1.0", changefreq: "weekly" },
+  { path: "/seo-services-pakistan", priority: "1.0", changefreq: "weekly" },
+  { path: "/digital-marketing-pakistan", priority: "1.0", changefreq: "weekly" },
   { path: "/erpnext-implementation", priority: "1.0", changefreq: "weekly" },
   { path: "/hr-software", priority: "1.0", changefreq: "weekly" },
   { path: "/portfolio", priority: "0.9", changefreq: "weekly" },
@@ -29,6 +31,12 @@ const staticPages = [
   { path: "/terms-of-service", priority: "0.3", changefreq: "yearly" },
 ];
 
+const servicePathBySlug = {
+  "shopify-development": "/shopify-development-company",
+  seo: "/seo-services-pakistan",
+  "digital-marketing": "/digital-marketing-pakistan",
+};
+
 const serviceSlugs = [
   "web-development",
   "mobile-app-development",
@@ -39,6 +47,8 @@ const serviceSlugs = [
   "digital-marketing",
   "seo",
 ];
+
+const staticPaths = new Set(staticPages.map((p) => p.path));
 
 const portfolioSlugs = [
   "fiabila-shopify-store",
@@ -89,7 +99,10 @@ function urlEntry(path, priority, changefreq) {
 
 const entries = [
   ...staticPages.map((p) => urlEntry(p.path, p.priority, p.changefreq)),
-  ...serviceSlugs.map((slug) => urlEntry(`/services/${slug}`, "0.85", "monthly")),
+  ...serviceSlugs
+    .map((slug) => servicePathBySlug[slug] ?? `/services/${slug}`)
+    .filter((path) => !staticPaths.has(path))
+    .map((path) => urlEntry(path, "0.85", "monthly")),
   ...portfolioSlugs.map((slug) => urlEntry(`/portfolio/${slug}`, "0.7", "monthly")),
   ...blogSlugs.map((slug) =>
     urlEntry(`/blog/${slug}`, highPriorityBlog.has(slug) ? "0.9" : "0.7", "monthly"),

@@ -41,6 +41,8 @@ export default function ServiceDetail() {
   if (!meta || !details) return <NotFound />;
 
   const isErp = slug === "erp-implementation";
+  const hasPillarGuide =
+    slug === "shopify-development" || slug === "seo" || slug === "digital-marketing";
   const relatedProjects = meta.relatedCaseStudies
     .map((s) => getProjectBySlug(s))
     .filter(Boolean);
@@ -78,6 +80,18 @@ export default function ServiceDetail() {
           </li>
         </ol>
       </nav>
+
+      {hasPillarGuide && (
+        <div className="section-container pb-2 relative z-10">
+          <p className="text-sm text-slate-600 rounded-xl border border-electric/20 bg-electric/5 px-4 py-3">
+            Looking for the Pakistan-focused guide?{" "}
+            <Link href={meta.canonicalPath} className="text-electric font-medium hover:underline">
+              Open our {meta.title.toLowerCase()} pillar page
+            </Link>{" "}
+            (recommended for search and comparisons).
+          </p>
+        </div>
+      )}
 
       <PageHero
         eyebrow="Service"

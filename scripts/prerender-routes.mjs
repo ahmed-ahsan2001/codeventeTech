@@ -29,6 +29,23 @@ export const PRERENDER_ROUTES = [
     ogTitle: "Shopify Development Company | CodeVente",
   },
   {
+    path: "/seo-services-pakistan",
+    title: "SEO Services Pakistan | SEO Experts & Technical Audits | CodeVente",
+    description:
+      "SEO services in Pakistan — technical audits, on-page SEO, content strategy & local SEO for Karachi brands. Data-led SEO experts · free visibility audit.",
+    keywords: "seo services pakistan, seo company pakistan, seo expert pakistan, technical seo audit",
+    ogTitle: "SEO Services Pakistan | CodeVente",
+  },
+  {
+    path: "/digital-marketing-pakistan",
+    title: "Digital Marketing Pakistan | Experts for Growth & Paid Media | CodeVente",
+    description:
+      "Digital marketing experts in Pakistan — strategy, Meta & Google ads, content, email, and analytics for e-commerce and B2B. Karachi team · free growth audit.",
+    keywords:
+      "digital marketing pakistan, digital marketing agency pakistan, digital marketing expert pakistan",
+    ogTitle: "Digital Marketing Pakistan | CodeVente",
+  },
+  {
     path: "/erp-software-pakistan",
     title: "ERP Solutions Pakistan | ERP Software & ERPNext Provider (2026)",
     description:
@@ -89,9 +106,9 @@ export const PRERENDER_ROUTES = [
   },
   {
     path: "/blog/best-erp-software-small-business-pakistan",
-    title: "ERP System for Small Business — Best Options in Pakistan (2026) | CodeVente",
+    title: "Best ERP Software in Pakistan (2026) — SME Shortlist | CodeVente",
     description:
-      "ERP system for small business — ERPNext, Tally, Odoo compared for Pakistani SMEs. Which platform fits trading, manufacturing, and services.",
+      "Best ERP software in Pakistan for SMEs — ERPNext, Tally, Odoo compared. Links to ERP solutions Pakistan hub and implementation partners.",
     keywords: "erp system for small business, best erp software in pakistan, erp for small business",
     ogTitle: "ERP System for Small Business",
   },

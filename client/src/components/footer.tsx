@@ -122,6 +122,8 @@ export default function Footer() {
                 { href: "/erp-system-small-business", label: "ERP for Small Business" },
                 { href: "/erpnext-implementation", label: "ERPNext Implementation" },
                 { href: "/shopify-development-company", label: "Shopify Development Company" },
+                { href: "/seo-services-pakistan", label: "SEO Services Pakistan" },
+                { href: "/digital-marketing-pakistan", label: "Digital Marketing Pakistan" },
                 { href: "/portfolio", label: "Portfolio" },
                 { href: "/blog", label: "Blog" },
                 { href: "/careers", label: "Careers" },

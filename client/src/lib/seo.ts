@@ -15,6 +15,8 @@ export const STATIC_PAGES = [
   { path: "/erp-software-pakistan", priority: "1.0", changefreq: "weekly" },
   { path: "/erp-system-small-business", priority: "1.0", changefreq: "weekly" },
   { path: "/shopify-development-company", priority: "1.0", changefreq: "weekly" },
+  { path: "/seo-services-pakistan", priority: "1.0", changefreq: "weekly" },
+  { path: "/digital-marketing-pakistan", priority: "1.0", changefreq: "weekly" },
   { path: "/erpnext-implementation", priority: "1.0", changefreq: "weekly" },
   { path: "/hr-software", priority: "1.0", changefreq: "weekly" },
   { path: "/portfolio", priority: "0.9", changefreq: "weekly" },
@@ -32,6 +34,7 @@ export function absoluteUrl(path: string): string {
 }
 
 export function getSitemapEntries() {
+  const staticPaths = new Set(STATIC_PAGES.map((p) => p.path));
   const serviceEntries = getAllServiceSlugs()
     .filter((slug) => slug !== "erp-implementation" && slug !== "hr-software")
     .map((slug) => ({
@@ -40,7 +43,8 @@ export function getSitemapEntries() {
         ? "0.85"
         : "0.8",
       changefreq: "monthly" as const,
-    }));
+    }))
+    .filter((entry) => !staticPaths.has(entry.path));
 
   const portfolioEntries = PORTFOLIO_PROJECTS.map((project) => ({
     path: `/portfolio/${project.slug}`,
@@ -84,6 +88,8 @@ export function organizationJsonLd() {
       "Software Development",
       "Mobile App Development",
       "Shopify Development",
+      "SEO Services",
+      "Digital Marketing",
       "React Development",
       "ERP Implementation",
     ],

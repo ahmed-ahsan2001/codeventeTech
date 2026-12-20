@@ -10,6 +10,8 @@ const helpfulLinks = [
   { href: "/erp-software-pakistan", label: "ERP Software in Pakistan" },
   { href: "/erp-system-small-business", label: "ERP System for Small Business" },
   { href: "/shopify-development-company", label: "Shopify Development Company" },
+  { href: "/seo-services-pakistan", label: "SEO Services Pakistan" },
+  { href: "/digital-marketing-pakistan", label: "Digital Marketing Pakistan" },
   { href: "/erpnext-implementation", label: "ERPNext Implementation" },
   { href: "/hr-software", label: "HR Software" },
   { href: getServicePath("mobile-app-development"), label: SERVICE_META["mobile-app-development"].title },

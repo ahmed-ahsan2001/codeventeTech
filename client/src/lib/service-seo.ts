@@ -1,7 +1,10 @@
 import { COMPANY_INFO } from "./constants";
 import { SERVICE_DETAILS } from "./content";
+import { DIGITAL_MARKETING_CANONICAL_PATH } from "./digital-marketing-seo";
 import { HR_SERVICE_META } from "./hr-seo";
+import { SEO_SERVICES_CANONICAL_PATH } from "./seo-services-seo";
 import { absoluteUrl, SITE_URL } from "./seo";
+import { SHOPIFY_CANONICAL_PATH } from "./shopify-seo";
 
 export interface ServiceMeta {
   id: string;
@@ -60,7 +63,7 @@ export const SERVICE_META: Record<string, ServiceMeta> = {
       "Shopify development company in Pakistan — Online Store 2.0 themes, catalogs, PKR checkout, and integrations for e-commerce brands.",
     keywords:
       "shopify development company, Shopify development Pakistan, Shopify developer Karachi, Shopify store setup, e-commerce development Pakistan",
-    canonicalPath: "/services/shopify-development",
+    canonicalPath: SHOPIFY_CANONICAL_PATH,
     relatedServices: ["web-development", "ui-ux", "digital-marketing", "seo"],
     relatedCaseStudies: ["fiabila-shopify-store"],
   },
@@ -103,22 +106,24 @@ export const SERVICE_META: Record<string, ServiceMeta> = {
   "digital-marketing": {
     id: "digital-marketing",
     title: "Digital Marketing",
-    seoTitle: "Digital Marketing Services for Startups | CodeVente",
+    seoTitle: "Digital Marketing Pakistan | Agency & Paid Media Experts | CodeVente",
     seoDescription:
-      "Data-driven digital marketing — social media, content, paid ads, and email campaigns that grow your brand and acquire customers.",
-    keywords: "digital marketing Pakistan, social media marketing, PPC advertising, content marketing",
-    canonicalPath: "/services/digital-marketing",
+      "Digital marketing experts in Pakistan — Meta & Google ads, content, email, and analytics for e-commerce and B2B. Karachi team · free growth audit.",
+    keywords:
+      "digital marketing pakistan, digital marketing agency pakistan, digital marketing expert pakistan, social media marketing pakistan, PPC advertising",
+    canonicalPath: DIGITAL_MARKETING_CANONICAL_PATH,
     relatedServices: ["seo", "shopify-development", "web-development"],
     relatedCaseStudies: ["retail-brand-campaign"],
   },
   seo: {
     id: "seo",
     title: "SEO Optimization",
-    seoTitle: "SEO Services & Technical SEO Audits | CodeVente",
+    seoTitle: "SEO Services Pakistan | Technical SEO & Local Experts | CodeVente",
     seoDescription:
-      "Technical SEO, keyword strategy, on-page optimization, and content that drives sustainable organic traffic and better search rankings.",
-    keywords: "SEO services Pakistan, technical SEO audit, on-page SEO, local SEO Karachi",
-    canonicalPath: "/services/seo",
+      "SEO services in Pakistan — technical audits, on-page SEO, content strategy & local SEO for Karachi brands. Free visibility audit.",
+    keywords:
+      "seo services pakistan, seo company pakistan, seo expert pakistan, technical seo audit, local seo pakistan, seo agency karachi",
+    canonicalPath: SEO_SERVICES_CANONICAL_PATH,
     relatedServices: ["digital-marketing", "web-development", "shopify-development"],
     relatedCaseStudies: ["retail-brand-campaign"],
   },
@@ -137,6 +142,14 @@ export function getServiceMeta(slug: string): ServiceMeta | undefined {
 export function getServicePath(slug: string): string {
   if (slug === "erp-implementation") return "/erpnext-implementation";
   if (slug === "hr-software") return "/hr-software";
+  if (slug === "shopify-development") return SHOPIFY_CANONICAL_PATH;
+  if (slug === "seo") return SEO_SERVICES_CANONICAL_PATH;
+  if (slug === "digital-marketing") return DIGITAL_MARKETING_CANONICAL_PATH;
+  return `/services/${slug}`;
+}
+
+/** Detail URLs kept indexable as supporting pages; pillars are canonical in meta. */
+export function getServiceDetailPath(slug: string): string {
   return `/services/${slug}`;
 }
 

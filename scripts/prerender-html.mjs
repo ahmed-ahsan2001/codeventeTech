@@ -94,6 +94,8 @@ const NAV_LINKS = [
   ["/erp-system-small-business", "ERP System for Small Business"],
   ["/hr-software", "HR & Payroll Software"],
   ["/shopify-development-company", "Shopify Development Company"],
+  ["/seo-services-pakistan", "SEO Services Pakistan"],
+  ["/digital-marketing-pakistan", "Digital Marketing Pakistan"],
   ["/services", "Services"],
   ["/portfolio", "Portfolio"],
   ["/blog", "Blog"],
