@@ -83,8 +83,7 @@ export const ENTERPRISE_INDUSTRIES = [
   },
   {
     title: "Education & Institutions",
-    image:
-      "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80",
+    image: "/homepage/industries/education-institutions.jpg",
     href: "/portfolio/khadija-tul-kubra",
     Icon: GraduationCap,
   },

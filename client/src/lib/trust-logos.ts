@@ -24,8 +24,10 @@ export const HOMEPAGE_TRUST_LOGOS: TrustLogo[] = [
   { name: "Zakaria Masjid", logo: zakariaMasjid, href: "/portfolio/zakaria-masjid" },
   { name: "Khadija Tul Kubra Welfare Trust", logo: kkwt, href: "/portfolio/khadija-tul-kubra" },
   { name: "Hamza Enterprises", logo: hamzaEnterprises },
+  { name: "A.K Impression", logo: akimpression, darkBg: true },
+  { name: "Fiabila", logo: fiabila, href: "/portfolio/fiabila-shopify-store" },
   { name: "SACO", logo: "/homepage/trust/clients/saco.svg" },
-  { name: "PrimeBlend", logo: "/homepage/trust/clients/primeblend.svg" },
+  { name: "A.G.B Group", logo: agbGroup, embedded: true },
 ];
 
 export const TRUST_LOGOS: TrustLogo[] = [

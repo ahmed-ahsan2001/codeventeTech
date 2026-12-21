@@ -23,19 +23,32 @@ export default function EnterpriseTrust() {
                 <img
                   src={client.logo}
                   alt=""
-                  className="h-7 sm:h-8 w-auto max-w-[6.5rem] sm:max-w-[7.25rem] object-contain object-left opacity-85 hover:opacity-100 transition-opacity duration-200"
+                  className={`w-auto object-contain object-left opacity-85 hover:opacity-100 transition-opacity duration-200 ${
+                    client.embedded
+                      ? "h-8 sm:h-9 max-w-[8.5rem]"
+                      : client.darkBg
+                        ? "h-5 sm:h-6 max-w-[5.5rem] sm:max-w-[6.25rem]"
+                        : "h-7 sm:h-8 max-w-[6.5rem] sm:max-w-[7.25rem]"
+                  }`}
                   loading="lazy"
                 />
+              );
+              const mark = client.darkBg ? (
+                <span className="inline-flex items-center justify-center rounded-md bg-slate-900 px-2 py-1.5">
+                  {img}
+                </span>
+              ) : (
+                img
               );
               return (
                 <li key={client.name} className="flex items-center shrink-0">
                   {client.href ? (
                     <Link href={client.href} aria-label={client.name} className="block">
-                      {img}
+                      {mark}
                     </Link>
                   ) : (
                     <span title={client.name} aria-label={client.name}>
-                      {img}
+                      {mark}
                     </span>
                   )}
                 </li>
