@@ -5,7 +5,7 @@ export { PORTFOLIO_PROJECTS, getProjectBySlug, getCaseStudyPath } from "./portfo
 
 export const COMPANY_INFO = {
   name: "CodeVente",
-  tagline: "AI, Software & ERP Development Agency for Startups",
+  tagline: "Business digitalization, ERP & custom software — Pakistan",
   email: "infocodevente@gmail.com",
   supportEmail: "",
   whatsapp: "+923122739457",

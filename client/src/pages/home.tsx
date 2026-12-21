@@ -16,7 +16,7 @@ export default function Home() {
     <>
       <SEOHead
         title="Technology That Moves Your Business Forward | CodeVente Pakistan"
-        description="ERP, custom software, AI automation and digital growth from Karachi — ERPNext implementation, business systems, web & mobile apps. Book a free consultation."
+        description="Digitalize your business in Pakistan — ERP, custom software, AI automation and web & mobile from Karachi. Free consultation to find the right platform and fit."
         keywords="software development Pakistan, ERPNext implementation Pakistan, ERP software in pakistan, custom software Karachi, business management systems"
         canonicalPath="/"
         jsonLd={[organizationJsonLd(), webSiteJsonLd(), localBusinessJsonLd()]}

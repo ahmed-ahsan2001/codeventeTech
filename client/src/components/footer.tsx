@@ -45,8 +45,8 @@ export default function Footer() {
                 </div>
               </Link>
               <p className="text-sm text-white/65 leading-relaxed max-w-xs mb-5">
-                ERPNext implementation and custom business software from Karachi — practical systems your team can run
-                day to day.
+                Business digitalization, ERP, and custom software from Karachi — systems your team can run day to
+                day.
               </p>
               {activeSocials.length > 0 && (
                 <div className="flex gap-2">

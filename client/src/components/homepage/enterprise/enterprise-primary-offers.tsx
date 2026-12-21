@@ -4,9 +4,9 @@ import { contactHref, CORE_SPECIALTY, PRIMARY_OFFERS } from "@/lib/company-posit
 import { EnterpriseContainer, EnterpriseEyebrow, EnterpriseSection } from "./enterprise-ui";
 
 const erpPoints = [
-  "Inventory, accounting & procurement",
-  "Manufacturing & HR modules",
-  "Go-live, training & support",
+  "Process review & the right platform fit",
+  "Inventory, finance, HR & operations in one place",
+  "Migration, go-live, training & support",
 ];
 
 const customPoints = [
@@ -24,7 +24,7 @@ export default function EnterprisePrimaryOffers() {
         <div className="max-w-3xl mb-6 md:mb-7">
           <EnterpriseEyebrow>What we specialize in</EnterpriseEyebrow>
           <h2 className="mt-3 text-2xl md:text-3xl font-bold text-cv-text tracking-tight">
-            Software that runs your business — not just marketing pages.
+            Practical systems for companies ready to digitalize
           </h2>
           <p className="mt-3 text-cv-muted leading-relaxed">{CORE_SPECIALTY}</p>
         </div>

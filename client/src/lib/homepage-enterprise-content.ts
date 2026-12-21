@@ -24,7 +24,7 @@ export const ENTERPRISE_SOLUTIONS = [
   {
     title: "ERP & Business Management",
     description:
-      "Inventory management, accounting, sales and procurement, HR and manufacturing — on ERPNext and integrated systems.",
+      "Inventory, accounting, sales, procurement, HR, and manufacturing — digitalized on integrated ERP and business systems we help you choose.",
     bullets: ["Inventory management", "Accounting", "Sales and procurement", "HR and manufacturing"],
     href: "/erp-software-pakistan",
     cta: "Explore ERP Solutions",
@@ -140,7 +140,7 @@ export const ENTERPRISE_FEATURED_WORK = [
     href: "/erpnext-implementation",
     title: "ERP & business management",
     category: "ERP implementation",
-    description: "ERPNext deployments for inventory, finance, and operations for Pakistani businesses.",
+    description: "ERP and business management implementations for inventory, finance, and operations.",
     image: erpImplementation,
   },
 ] as const;
@@ -148,8 +148,8 @@ export const ENTERPRISE_FEATURED_WORK = [
 export type EnterpriseNavLink = { href: string; label: string; description?: string };
 
 export const NAV_SOLUTIONS: EnterpriseNavLink[] = [
-  { href: "/erp-software-pakistan", label: "ERP & business management", description: "Our core practice — ERPNext" },
-  { href: "/erpnext-implementation", label: "ERPNext implementation", description: "Discovery, go-live & support" },
+  { href: "/erp-software-pakistan", label: "ERP & business management", description: "Platform selection & implementation" },
+  { href: "/erpnext-implementation", label: "ERP implementation", description: "Discovery, go-live & support" },
   { href: "/services/web-development", label: "Custom software", description: "Business apps & integrations" },
   { href: "/services/ai-solutions", label: "AI & automation", description: "Workflows that save hours" },
   { href: "/services/mobile-app-development", label: "Web & mobile products", description: "Customer-facing builds" },

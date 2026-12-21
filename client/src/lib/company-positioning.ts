@@ -1,20 +1,20 @@
 /** Site-wide positioning — software delivery first, SEO pages secondary. */
 
 export const CORE_SPECIALTY =
-  "ERPNext implementation and custom business software for companies in Pakistan.";
+  "We help Pakistani companies digitalize — moving off spreadsheets and siloed tools onto the right business platform, then implementing, training, and supporting your team.";
 
-export const CORE_SPECIALTY_SHORT = "ERPNext · Business systems · Custom software";
+export const CORE_SPECIALTY_SHORT = "Digitalize your business · ERP & software";
 
 export const PRIMARY_OFFERS = [
   {
     id: "erp",
-    title: "ERP & operations software",
-    headline: "Run inventory, finance, HR, and production on one system",
+    title: "Business digitalization & ERP",
+    headline: "Run stock, money, people, and operations on one system",
     description:
-      "We implement ERPNext end to end — discovery, configuration, data migration, training, and support for Pakistani businesses.",
+      "You do not need to pick a product on day one. We map how you work today, recommend the right ERP or platform, and can blend packaged software with custom pieces — then handle configuration, data migration, go-live, and support.",
     href: "/erp-software-pakistan",
     contactService: "erp-implementation",
-    cta: "Discuss ERP project",
+    cta: "Discuss digitalization",
     highlight: true,
   },
   {
@@ -47,6 +47,7 @@ const SERVICE_QUERY_MAP: Record<string, string> = {
   erp: "erp-implementation",
   "erp-implementation": "erp-implementation",
   erpnext: "erp-implementation",
+  odoo: "erp-implementation",
   custom: "web-app-development",
   web: "web-app-development",
   ai: "ai-solutions",

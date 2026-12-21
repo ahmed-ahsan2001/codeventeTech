@@ -44,8 +44,8 @@ export default function Services() {
 
       <PageHero
         eyebrow="Delivery services"
-        title="ERPNext & software engineering for real operations"
-        description="We implement business systems and ship production software for Pakistani companies — ERPNext first, then custom apps, integrations, and AI where they move the needle."
+        title="Digitalization, ERP & software engineering"
+        description="We help Pakistani companies choose and implement business systems — ERP, custom apps, integrations, and AI — based on how you operate, not a single product pitch."
       />
 
       <section className="relative section-padding section-dark overflow-hidden">

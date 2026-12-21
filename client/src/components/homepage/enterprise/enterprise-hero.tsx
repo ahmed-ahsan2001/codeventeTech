@@ -25,20 +25,21 @@ export default function EnterpriseHero() {
               <span className="text-cv-blue">Forward.</span>
             </h1>
             <p className="text-base sm:text-lg text-white/80 leading-relaxed max-w-xl mb-6">
-              We implement <strong className="font-semibold text-white">ERPNext</strong> and build{" "}
-              <strong className="font-semibold text-white">custom business software</strong> for operations, finance,
-              and growth — backed by a Karachi engineering team, not a content farm.
+              From business management systems and custom software to AI automation and digital experiences,
+              CodeVente helps you <strong className="font-semibold text-white">digitalize operations</strong> with the{" "}
+              <strong className="font-semibold text-white">right ERP and business systems</strong>, or tailored software
+              when off-the-shelf is not enough.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 mb-6">
-              <Link href={contactHref("erp")}>
+              <Link href={contactHref("consultation")}>
                 <span className="inline-flex items-center justify-center gap-2 rounded-lg bg-cv-blue px-6 py-3.5 text-sm font-semibold text-white hover:bg-[#1d5ae8] transition-colors w-full sm:w-auto cursor-pointer">
                   Book a Free Consultation
                   <ArrowRight className="w-4 h-4" />
                 </span>
               </Link>
-              <Link href="/erp-software-pakistan">
+              <Link href="/#solutions">
                 <span className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/35 px-6 py-3.5 text-sm font-semibold text-white hover:bg-white/10 transition-colors w-full sm:w-auto cursor-pointer">
-                  See ERP capabilities
+                  Explore Our Solutions
                 </span>
               </Link>
             </div>

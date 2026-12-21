@@ -14,8 +14,8 @@ export default function EnterpriseSolutions() {
             Everything Your Business Needs to Operate Better.
           </h2>
           <p className="mt-3 text-cv-muted text-sm md:text-base leading-relaxed">
-            ERP and custom software are our core delivery. Web, mobile, AI, and growth services support the same
-            engineering team — scoped when you need them.
+            We combine business understanding and technology expertise to deliver solutions that drive growth —
+            whether you are comparing ERP platforms or need a system built for how you already work.
           </p>
         </div>
 

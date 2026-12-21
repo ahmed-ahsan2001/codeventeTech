@@ -32,8 +32,8 @@ export default function EnterpriseEngagementPath() {
                 A straightforward way to buy
               </h2>
               <p className="mt-3 text-cv-muted leading-relaxed">
-                No endless content maze. Talk to engineers who implement ERPNext and ship production software for
-                Pakistani businesses.
+                No jargon-first sales deck. Talk to engineers who help you pick and implement the right ERP or
+                custom software for your business.
               </p>
             </div>
             <Link href={contactHref("consultation")}>

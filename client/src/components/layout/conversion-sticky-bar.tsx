@@ -31,12 +31,12 @@ export default function ConversionStickyBar() {
     >
       <div className="max-w-6xl mx-auto px-4 py-3 flex items-center gap-2 sm:gap-3">
         <p className="hidden sm:block text-sm text-cv-muted flex-1 min-w-0 truncate">
-          <span className="font-semibold text-cv-text">ERP &amp; custom software</span>
+          <span className="font-semibold text-cv-text">Digitalize your business</span>
           {" · "}
           Free scoping call · Karachi team
         </p>
         <a
-          href={whatsappHref("Hi CodeVente — I'd like to discuss ERP or custom software.")}
+          href={whatsappHref("Hi CodeVente — I'd like help digitalizing our business processes.")}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-200 px-3 py-2.5 text-sm font-semibold text-cv-text hover:bg-slate-50 shrink-0"
