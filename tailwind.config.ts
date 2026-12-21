@@ -34,6 +34,14 @@ export default {
           light: "#3385FF",
           dark: "#0052CC",
         },
+        cv: {
+          navy: "#101C30",
+          "navy-deep": "#0B1628",
+          blue: "#246BFD",
+          surface: "#F1F4F8",
+          text: "#17243A",
+          muted: "#667085",
+        },
         neon: {
           cyan: "#22D3EE",
           purple: "#8B5CF6",

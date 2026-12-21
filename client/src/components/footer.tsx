@@ -1,195 +1,141 @@
 import { Link } from "wouter";
-import { Linkedin, Github, Instagram, ArrowUpRight, ArrowUp, Mail, MapPin } from "lucide-react";
-import { motion } from "framer-motion";
-import { COMPANY_INFO, SERVICES } from "@/lib/constants";
-import { SPECIALIZED_SERVICE_IDS, getServicePath, SERVICE_META } from "@/lib/service-seo";
-import NoiseOverlay from "@/components/effects/NoiseOverlay";
-import GradientOrb from "@/components/effects/GradientOrb";
+import { ArrowRight, Instagram, Linkedin, Github } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { COMPANY_INFO } from "@/lib/constants";
+import { cvContainer } from "@/lib/enterprise-design";
 import logo from "@/assets/codevente-logo.png";
 
-const socialIcons = [
+const socials = [
   { key: "linkedin" as const, Icon: Linkedin, label: "LinkedIn" },
   { key: "github" as const, Icon: Github, label: "GitHub" },
   { key: "instagram" as const, Icon: Instagram, label: "Instagram" },
 ];
 
-export default function Footer() {
-  const activeSocials = socialIcons.filter(({ key }) => COMPANY_INFO.social[key]);
-  const location = `${COMPANY_INFO.address.city}, ${COMPANY_INFO.address.country}`;
+const solutionLinks = [
+  { href: "/erp-software-pakistan", label: "ERP & Business Management" },
+  { href: "/services/web-development", label: "Custom Software" },
+  { href: "/services/ai-solutions", label: "AI Automation" },
+  { href: "/services/mobile-app-development", label: "Web & Mobile Development" },
+  { href: "/digital-marketing-pakistan", label: "Digital Marketing" },
+];
 
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  };
+const companyLinks = [
+  { href: "/about", label: "About Us" },
+  { href: "/portfolio", label: "Our Work" },
+  { href: "/blog", label: "Insights" },
+  { href: "/contact", label: "Contact" },
+];
+
+export default function Footer() {
+  const activeSocials = socials.filter(({ key }) => COMPANY_INFO.social[key]);
+  const year = new Date().getFullYear();
 
   return (
-    <footer className="relative bg-slate-50 border-t border-slate-200 text-slate-900 overflow-hidden">
-      <NoiseOverlay opacity={0.025} />
-      <GradientOrb size={700} color="blue" blur={150} opacity={0.06} className="top-0 left-0" />
-      <GradientOrb size={500} color="purple" blur={130} opacity={0.05} className="bottom-0 right-0" />
-
-      <div className="section-container relative z-10 py-20 md:py-24">
-        <div className="grid md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8 mb-16">
-          <div className="lg:col-span-4">
-            <Link href="/">
-              <motion.div
-                className="flex items-center gap-3 mb-6 group cursor-pointer"
-                whileHover={{ x: 4 }}
-              >
-                <div className="relative w-10 h-10">
-                  <div className="relative w-full h-full rounded-xl overflow-hidden ring-1 ring-slate-200 group-hover:ring-electric/40 transition-all">
-                    <img src={logo} alt="CodeVente" className="w-full h-full object-cover" />
-                  </div>
+    <footer className="bg-cv-navy text-white border-t border-white/10">
+      <div className={`${cvContainer} py-14 md:py-16`}>
+        <div className="flex flex-col lg:flex-row lg:justify-between lg:items-start gap-10 mb-12">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 flex-1">
+            <div className="sm:col-span-2 lg:col-span-1">
+              <Link href="/">
+                <div className="flex items-center gap-2.5 mb-4">
+                  <img src={logo} alt="CodeVente" className="w-9 h-9 rounded-lg object-cover" />
+                  <span className="text-lg font-bold">
+                    Code<span className="text-cv-blue">Vente</span>
+                  </span>
                 </div>
-                <span className="text-xl font-bold tracking-tight">
-                  Code<span className="text-electric">Vente</span>
-                </span>
-              </motion.div>
-            </Link>
-
-            <p className="text-slate-600 leading-relaxed mb-8 max-w-sm text-sm">
-              {COMPANY_INFO.tagline}. Building AI-powered products for startups and enterprises worldwide.
-            </p>
-
-            <div className="space-y-3 mb-8">
-              <a
-                href={`mailto:${COMPANY_INFO.email}`}
-                className="flex items-center gap-3 text-sm text-slate-600 hover:text-electric transition-colors group"
-              >
-                <div className="w-8 h-8 rounded-lg bg-white border border-slate-200 flex items-center justify-center group-hover:border-electric/30 transition-all">
-                  <Mail className="w-3.5 h-3.5" />
+              </Link>
+              <p className="text-sm text-white/65 leading-relaxed max-w-xs mb-5">
+                Building practical technology — ERP, custom software, and digital experiences for businesses in
+                Pakistan and beyond.
+              </p>
+              {activeSocials.length > 0 && (
+                <div className="flex gap-2">
+                  {activeSocials.map(({ key, Icon, label }) => (
+                    <a
+                      key={key}
+                      href={COMPANY_INFO.social[key]}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={label}
+                      className="w-9 h-9 rounded-lg border border-white/15 flex items-center justify-center text-white/70 hover:text-white hover:border-cv-blue transition-colors"
+                    >
+                      <Icon className="w-4 h-4" />
+                    </a>
+                  ))}
                 </div>
-                {COMPANY_INFO.email}
-              </a>
-              <div className="flex items-center gap-3 text-sm text-slate-600">
-                <div className="w-8 h-8 rounded-lg bg-white border border-slate-200 flex items-center justify-center">
-                  <MapPin className="w-3.5 h-3.5" />
-                </div>
-                {location}
-              </div>
+              )}
             </div>
 
-            {activeSocials.length > 0 && (
-              <div className="flex gap-2">
-                {activeSocials.map(({ key, Icon, label }) => (
-                  <motion.a
-                    key={key}
-                    href={COMPANY_INFO.social[key]}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={label}
-                    whileHover={{ scale: 1.1, y: -2 }}
-                    className="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-slate-500 hover:text-electric hover:border-electric/30 transition-all"
-                  >
-                    <Icon className="w-4 h-4" />
-                  </motion.a>
+            <div>
+              <h3 className="text-xs font-bold uppercase tracking-widest text-white/90 mb-4">Solutions</h3>
+              <ul className="space-y-2.5">
+                {solutionLinks.map((link) => (
+                  <li key={link.href}>
+                    <Link href={link.href}>
+                      <span className="text-sm text-white/65 hover:text-cv-blue transition-colors cursor-pointer">
+                        {link.label}
+                      </span>
+                    </Link>
+                  </li>
                 ))}
-              </div>
-            )}
+              </ul>
+            </div>
+
+            <div>
+              <h3 className="text-xs font-bold uppercase tracking-widest text-white/90 mb-4">Company</h3>
+              <ul className="space-y-2.5">
+                {companyLinks.map((link) => (
+                  <li key={link.href}>
+                    <Link href={link.href}>
+                      <span className="text-sm text-white/65 hover:text-cv-blue transition-colors cursor-pointer">
+                        {link.label}
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div>
+              <h3 className="text-xs font-bold uppercase tracking-widest text-white/90 mb-4">Get in touch</h3>
+              <ul className="space-y-2 text-sm text-white/65">
+                <li>
+                  {COMPANY_INFO.address.city}, {COMPANY_INFO.address.country}
+                </li>
+                <li>
+                  <a href={`mailto:${COMPANY_INFO.email}`} className="hover:text-cv-blue transition-colors">
+                    {COMPANY_INFO.email}
+                  </a>
+                </li>
+                <li>
+                  <a href={`tel:${COMPANY_INFO.phone.replace(/\s/g, "")}`} className="hover:text-cv-blue transition-colors">
+                    {COMPANY_INFO.phone}
+                  </a>
+                </li>
+              </ul>
+            </div>
           </div>
 
-          <div className="lg:col-span-2">
-            <h3 className="text-xs font-bold text-slate-900 mb-5 uppercase tracking-[0.15em]">Services</h3>
-            <ul className="space-y-2.5">
-              {SERVICES.map((service) => (
-                <li key={service.id}>
-                  <Link href={getServicePath(service.id)}>
-                    <span className="text-sm text-slate-600 hover:text-electric transition-colors cursor-pointer inline-flex items-center gap-1.5 group">
-                      <ArrowUpRight className="w-3 h-3 opacity-0 group-hover:opacity-100 text-electric transition-all" />
-                      {service.title}
-                    </span>
-                  </Link>
-                </li>
-              ))}
-              {SPECIALIZED_SERVICE_IDS.map((id) => (
-                <li key={id}>
-                  <Link href={getServicePath(id)}>
-                    <span className="text-sm text-slate-600 hover:text-electric transition-colors cursor-pointer inline-flex items-center gap-1.5 group">
-                      <ArrowUpRight className="w-3 h-3 opacity-0 group-hover:opacity-100 text-electric transition-all" />
-                      {SERVICE_META[id].title}
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div className="lg:col-span-2">
-            <h3 className="text-xs font-bold text-slate-900 mb-5 uppercase tracking-[0.15em]">Company</h3>
-            <ul className="space-y-2.5">
-              {[
-                { href: "/about", label: "About" },
-                { href: "/erp-software-pakistan", label: "ERP Solutions Pakistan" },
-                { href: "/erp-system-small-business", label: "ERP for Small Business" },
-                { href: "/erpnext-implementation", label: "ERPNext Implementation" },
-                { href: "/shopify-development-company", label: "Shopify Development Company" },
-                { href: "/seo-services-pakistan", label: "SEO Services Pakistan" },
-                { href: "/digital-marketing-pakistan", label: "Digital Marketing Pakistan" },
-                { href: "/portfolio", label: "Portfolio" },
-                { href: "/blog", label: "Blog" },
-                { href: "/careers", label: "Careers" },
-                { href: "/contact", label: "Contact" },
-              ].map((link) => (
-                <li key={link.href}>
-                  <Link href={link.href}>
-                    <span className="text-sm text-slate-600 hover:text-electric transition-colors cursor-pointer">
-                      {link.label}
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div className="lg:col-span-2">
-            <h3 className="text-xs font-bold text-slate-900 mb-5 uppercase tracking-[0.15em]">Legal</h3>
-            <ul className="space-y-2.5">
-              {[
-                { href: "/privacy-policy", label: "Privacy Policy" },
-                { href: "/terms-of-service", label: "Terms of Service" },
-              ].map((link) => (
-                <li key={link.href}>
-                  <Link href={link.href}>
-                    <span className="text-sm text-slate-600 hover:text-electric transition-colors cursor-pointer">
-                      {link.label}
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div className="lg:col-span-2">
-            <Link href="/contact">
-              <motion.div
-                whileHover={{ y: -3 }}
-                className="card-holographic p-5 cursor-pointer group"
-              >
-                <p className="text-sm font-semibold text-slate-900 mb-1 group-hover:text-electric transition-colors">
-                  Ready to build?
-                </p>
-                <p className="text-xs text-slate-500 mb-3">Free technical audit included</p>
-                <span className="inline-flex items-center gap-1.5 text-sm font-medium text-electric">
-                  Contact Us <ArrowUpRight className="w-4 h-4" />
-                </span>
-              </motion.div>
-            </Link>
-          </div>
+          <Link href="/contact" className="shrink-0">
+            <Button className="rounded-lg bg-cv-blue hover:bg-[#1d5ae8] gap-2 font-semibold w-full lg:w-auto">
+              Book a Consultation
+              <ArrowRight className="w-4 h-4" />
+            </Button>
+          </Link>
         </div>
 
-        <div className="glow-line mb-8" />
-
-        <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-xs text-slate-600">
-            © {new Date().getFullYear()} {COMPANY_INFO.name}. All rights reserved.
+        <div className="border-t border-white/10 pt-6 flex flex-col sm:flex-row justify-between gap-4 text-xs text-white/50">
+          <p>
+            © {year} {COMPANY_INFO.name}. All rights reserved.
           </p>
-          <motion.button
-            onClick={scrollToTop}
-            whileHover={{ y: -2 }}
-            className="w-9 h-9 rounded-lg bg-white border border-slate-200 hover:border-electric/30 flex items-center justify-center text-slate-500 hover:text-electric transition-all"
-            aria-label="Back to top"
-          >
-            <ArrowUp className="w-4 h-4" />
-          </motion.button>
+          <div className="flex gap-4">
+            <Link href="/privacy-policy">
+              <span className="hover:text-white transition-colors cursor-pointer">Privacy Policy</span>
+            </Link>
+            <Link href="/terms-of-service">
+              <span className="hover:text-white transition-colors cursor-pointer">Terms &amp; Conditions</span>
+            </Link>
+          </div>
         </div>
       </div>
     </footer>
