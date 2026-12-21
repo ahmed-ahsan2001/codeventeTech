@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { ArrowRight } from "lucide-react";
 import { ENTERPRISE_FEATURED_WORK } from "@/lib/homepage-enterprise-content";
 import { PORTFOLIO_PROJECTS } from "@/lib/portfolio";
+import { cvSectionHeaderMb } from "@/lib/enterprise-design";
 import { EnterpriseContainer, EnterpriseEyebrow, EnterpriseSection } from "./enterprise-ui";
 
 function projectImage(slug: string, fallback?: string) {
@@ -13,10 +14,10 @@ export default function EnterpriseWork() {
   return (
     <EnterpriseSection className="bg-white">
       <EnterpriseContainer>
-        <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12 md:mb-14">
+        <div className={`flex flex-col md:flex-row md:items-end md:justify-between gap-4 ${cvSectionHeaderMb}`}>
           <div>
             <EnterpriseEyebrow>Our work</EnterpriseEyebrow>
-            <h2 className="mt-3 text-3xl md:text-4xl font-bold text-cv-text tracking-tight">
+            <h2 className="mt-2 text-2xl md:text-[1.75rem] lg:text-3xl font-bold text-cv-text tracking-tight">
               Real Solutions. Real Business Impact.
             </h2>
           </div>
@@ -28,7 +29,7 @@ export default function EnterpriseWork() {
           </Link>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-3 gap-4 lg:gap-5">
           {ENTERPRISE_FEATURED_WORK.map((project) => {
             const image =
               "image" in project && project.image ? project.image : projectImage(project.slug);

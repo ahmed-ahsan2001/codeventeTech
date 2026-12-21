@@ -148,14 +148,12 @@ export const ENTERPRISE_FEATURED_WORK = [
 export type EnterpriseNavLink = { href: string; label: string; description?: string };
 
 export const NAV_SOLUTIONS: EnterpriseNavLink[] = [
-  { href: "/erp-software-pakistan", label: "ERP & Business Management", description: "ERPNext, inventory & finance" },
-  { href: "/erpnext-implementation", label: "ERPNext Implementation", description: "Consulting, go-live & support" },
-  { href: "/services/web-development", label: "Custom Software", description: "Web apps & business systems" },
-  { href: "/services/ai-solutions", label: "AI & Automation", description: "Workflows & integrations" },
-  { href: "/shopify-development-company", label: "E-commerce & Shopify", description: "Online stores in Pakistan" },
-  { href: "/seo-services-pakistan", label: "SEO Services", description: "Organic visibility" },
-  { href: "/digital-marketing-pakistan", label: "Digital Marketing", description: "Paid media & growth" },
-  { href: "/services", label: "All solutions", description: "View full services" },
+  { href: "/erp-software-pakistan", label: "ERP & business management", description: "Our core practice — ERPNext" },
+  { href: "/erpnext-implementation", label: "ERPNext implementation", description: "Discovery, go-live & support" },
+  { href: "/services/web-development", label: "Custom software", description: "Business apps & integrations" },
+  { href: "/services/ai-solutions", label: "AI & automation", description: "Workflows that save hours" },
+  { href: "/services/mobile-app-development", label: "Web & mobile products", description: "Customer-facing builds" },
+  { href: "/services", label: "All delivery services", description: "Full engineering catalog" },
 ];
 
 export const NAV_INDUSTRIES: EnterpriseNavLink[] = [
@@ -167,10 +165,8 @@ export const NAV_INDUSTRIES: EnterpriseNavLink[] = [
 ];
 
 export const NAV_INSIGHTS: EnterpriseNavLink[] = [
-  { href: "/blog", label: "Blog", description: "Guides & insights" },
-  { href: "/blog/erpnext-implementation-guide-pakistan", label: "ERPNext guides" },
-  { href: "/blog/best-erp-software-small-business-pakistan", label: "ERP for SMEs" },
-  { href: "/careers", label: "Careers" },
+  { href: "/blog", label: "Blog & guides", description: "ERP and software notes — not our main menu" },
+  { href: "/careers", label: "Careers", description: "Join the engineering team" },
 ];
 
 export { type LucideIcon };

@@ -1,7 +1,8 @@
 import { Link } from "wouter";
 import { MapPin, ArrowRight } from "lucide-react";
+import { contactHref, CORE_SPECIALTY_SHORT } from "@/lib/company-positioning";
 import EnterpriseDashboardMockup from "./enterprise-dashboard-mockup";
-import { EnterpriseContainer } from "./enterprise-ui";
+import { EnterpriseContainer, EnterpriseEyebrow } from "./enterprise-ui";
 
 export default function EnterpriseHero() {
   return (
@@ -15,27 +16,29 @@ export default function EnterpriseHero() {
         aria-hidden
       />
 
-      <EnterpriseContainer className="relative z-10 pt-28 pb-16 md:pt-32 md:pb-20 lg:pb-24">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-14 items-center">
+      <EnterpriseContainer className="relative z-10 pt-28 pb-10 md:pt-32 md:pb-12 lg:pb-14">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-10 items-center">
           <div>
-            <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem] font-bold leading-[1.12] tracking-tight text-white mb-6">
+            <EnterpriseEyebrow className="text-cv-blue/90 mb-4">{CORE_SPECIALTY_SHORT}</EnterpriseEyebrow>
+            <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem] font-bold leading-[1.12] tracking-tight text-white mb-5">
               Technology That Moves Your Business{" "}
               <span className="text-cv-blue">Forward.</span>
             </h1>
-            <p className="text-base sm:text-lg text-white/80 leading-relaxed max-w-xl mb-8">
-              From business management systems and custom software to AI automation and digital experiences,
-              CodeVente helps businesses simplify operations, work smarter and grow with confidence.
+            <p className="text-base sm:text-lg text-white/80 leading-relaxed max-w-xl mb-6">
+              We implement <strong className="font-semibold text-white">ERPNext</strong> and build{" "}
+              <strong className="font-semibold text-white">custom business software</strong> for operations, finance,
+              and growth — backed by a Karachi engineering team, not a content farm.
             </p>
-            <div className="flex flex-col sm:flex-row gap-3 mb-8">
-              <Link href="/contact">
+            <div className="flex flex-col sm:flex-row gap-3 mb-6">
+              <Link href={contactHref("erp")}>
                 <span className="inline-flex items-center justify-center gap-2 rounded-lg bg-cv-blue px-6 py-3.5 text-sm font-semibold text-white hover:bg-[#1d5ae8] transition-colors w-full sm:w-auto cursor-pointer">
                   Book a Free Consultation
                   <ArrowRight className="w-4 h-4" />
                 </span>
               </Link>
-              <Link href="/services">
+              <Link href="/erp-software-pakistan">
                 <span className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/35 px-6 py-3.5 text-sm font-semibold text-white hover:bg-white/10 transition-colors w-full sm:w-auto cursor-pointer">
-                  Explore Our Solutions
+                  See ERP capabilities
                 </span>
               </Link>
             </div>

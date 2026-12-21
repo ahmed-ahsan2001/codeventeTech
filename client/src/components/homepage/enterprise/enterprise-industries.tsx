@@ -1,16 +1,17 @@
 import { Link } from "wouter";
 import { ArrowRight } from "lucide-react";
 import { ENTERPRISE_INDUSTRIES } from "@/lib/homepage-enterprise-content";
+import { cvSectionHeaderMb } from "@/lib/enterprise-design";
 import { EnterpriseContainer, EnterpriseEyebrow, EnterpriseSection } from "./enterprise-ui";
 
 export default function EnterpriseIndustries() {
   return (
     <EnterpriseSection id="industries" className="bg-cv-surface">
       <EnterpriseContainer>
-        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 mb-12 md:mb-14 items-end">
+        <div className={`grid lg:grid-cols-2 gap-6 lg:gap-8 ${cvSectionHeaderMb} items-end`}>
           <div>
             <EnterpriseEyebrow>Industries we serve</EnterpriseEyebrow>
-            <h2 className="mt-3 text-3xl md:text-4xl font-bold text-cv-text tracking-tight">
+            <h2 className="mt-2 text-2xl md:text-[1.75rem] lg:text-3xl font-bold text-cv-text tracking-tight">
               Solutions Designed for Your Industry.
             </h2>
           </div>
@@ -19,7 +20,7 @@ export default function EnterpriseIndustries() {
           </p>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-5">
           {ENTERPRISE_INDUSTRIES.map((industry) => (
             <Link key={industry.title} href={industry.href} className="group block">
               <article className="rounded-xl overflow-hidden bg-white border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow h-full flex flex-col">

@@ -1,44 +1,49 @@
 import { Link } from "wouter";
-import { TRUST_LOGOS } from "@/lib/trust-logos";
-import { EnterpriseContainer } from "./enterprise-ui";
+import { HOMEPAGE_TRUST_LOGOS } from "@/lib/trust-logos";
+import { cvContainer, cvSectionTrust } from "@/lib/enterprise-design";
 
-/** Horizontal credibility bar — real client logos from project assets. */
+/** Horizontal credibility bar — mockup layout: label | divider | logo row */
 export default function EnterpriseTrust() {
-  const logos = TRUST_LOGOS.slice(0, 6);
-
   return (
-    <section className="border-y border-slate-200/80 bg-white py-8 md:py-10">
-      <EnterpriseContainer>
-        <div className="flex flex-col lg:flex-row lg:items-center gap-6 lg:gap-10">
-          <h2 className="text-sm md:text-base font-semibold text-cv-text shrink-0 lg:max-w-[14rem] leading-snug">
-            Trusted by Businesses Across Pakistan
+    <section className={`${cvSectionTrust} border-y border-slate-200/70 bg-cv-surface`}>
+      <div className={cvContainer}>
+        <div className="flex flex-col md:flex-row md:items-center gap-4 md:gap-6 lg:gap-8">
+          <h2 className="text-sm leading-snug text-cv-muted shrink-0 md:max-w-[9.5rem]">
+            <span className="block font-medium">Trusted by</span>
+            <span className="block font-bold text-cv-text text-[15px] md:text-base">
+              Businesses Across Pakistan
+            </span>
           </h2>
-          <span className="hidden lg:block w-px h-12 bg-slate-200 shrink-0" aria-hidden />
-          <ul className="flex flex-wrap items-center justify-start lg:justify-between gap-x-6 gap-y-6 flex-1">
-            {logos.map((client) => {
+
+          <span className="hidden md:block w-px h-9 bg-slate-300/90 shrink-0" aria-hidden />
+
+          <ul className="flex flex-wrap md:flex-nowrap items-center justify-start md:justify-between gap-x-5 gap-y-4 sm:gap-x-6 lg:gap-x-4 flex-1 min-w-0">
+            {HOMEPAGE_TRUST_LOGOS.map((client) => {
               const img = (
                 <img
                   src={client.logo}
-                  alt={`${client.name} logo`}
-                  className="max-h-8 sm:max-h-9 w-auto max-w-[7.5rem] object-contain grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                  alt=""
+                  className="h-7 sm:h-8 w-auto max-w-[6.5rem] sm:max-w-[7.25rem] object-contain object-left opacity-85 hover:opacity-100 transition-opacity duration-200"
                   loading="lazy"
                 />
               );
               return (
-                <li key={client.name}>
+                <li key={client.name} className="flex items-center shrink-0">
                   {client.href ? (
-                    <Link href={client.href} aria-label={`${client.name}`}>
+                    <Link href={client.href} aria-label={client.name} className="block">
                       {img}
                     </Link>
                   ) : (
-                    img
+                    <span title={client.name} aria-label={client.name}>
+                      {img}
+                    </span>
                   )}
                 </li>
               );
             })}
           </ul>
         </div>
-      </EnterpriseContainer>
+      </div>
     </section>
   );
 }

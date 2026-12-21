@@ -8,6 +8,7 @@ import {
   NAV_INSIGHTS,
   NAV_SOLUTIONS,
 } from "@/lib/homepage-enterprise-content";
+import { contactHref } from "@/lib/company-positioning";
 import logo from "@/assets/codevente-logo.png";
 
 type DropdownId = "solutions" | "industries" | "insights" | null;
@@ -152,9 +153,9 @@ export default function Navigation() {
               </Link>
             </nav>
 
-            <Link href="/contact" className="hidden lg:block">
+            <Link href={contactHref("consultation")} className="hidden lg:block">
               <Button className="rounded-lg bg-cv-blue hover:bg-[#1d5ae8] text-white font-semibold gap-2 px-5 h-10">
-                Let&apos;s Talk
+                Book consultation
                 <ArrowRight className="w-4 h-4" />
               </Button>
             </Link>
@@ -229,9 +230,9 @@ export default function Navigation() {
                     ))}
                   </ul>
                 </div>
-                <Link href="/contact">
+                <Link href={contactHref("consultation")}>
                   <Button className="w-full rounded-lg bg-cv-blue hover:bg-[#1d5ae8] gap-2 py-6">
-                    Let&apos;s Talk
+                    Book free consultation
                     <ArrowRight className="w-4 h-4" />
                   </Button>
                 </Link>

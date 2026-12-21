@@ -19,6 +19,15 @@ export interface TrustLogo {
   href?: string;
 }
 
+/** Homepage trust bar — matches enterprise mockup (five clients). */
+export const HOMEPAGE_TRUST_LOGOS: TrustLogo[] = [
+  { name: "Zakaria Masjid", logo: zakariaMasjid, href: "/portfolio/zakaria-masjid" },
+  { name: "Khadija Tul Kubra Welfare Trust", logo: kkwt, href: "/portfolio/khadija-tul-kubra" },
+  { name: "Hamza Enterprises", logo: hamzaEnterprises },
+  { name: "SACO", logo: "/homepage/trust/clients/saco.svg" },
+  { name: "PrimeBlend", logo: "/homepage/trust/clients/primeblend.svg" },
+];
+
 export const TRUST_LOGOS: TrustLogo[] = [
   { name: "Masjid Zakariya", logo: zakariaMasjid },
   { name: "Khadija-tul-Kubra Welfare Trust", logo: kkwt },

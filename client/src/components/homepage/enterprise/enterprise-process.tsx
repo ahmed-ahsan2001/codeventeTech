@@ -1,18 +1,19 @@
 import { ENTERPRISE_PROCESS } from "@/lib/homepage-enterprise-content";
+import { cvSectionHeaderMb } from "@/lib/enterprise-design";
 import { EnterpriseContainer, EnterpriseEyebrow, EnterpriseSection } from "./enterprise-ui";
 
 export default function EnterpriseProcess() {
   return (
     <EnterpriseSection className="bg-cv-surface">
       <EnterpriseContainer>
-        <div className="text-center max-w-2xl mx-auto mb-12 md:mb-16">
+        <div className={`text-center max-w-2xl mx-auto ${cvSectionHeaderMb}`}>
           <EnterpriseEyebrow>Our process</EnterpriseEyebrow>
-          <h2 className="mt-3 text-3xl md:text-4xl font-bold text-cv-text tracking-tight">
+          <h2 className="mt-2 text-2xl md:text-[1.75rem] lg:text-3xl font-bold text-cv-text tracking-tight">
             From Business Challenge to Working Solution.
           </h2>
         </div>
 
-        <ol className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-4 max-w-5xl mx-auto relative">
+        <ol className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-4 max-w-5xl mx-auto relative">
           <div
             className="hidden lg:block absolute top-8 left-[12%] right-[12%] border-t border-dashed border-slate-300"
             aria-hidden

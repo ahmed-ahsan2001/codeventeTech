@@ -1,4 +1,4 @@
-import { useState, useRef } from "react";
+import { useState, useRef, useEffect } from "react";
 import { Link } from "wouter";
 import { motion } from "framer-motion";
 import { useForm } from "react-hook-form";
@@ -43,6 +43,7 @@ import SectionHeader from "@/components/layout/section-header";
 import FadeInSection from "@/components/animations/FadeInSection";
 import { insertContactSchema } from "@shared/schema";
 import { COMPANY_INFO } from "@/lib/constants";
+import { parseContactServiceFromSearch } from "@/lib/company-positioning";
 
 const contactFormSchema = insertContactSchema
   .omit({ budget: true })
@@ -109,6 +110,14 @@ export default function Contact() {
       newsletter: false,
     },
   });
+
+  useEffect(() => {
+    const preset = parseContactServiceFromSearch(window.location.search);
+    if (preset) {
+      form.setValue("service", preset, { shouldDirty: false });
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- run once on mount for deep links
+  }, []);
 
   const whatsappHref = `https://wa.me/${COMPANY_INFO.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(
     "Hi CodeVente — I would like to discuss a project.",

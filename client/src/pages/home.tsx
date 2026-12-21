@@ -1,11 +1,13 @@
 import SEOHead from "@/components/seo-head";
 import EnterpriseHero from "@/components/homepage/enterprise/enterprise-hero";
+import EnterprisePrimaryOffers from "@/components/homepage/enterprise/enterprise-primary-offers";
 import EnterpriseTrust from "@/components/homepage/enterprise/enterprise-trust";
 import EnterpriseSolutions from "@/components/homepage/enterprise/enterprise-solutions";
 import EnterpriseIndustries from "@/components/homepage/enterprise/enterprise-industries";
 import EnterpriseWhy from "@/components/homepage/enterprise/enterprise-why";
 import EnterpriseWork from "@/components/homepage/enterprise/enterprise-work";
 import EnterpriseProcess from "@/components/homepage/enterprise/enterprise-process";
+import EnterpriseEngagementPath from "@/components/homepage/enterprise/enterprise-engagement-path";
 import EnterpriseCta from "@/components/homepage/enterprise/enterprise-cta";
 import { organizationJsonLd, webSiteJsonLd, localBusinessJsonLd } from "@/lib/seo";
 
@@ -27,6 +29,8 @@ export default function Home() {
       <EnterpriseWhy />
       <EnterpriseWork />
       <EnterpriseProcess />
+      <EnterprisePrimaryOffers />
+      <EnterpriseEngagementPath />
       <EnterpriseCta />
     </>
   );

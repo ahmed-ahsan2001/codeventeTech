@@ -8,7 +8,10 @@ export const CV_COLORS = {
   muted: "#667085",
 } as const;
 
-export const cvSection = "py-16 md:py-20 lg:py-24";
+/** Default section rhythm — tighter than earlier build to match mockup density */
+export const cvSection = "py-10 md:py-12 lg:py-14";
+export const cvSectionTrust = "py-5 md:py-6";
+export const cvSectionHeaderMb = "mb-7 md:mb-8";
 export const cvContainer = "max-w-6xl mx-auto px-4 sm:px-6 lg:px-8";
 export const cvEyebrow =
   "text-[11px] font-semibold uppercase tracking-[0.2em] text-cv-blue";

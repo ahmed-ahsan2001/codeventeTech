@@ -26,8 +26,8 @@ export function EnterpriseContainer({ children, className = "" }: { children: Re
   return <div className={`${cvContainer} ${className}`}>{children}</div>;
 }
 
-export function EnterpriseEyebrow({ children }: { children: string }) {
-  return <p className={cvEyebrow}>{children}</p>;
+export function EnterpriseEyebrow({ children, className = "" }: { children: string; className?: string }) {
+  return <p className={`${cvEyebrow} ${className}`}>{children}</p>;
 }
 
 export function CvButtonPrimary({

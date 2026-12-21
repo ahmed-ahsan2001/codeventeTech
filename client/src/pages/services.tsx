@@ -43,9 +43,9 @@ export default function Services() {
       />
 
       <PageHero
-        eyebrow="Services"
-        title="AI & Software Built for Startups"
-        description="Web apps, mobile apps, AI integrations, ERPNext deployments, Shopify stores, and growth systems — one team from idea to production."
+        eyebrow="Delivery services"
+        title="ERPNext & software engineering for real operations"
+        description="We implement business systems and ship production software for Pakistani companies — ERPNext first, then custom apps, integrations, and AI where they move the needle."
       />
 
       <section className="relative section-padding section-dark overflow-hidden">

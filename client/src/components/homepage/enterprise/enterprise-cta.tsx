@@ -1,5 +1,6 @@
 import { Link } from "wouter";
 import { ArrowRight, MessageCircle } from "lucide-react";
+import { contactHref } from "@/lib/company-positioning";
 import { whatsappHref } from "@/lib/enterprise-design";
 import { EnterpriseContainer, EnterpriseSection } from "./enterprise-ui";
 
@@ -18,11 +19,11 @@ export default function EnterpriseCta() {
           Let&apos;s Build Something That Moves Your Business Forward.
         </h2>
         <p className="text-white/75 text-base leading-relaxed mb-8 md:mb-10">
-          Whether you want to streamline operations, automate workflows or grow your digital presence, our team is
-          here to help.
+          Tell us what you need to run better — ERP go-live, a custom system, or automation. We respond within one
+          business day with next steps and a clear quote path.
         </p>
         <div className="flex flex-col sm:flex-row gap-3 justify-center">
-          <Link href="/contact">
+          <Link href={contactHref("consultation")}>
             <span className="inline-flex items-center justify-center gap-2 rounded-lg bg-cv-blue px-8 py-3.5 text-sm font-semibold text-white hover:bg-[#1d5ae8] transition-colors w-full sm:w-auto cursor-pointer">
               Get a Free Consultation
               <ArrowRight className="w-4 h-4" />
