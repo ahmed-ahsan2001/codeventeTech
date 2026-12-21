@@ -18,7 +18,33 @@ export const HOMEPAGE_ASSETS = {
   footerLogo: "/homepage/footer-codevente-logo-tagline.png",
 } as const;
 
-export const HOMEPAGE_TRUST_ITEMS = ["ERPNext", "Odoo", "AI", "Web", "Mobile"] as const;
+export const HOMEPAGE_TRUST_ITEMS = [
+  {
+    label: "ERPNext",
+    icon: "/homepage/trust/erpnext.svg",
+    iconAlt: "ERPNext logo",
+  },
+  {
+    label: "Odoo",
+    icon: "/homepage/trust/odoo.svg",
+    iconAlt: "Odoo logo",
+  },
+  {
+    label: "AI",
+    icon: HOMEPAGE_ASSETS.heroAiChip,
+    iconAlt: "AI technology icon",
+  },
+  {
+    label: "Web",
+    icon: "/homepage/trust/web.svg",
+    iconAlt: "Web development icon",
+  },
+  {
+    label: "Mobile",
+    icon: "/homepage/trust/mobile.svg",
+    iconAlt: "Mobile development icon",
+  },
+] as const;
 
 export const HOMEPAGE_SERVICES = [
   {
