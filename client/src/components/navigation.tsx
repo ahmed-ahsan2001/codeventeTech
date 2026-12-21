@@ -23,11 +23,24 @@ export default function Navigation() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
   const [scrollProgress, setScrollProgress] = useState(0);
+  const [heroNav, setHeroNav] = useState(false);
+  const isHome = location === "/";
 
   useEffect(() => {
     setIsMobileMenuOpen(false);
     setServicesOpen(false);
   }, [location]);
+
+  useEffect(() => {
+    if (!isHome) {
+      setHeroNav(false);
+      return;
+    }
+    const update = () => setHeroNav(window.scrollY < 140);
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    return () => window.removeEventListener("scroll", update);
+  }, [isHome, location]);
 
   useEffect(() => {
     let rafId = 0;
@@ -61,8 +74,14 @@ export default function Navigation() {
     return location.startsWith(href);
   };
 
-  const navSurface =
-    "bg-white border-b border-slate-200 shadow-[0_1px_0_rgba(15,23,42,0.06)]";
+  const navSurface = heroNav
+    ? "bg-[#041628]/75 backdrop-blur-md border-b border-white/10 shadow-none"
+    : "bg-white border-b border-slate-200 shadow-[0_1px_0_rgba(15,23,42,0.06)]";
+
+  const linkMuted = heroNav ? "text-slate-300 hover:text-white" : "text-slate-600 hover:text-slate-900";
+  const linkActive = heroNav ? "text-white" : "text-electric";
+  const logoText = heroNav ? "text-white" : "text-slate-900";
+  const logoAccent = heroNav ? "text-[#5eead4]" : "text-electric";
 
   return (
     <>
@@ -70,10 +89,12 @@ export default function Navigation() {
         initial={{ y: -100, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.7, ease: [0.25, 0.46, 0.45, 0.94] }}
-        className={`fixed top-0 left-0 right-0 z-[100] ${navSurface}`}
+        className={`fixed top-0 left-0 right-0 z-[100] transition-colors duration-300 ${navSurface}`}
       >
         <div
-          className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-electric via-cyan-400 to-neon-purple origin-left will-change-transform"
+          className={`absolute top-0 left-0 right-0 h-[2px] origin-left will-change-transform ${
+            heroNav ? "bg-gradient-to-r from-[#5eead4] via-cyan-400 to-blue-500" : "bg-gradient-to-r from-electric via-cyan-400 to-neon-purple"
+          }`}
           style={{ transform: `scaleX(${scrollProgress})` }}
           aria-hidden
         />
@@ -92,8 +113,8 @@ export default function Navigation() {
                     <img src={logo} alt="CodeVente" className="w-full h-full object-cover" />
                   </div>
                 </div>
-                <span className="text-lg lg:text-xl font-bold text-slate-900 tracking-tight">
-                  Code<span className="text-electric">Vente</span>
+                <span className={`text-lg lg:text-xl font-bold tracking-tight ${logoText}`}>
+                  Code<span className={logoAccent}>Vente</span>
                 </span>
               </motion.div>
             </Link>
@@ -113,9 +134,7 @@ export default function Navigation() {
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ delay: index * 0.04 + 0.15 }}
                       className={`relative flex items-center gap-1 px-3.5 py-2 rounded-lg text-sm font-medium transition-all cursor-pointer ${
-                        isActive(item.href)
-                          ? "text-electric"
-                          : "text-slate-600 hover:text-slate-900"
+                        isActive(item.href) ? linkActive : linkMuted
                       }`}
                     >
                       {isActive(item.href) && (
@@ -224,8 +243,14 @@ export default function Navigation() {
             <div className="hidden lg:flex items-center gap-3">
               <Link href="/contact">
                 <motion.div whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.96 }}>
-                  <Button className="btn-primary-gradient rounded-xl px-5 py-2.5 gap-2 text-sm">
-                    Start Project
+                  <Button
+                    className={
+                      heroNav
+                        ? "rounded-full bg-gradient-to-r from-[#5eead4] to-[#2dd4bf] text-[#062018] hover:opacity-95 font-semibold px-5 py-2.5 gap-2 text-sm shadow-md shadow-teal-500/20"
+                        : "btn-primary-gradient rounded-xl px-5 py-2.5 gap-2 text-sm"
+                    }
+                  >
+                    Get a Free Consultation
                     <ArrowRight className="w-4 h-4" />
                   </Button>
                 </motion.div>
@@ -233,7 +258,9 @@ export default function Navigation() {
             </div>
 
             <button
-              className="xl:hidden text-slate-800 p-2 hover:bg-slate-100 rounded-lg transition-colors"
+              className={`xl:hidden p-2 rounded-lg transition-colors ${
+                heroNav ? "text-white hover:bg-white/10" : "text-slate-800 hover:bg-slate-100"
+              }`}
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               aria-label="Toggle menu"
             >

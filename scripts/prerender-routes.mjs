@@ -5,9 +5,9 @@
 export const PRERENDER_ROUTES = [
   {
     path: "/",
-    title: "AI & Software Development Pakistan | ERPNext Partner | CodeVente",
+    title: "Technology That Moves Your Business Forward | CodeVente Pakistan",
     description:
-      "AI, web & mobile apps for startups — plus ERPNext implementation from Karachi. Compare ERP options on our ERP software in Pakistan guide. Free audit.",
+      "ERP, AI, and web solutions from Karachi — ERPNext implementation, custom software, web & mobile apps. Book a free consultation.",
     keywords:
       "software development Pakistan, AI development Karachi, ERPNext implementation Pakistan, erp software in pakistan, erp solutions pakistan",
     ogTitle: "CodeVente — AI & Software Development Pakistan",
