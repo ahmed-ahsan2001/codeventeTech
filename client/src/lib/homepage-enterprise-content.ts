@@ -147,8 +147,7 @@ export const ENTERPRISE_FEATURED_WORK = [
 export type EnterpriseNavLink = { href: string; label: string; description?: string };
 
 export const NAV_SOLUTIONS: EnterpriseNavLink[] = [
-  { href: "/erp-software-pakistan", label: "ERP & business management", description: "Platform selection & implementation" },
-  { href: "/erpnext-implementation", label: "ERP implementation", description: "Discovery, go-live & support" },
+  { href: "/shopify-development-company", label: "Shopify stores", description: "Launch-ready stores for Pakistani brands" },
   { href: "/services/web-development", label: "Custom software", description: "Business apps & integrations" },
   { href: "/services/ai-solutions", label: "AI & automation", description: "Workflows that save hours" },
   { href: "/services/mobile-app-development", label: "Web & mobile products", description: "Customer-facing builds" },
@@ -158,7 +157,7 @@ export const NAV_SOLUTIONS: EnterpriseNavLink[] = [
 export const NAV_INDUSTRIES: EnterpriseNavLink[] = [
   { href: "/erpnext-implementation", label: "Manufacturing & textile" },
   { href: "/contact", label: "Construction & real estate" },
-  { href: "/shopify-development-company", label: "Retail & distribution" },
+  { href: "/shopify-development-company", label: "Shopify & retail" },
   { href: "/portfolio/khadija-tul-kubra", label: "Education & institutions" },
   { href: "/#industries", label: "All industries" },
 ];

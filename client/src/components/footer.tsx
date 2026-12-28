@@ -12,6 +12,7 @@ const socials = [
 ];
 
 const solutionLinks = [
+  { href: "/shopify-development-company", label: "Shopify stores" },
   { href: "/erp-software-pakistan", label: "ERP & Business Management" },
   { href: "/services/web-development", label: "Custom Software" },
   { href: "/services/ai-solutions", label: "AI Automation" },

@@ -8,7 +8,7 @@ export default function EnterpriseSolutions() {
   return (
     <EnterpriseSection className="bg-white">
       <EnterpriseContainer>
-        <div id="solutions" className={`text-center max-w-2xl mx-auto ${cvSectionHeaderMb}`}>
+        <div id="solutions" className={`scroll-mt-28 text-center max-w-2xl mx-auto ${cvSectionHeaderMb}`}>
           <EnterpriseEyebrow>Our solutions</EnterpriseEyebrow>
           <h2 className="mt-2 text-2xl md:text-[1.75rem] lg:text-3xl font-bold text-cv-text tracking-tight">
             Everything Your Business Needs to Operate Better.

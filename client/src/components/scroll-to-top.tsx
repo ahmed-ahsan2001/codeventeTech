@@ -1,6 +1,25 @@
 import { useEffect, useLayoutEffect } from "react";
 import { useLocation } from "wouter";
 
+function scrollToHash() {
+  const hash = decodeURIComponent(window.location.hash.slice(1));
+  if (!hash) return false;
+  const target = document.getElementById(hash);
+  if (!target) return false;
+  target.scrollIntoView({ behavior: "smooth", block: "start" });
+  return true;
+}
+
+function scrollToHashWhenReady() {
+  let tries = 0;
+  const tick = () => {
+    if (scrollToHash() || tries >= 24) return;
+    tries += 1;
+    window.setTimeout(tick, 50);
+  };
+  tick();
+}
+
 export default function ScrollToTop() {
   const [location] = useLocation();
 
@@ -11,12 +30,8 @@ export default function ScrollToTop() {
   }, []);
 
   useLayoutEffect(() => {
-    const hash = window.location.hash.slice(1);
-
-    if (hash) {
-      requestAnimationFrame(() => {
-        document.getElementById(hash)?.scrollIntoView({ behavior: "smooth" });
-      });
+    if (window.location.hash) {
+      scrollToHashWhenReady();
       return;
     }
 
@@ -26,15 +41,27 @@ export default function ScrollToTop() {
   }, [location]);
 
   useEffect(() => {
-    const onHashChange = () => {
-      const hash = window.location.hash.slice(1);
-      if (hash) {
-        document.getElementById(hash)?.scrollIntoView({ behavior: "smooth" });
-      }
+    const onHashNav = () => {
+      if (window.location.hash) scrollToHashWhenReady();
     };
 
-    window.addEventListener("hashchange", onHashChange);
-    return () => window.removeEventListener("hashchange", onHashChange);
+    const onClick = (event: MouseEvent) => {
+      const anchor = (event.target as HTMLElement | null)?.closest("a");
+      if (!anchor) return;
+      const url = new URL(anchor.href, window.location.href);
+      if (url.origin !== window.location.origin || !url.hash) return;
+      if (url.pathname !== window.location.pathname) return;
+      window.setTimeout(scrollToHashWhenReady, 0);
+    };
+
+    window.addEventListener("hashchange", onHashNav);
+    window.addEventListener("popstate", onHashNav);
+    document.addEventListener("click", onClick);
+    return () => {
+      window.removeEventListener("hashchange", onHashNav);
+      window.removeEventListener("popstate", onHashNav);
+      document.removeEventListener("click", onClick);
+    };
   }, []);
 
   return null;

@@ -350,6 +350,7 @@ export default function Contact() {
                               <SelectItem value="ui-ux">UI/UX design</SelectItem>
                               <SelectItem value="digital-marketing">Digital marketing</SelectItem>
                               <SelectItem value="seo">SEO</SelectItem>
+                              <SelectItem value="shopify-development">Shopify store</SelectItem>
                               <SelectItem value="consultation">Consultation / audit</SelectItem>
                               <SelectItem value="other">Other</SelectItem>
                             </SelectContent>

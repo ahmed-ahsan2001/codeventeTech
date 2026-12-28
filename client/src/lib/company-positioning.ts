@@ -53,6 +53,8 @@ const SERVICE_QUERY_MAP: Record<string, string> = {
   ai: "ai-solutions",
   consultation: "consultation",
   audit: "consultation",
+  shopify: "shopify-development",
+  "shopify-development": "shopify-development",
 };
 
 /** Deep-link to contact with service pre-selected (contact page reads `?service=`). */

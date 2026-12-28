@@ -94,7 +94,13 @@ export default function Navigation() {
 
   return (
     <>
-      <header className="fixed top-0 left-0 right-0 z-[100] bg-cv-navy border-b border-white/10">
+      <header
+        className={`fixed top-0 left-0 right-0 z-[100] border-b ${
+          location.startsWith("/shopify-development-company")
+            ? "border-[#ffb000]/30 bg-black"
+            : "border-white/10 bg-cv-navy"
+        }`}
+      >
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16 lg:h-[4.25rem]">
             <Link href="/">
@@ -107,6 +113,24 @@ export default function Navigation() {
             </Link>
 
             <nav className="hidden lg:flex items-center gap-1" aria-label="Main">
+              <Link href="/erp-software-pakistan">
+                <span
+                  className={`px-3 py-2 text-sm font-semibold cursor-pointer transition-colors ${
+                    location.startsWith("/erp") ? "text-cv-blue" : "text-white hover:text-cv-blue"
+                  }`}
+                >
+                  ERP
+                </span>
+              </Link>
+              <Link href="/shopify-development-company">
+                <span
+                  className={`px-3 py-2 text-sm font-semibold cursor-pointer transition-colors ${
+                    isActive("/shopify-development-company") ? "text-[#FFB000]" : "text-white hover:text-[#FFB000]"
+                  }`}
+                >
+                  Shopify
+                </span>
+              </Link>
               <NavDropdown
                 id="solutions"
                 label="Solutions"
@@ -160,14 +184,34 @@ export default function Navigation() {
               </Button>
             </Link>
 
-            <button
-              type="button"
-              className="lg:hidden p-2 text-white rounded-lg hover:bg-white/10"
-              onClick={() => setMobileOpen(!mobileOpen)}
-              aria-label="Toggle menu"
-            >
+            <div className="flex items-center gap-1 lg:hidden">
+              <Link href="/erp-software-pakistan">
+                <span
+                  className={`px-2 py-2 text-sm font-semibold ${
+                    location.startsWith("/erp") ? "text-cv-blue" : "text-white"
+                  }`}
+                >
+                  ERP
+                </span>
+              </Link>
+              <Link href="/shopify-development-company">
+                <span
+                  className={`px-2 py-2 text-sm font-semibold ${
+                    isActive("/shopify-development-company") ? "text-[#FFB000]" : "text-white"
+                  }`}
+                >
+                  Shopify
+                </span>
+              </Link>
+              <button
+                type="button"
+                className="p-2 text-white rounded-lg hover:bg-white/10"
+                onClick={() => setMobileOpen(!mobileOpen)}
+                aria-label="Toggle menu"
+              >
               {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
-            </button>
+              </button>
+            </div>
           </div>
         </div>
       </header>
@@ -189,6 +233,12 @@ export default function Navigation() {
               className="fixed top-0 right-0 bottom-0 w-full max-w-sm bg-cv-navy border-l border-white/10 z-[95] lg:hidden overflow-y-auto"
             >
               <div className="p-6 pt-20 space-y-6 text-white">
+                <Link href="/erp-software-pakistan">
+                  <span className="block py-2 text-base font-semibold text-white">ERP</span>
+                </Link>
+                <Link href="/shopify-development-company">
+                  <span className="block py-2 text-base font-semibold text-[#FFB000]">Shopify</span>
+                </Link>
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-widest text-cv-blue mb-2">Solutions</p>
                   <ul className="space-y-1">

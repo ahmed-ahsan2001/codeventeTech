@@ -6,7 +6,7 @@ import { EnterpriseContainer, EnterpriseEyebrow, EnterpriseSection } from "./ent
 
 export default function EnterpriseIndustries() {
   return (
-    <EnterpriseSection id="industries" className="bg-cv-surface">
+    <EnterpriseSection id="industries" className="scroll-mt-28 bg-cv-surface">
       <EnterpriseContainer>
         <div className={`grid lg:grid-cols-2 gap-6 lg:gap-8 ${cvSectionHeaderMb} items-end`}>
           <div>
