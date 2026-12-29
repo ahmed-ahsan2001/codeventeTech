@@ -1,6 +1,16 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { Link } from "wouter";
-import { Check, X } from "lucide-react";
+import {
+  Check,
+  CreditCard,
+  LayoutGrid,
+  Palette,
+  Smartphone,
+  Target,
+  X,
+  Zap,
+  type LucideIcon,
+} from "lucide-react";
 import SEOHead from "@/components/seo-head";
 import { contactHref } from "@/lib/company-positioning";
 import { getCaseStudyPath, getProjectBySlug } from "@/lib/portfolio";
@@ -30,13 +40,37 @@ const ticker = [
   "Launch handover",
 ];
 
-const deliverables = [
-  ["Professional store design", "A clean Shopify layout built around your niche, products, and offer — so the store does not look unfinished."],
-  ["Speed-friendly structure", "We keep the design clean and light so the store feels smooth and does not lose people to a messy layout."],
-  ["Conversion-focused layout", "Trust, product value, offer, and checkout sit in order so visitors know what to do next."],
-  ["Mobile-first optimization", "Most buyers judge the store on a phone. The layout is designed for that first."],
-  ["Branding touch", "Colors, type, logo, and banners are set so the store feels like your brand, not a default theme."],
-  ["Payment & shipping setup", "PKR pricing, shipping zones, free-shipping rules, and COD where Shopify supports your setup."],
+const deliverables: { title: string; text: string; Icon: LucideIcon }[] = [
+  {
+    title: "Professional store design",
+    text: "A clean Shopify layout built around your niche, products, and offer — so the store does not look unfinished.",
+    Icon: LayoutGrid,
+  },
+  {
+    title: "Speed-friendly structure",
+    text: "We keep the design clean and light so the store feels smooth and does not lose people to a messy layout.",
+    Icon: Zap,
+  },
+  {
+    title: "Conversion-focused layout",
+    text: "Trust, product value, offer, and checkout sit in order so visitors know what to do next.",
+    Icon: Target,
+  },
+  {
+    title: "Mobile-first optimization",
+    text: "Most buyers judge the store on a phone. The layout is designed for that first.",
+    Icon: Smartphone,
+  },
+  {
+    title: "Branding touch",
+    text: "Colors, type, logo, and banners are set so the store feels like your brand, not a default theme.",
+    Icon: Palette,
+  },
+  {
+    title: "Payment & shipping setup",
+    text: "PKR pricing, shipping zones, free-shipping rules, and COD where Shopify supports your setup.",
+    Icon: CreditCard,
+  },
 ];
 
 const bonuses = [
@@ -187,11 +221,8 @@ export default function ShopifyDevelopmentCompany() {
           text="We do not stop at a basic theme. These are the pieces that make the store look professional, build trust, and be ready for traffic."
         >
           <div className="mx-auto grid max-w-5xl gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {deliverables.map(([title, text]) => (
-              <article key={title} className="rounded-[21px] border border-white/10 bg-gradient-to-b from-white/10 to-white/[0.03] p-5 text-left">
-                <h3 className="mb-2 text-lg font-extrabold">{title}</h3>
-                <p className="text-sm leading-relaxed text-[#D6D6D6]">{text}</p>
-              </article>
+            {deliverables.map(({ title, text, Icon }) => (
+              <DeliverableCard key={title} title={title} text={text} Icon={Icon} />
             ))}
           </div>
           <CtaBlock />
@@ -410,6 +441,18 @@ export default function ShopifyDevelopmentCompany() {
         </div>
       )}
     </>
+  );
+}
+
+function DeliverableCard({ title, text, Icon }: { title: string; text: string; Icon: LucideIcon }) {
+  return (
+    <article className="min-h-[205px] rounded-[21px] border border-white/[0.14] bg-[radial-gradient(circle_at_top_right,rgba(255,176,0,0.12),transparent_48%),linear-gradient(180deg,rgba(255,255,255,0.075),rgba(255,255,255,0.03))] p-6 text-left shadow-[0_18px_46px_rgba(0,0,0,0.36),inset_0_1px_0_rgba(255,255,255,0.08)] transition-transform hover:-translate-y-1 hover:border-[#ffb000]/35">
+      <div className="mb-5 flex h-11 w-11 items-center justify-center rounded-[14px] bg-gradient-to-br from-[#FFC21F] via-[#FFB000] to-[#F59E00] text-[#050505] shadow-[0_8px_22px_rgba(255,176,0,0.28)]">
+        <Icon className="h-5 w-5" strokeWidth={2.25} aria-hidden />
+      </div>
+      <h3 className="mb-2 text-lg font-extrabold tracking-tight text-white">{title}</h3>
+      <p className="text-[13px] leading-[1.48] text-[#D6D6D6]">{text}</p>
+    </article>
   );
 }
 
